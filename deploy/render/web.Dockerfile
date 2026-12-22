@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 
 COPY deploy/docker/apache.conf /etc/apache2/conf-available/flazer.conf
 COPY deploy/render/apache.conf /etc/apache2/conf-available/flazer-render.conf
+COPY deploy/render/vhost.conf /etc/apache2/sites-available/000-default.conf
 COPY deploy/docker/php.ini /usr/local/etc/php/conf.d/flazer.ini
 COPY deploy/docker/config.inc.php deploy/docker/configure.php deploy/docker/smtp_capture.py \
      deploy/docker/smoke.php deploy/docker/entrypoint-dev.sh \

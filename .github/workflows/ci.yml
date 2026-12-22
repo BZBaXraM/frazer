@@ -44,6 +44,11 @@ jobs:
         run: |
           page=$(curl -fsS --max-redirs 0 -H 'Host: flazer-site.onrender.test' -H 'X-Forwarded-Proto: https' http://127.0.0.1:18085/)
           echo "$page" | grep -F 'src="https://ai.bahram.site/widget.js"'
+      - name: Перенаправление /manager не раскрывает внутренний порт
+        run: |
+          to=$(curl -sS -o /dev/null -w '%{redirect_url}' -H 'Host: flazer-site.onrender.test' -H 'X-Forwarded-Proto: https' http://127.0.0.1:18085/manager)
+          echo "$to"
+          test "$to" = 'https://flazer-site.onrender.test/manager/'
       - name: Logs
         if: failure()
         run: docker compose logs --tail 200
