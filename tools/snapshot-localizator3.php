@@ -1,0 +1,6 @@
+<?php
+$root=dirname(__DIR__);$p=new PDO('mysql:host=127.0.0.1;port=3307;dbname=flazer_upgrade_modx3;charset=utf8mb4','root','',[PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION,PDO::ATTR_DEFAULT_FETCH_MODE=>PDO::FETCH_ASSOC]);$prefix='gnvZDUzv5OSt_';$out=[];
+foreach(['localizator_languages','localizator_content','localizator_tmplvar_contentvalues','site_tmplvars','site_templates','site_htmlsnippets','site_snippets','site_plugins','site_plugin_events','system_settings'] as $t)$out[$t]=$p->query('SELECT * FROM '.$prefix.$t)->fetchAll();
+file_put_contents($root.'/upgrade-lab/modx3/audit/before-localizator3-elements.json',json_encode($out,JSON_PRETTY_PRINT|JSON_UNESCAPED_UNICODE));
+foreach(['site_templates'=>'content','site_htmlsnippets'=>'snippet','site_snippets'=>'snippet','site_plugins'=>'plugincode'] as $table=>$field)foreach($out[$table] as $r)if(stripos($r[$field],'localizator')!==false)echo $table.' #'.$r['id'].' '.($r['name']??$r['templatename']).': '.implode(' | ',array_filter(explode("\n",$r[$field]),function($line){return stripos($line,'localizator')!==false;})).PHP_EOL;
+foreach($out['system_settings'] as $r)if(preg_match('/localizator3|pdotools_fetch_class|pdoFetch.class/',$r['key'])&&!preg_match('/(key_|apikey|token|pass)/',$r['key']))echo $r['key'].'='.$r['value'].PHP_EOL;

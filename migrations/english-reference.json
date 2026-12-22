@@ -1,0 +1,429 @@
+{
+  "pages": {
+    "1": {
+      "pagetitle": "Home",
+      "menutitle": "Home",
+      "seotitle": "Home",
+      "longtitle": "Home",
+      "description": "Corrugated cardboard and packaging from FLAZER. Explore our products, manufacturing capabilities and services in Azerbaijan."
+    },
+    "5": {
+      "pagetitle": "Page not found",
+      "menutitle": "Page not found",
+      "seotitle": "Page not found",
+      "longtitle": "Page not found",
+      "content": "<p>The page you requested could not be found.</p><p><a href=\"[[~1]]\">Return to the home page</a> or use the site search to find the information you need.</p>",
+      "description": "FLAZER: page not found. Explore our corrugated cardboard and packaging business."
+    },
+    "6": {
+      "pagetitle": "Products",
+      "menutitle": "Products",
+      "seotitle": "Products",
+      "longtitle": "Products",
+      "content": "<p>Explore our corrugated cardboard and packaging range. Contact us to discuss the packaging requirements for your product.</p>",
+      "description": "FLAZER: products. Explore our corrugated cardboard and packaging business."
+    },
+    "7": {
+      "pagetitle": "About FLAZER",
+      "menutitle": "About FLAZER",
+      "seotitle": "About FLAZER",
+      "longtitle": "About FLAZER",
+      "description": "FLAZER: about flazer. Explore our corrugated cardboard and packaging business.",
+      "content": "<p><span style=\"font-family: arial, helvetica, sans-serif;\"><strong>FLAZER</strong> company manufactures and sells corrugated packaging for various goods. The factory is located in the city of Baku and is a modern manufacturing enterprise engaged in the manufacture of products from corrugated cardboard of any complexity.</span></p>"
+    },
+    "8": {
+      "pagetitle": "Services",
+      "menutitle": "Services",
+      "seotitle": "Services",
+      "longtitle": "Services",
+      "content": "<p>Our team helps you select the materials and packaging design for your product. Contact us to discuss your requirements.</p>",
+      "description": "FLAZER: services. Explore our corrugated cardboard and packaging business."
+    },
+    "9": {
+      "pagetitle": "For customers",
+      "menutitle": "For customers",
+      "seotitle": "For customers",
+      "longtitle": "For customers",
+      "description": "FLAZER: for customers. Explore our corrugated cardboard and packaging business."
+    },
+    "10": {
+      "pagetitle": "For suppliers",
+      "menutitle": "For suppliers",
+      "seotitle": "For suppliers",
+      "longtitle": "For suppliers",
+      "content": "<p>We welcome enquiries from suppliers of paper, cardboard and materials used in corrugated packaging production.</p><p>Please contact us with information about your company and the materials you supply. Our team will discuss the next steps with you.</p>",
+      "description": "FLAZER: for suppliers. Explore our corrugated cardboard and packaging business."
+    },
+    "11": {
+      "pagetitle": "News",
+      "menutitle": "News",
+      "seotitle": "News",
+      "longtitle": "News",
+      "content": "",
+      "description": "FLAZER: news. Explore our corrugated cardboard and packaging business.",
+      "introtext": "FLAZER company news"
+    },
+    "12": {
+      "pagetitle": "Contacts",
+      "menutitle": "Contacts",
+      "seotitle": "Contacts",
+      "longtitle": "Contacts",
+      "description": "FLAZER: contacts. Explore our corrugated cardboard and packaging business."
+    },
+    "13": {
+      "pagetitle": "Privacy policy",
+      "menutitle": "Privacy policy",
+      "seotitle": "Privacy policy",
+      "longtitle": "Privacy policy",
+      "description": "FLAZER: privacy policy. Explore our corrugated cardboard and packaging business."
+    },
+    "14": {
+      "pagetitle": "Supply agreements",
+      "menutitle": "Supply agreements",
+      "seotitle": "Supply agreements",
+      "longtitle": "Supply agreements",
+      "content": "<p>Dear customers and partners,</p><p>As part of preparations for the planned launch of production, we have started entering into raw material supply agreements for corrugated cardboard and packaging production.</p><p>To discuss cooperation, please contact our team using the enquiry form.</p>",
+      "description": "FLAZER: supply agreements. Explore our corrugated cardboard and packaging business."
+    },
+    "15": {
+      "pagetitle": "Completion of construction",
+      "menutitle": "Completion of construction",
+      "seotitle": "Completion of construction",
+      "longtitle": "Completion of construction",
+      "content": "<p>Dear customers and partners,</p><p>We are pleased to announce that construction work at the production site has been completed.</p><p>Learn more about the history of our company on the <a href=\"[[~7]]\">About FLAZER</a> page. For raw material supply enquiries, visit <a href=\"[[~10]]\">For suppliers</a>.</p><p><a href=\"assets/uploads/news_img/m1.jpg\" data-fancybox=\"gallery\"><img src=\"assets/uploads/news_img/m1.jpg\" alt=\"Construction of the FLAZER production site\" loading=\"lazy\"></a></p><p><a href=\"assets/uploads/news_img/m2.jpg\" data-fancybox=\"gallery\"><img src=\"assets/uploads/news_img/m2.jpg\" alt=\"Construction of the FLAZER production site\" loading=\"lazy\"></a></p><p><a href=\"assets/uploads/news_img/m3.jpg\" data-fancybox=\"gallery\"><img src=\"assets/uploads/news_img/m3.jpg\" alt=\"Construction of the FLAZER production site\" loading=\"lazy\"></a></p><p><a href=\"assets/uploads/news_img/m4.jpg\" data-fancybox=\"gallery\"><img src=\"assets/uploads/news_img/m4.jpg\" alt=\"Construction of the FLAZER production site\" loading=\"lazy\"></a></p><p><a href=\"assets/uploads/news_img/m5.jpg\" data-fancybox=\"gallery\"><img src=\"assets/uploads/news_img/m5.jpg\" alt=\"Construction of the FLAZER production site\" loading=\"lazy\"></a></p><p><a href=\"assets/uploads/news_img/m7.jpg\" data-fancybox=\"gallery\"><img src=\"assets/uploads/news_img/m7.jpg\" alt=\"Construction of the FLAZER production site\" loading=\"lazy\"></a></p>",
+      "description": "FLAZER: completion of construction. Explore our corrugated cardboard and packaging business."
+    },
+    "16": {
+      "pagetitle": "Corrugated cardboard",
+      "menutitle": "Corrugated cardboard",
+      "seotitle": "Corrugated cardboard",
+      "longtitle": "Corrugated cardboard",
+      "content": "<p>Corrugated cardboard is a lightweight packaging material made from flat liners and fluted layers. FLAZER produces three-layer and five-layer corrugated cardboard.</p><h2>Flute profiles</h2><ul><li><strong>E flute:</strong> micro-corrugated cardboard for compact packaging, complex shapes and printed presentation.</li><li><strong>B flute:</strong> suitable for packaging rigid containers and small boxes with complex designs.</li><li><strong>C flute:</strong> a widely used profile offering cushioning for heavier products.</li></ul><p>Contact us to discuss the material and flute profile for your packaging.</p>",
+      "description": "FLAZER: corrugated cardboard. Explore our corrugated cardboard and packaging business."
+    },
+    "17": {
+      "pagetitle": "Corrugated packaging",
+      "menutitle": "Corrugated packaging",
+      "seotitle": "Corrugated packaging",
+      "longtitle": "Corrugated packaging",
+      "content": "<p>Browse our corrugated packaging range and select a product to learn more. Contact our team to discuss your requirements.</p>",
+      "description": "FLAZER: corrugated packaging. Explore our corrugated cardboard and packaging business."
+    },
+    "18": {
+      "pagetitle": "Reinforced vegetable tray",
+      "menutitle": "Reinforced vegetable tray",
+      "seotitle": "Reinforced vegetable tray",
+      "longtitle": "Reinforced vegetable tray",
+      "content": "<p>A simple, durable design intended for heavier products. Suitable for transporting and storing vegetables and fruit.</p>",
+      "description": "FLAZER: reinforced vegetable tray. Explore our corrugated cardboard and packaging business."
+    },
+    "20": {
+      "pagetitle": "Search",
+      "menutitle": "Search",
+      "seotitle": "Search",
+      "longtitle": "Search",
+      "description": "FLAZER: search. Explore our corrugated cardboard and packaging business."
+    },
+    "23": {
+      "pagetitle": "Pizza box (FEFCO 426)",
+      "menutitle": "Pizza box (FEFCO 426)",
+      "seotitle": "Pizza box (FEFCO 426)",
+      "longtitle": "Pizza box (FEFCO 426)",
+      "content": "<p>A rectangular box with a lid locking mechanism. This packaging helps retain the freshness and temperature of baked goods and is suitable for pizza.</p>",
+      "description": "FLAZER: pizza box (fefco 426). Explore our corrugated cardboard and packaging business."
+    },
+    "24": {
+      "pagetitle": "Confectionery tray — economy",
+      "menutitle": "Confectionery tray — economy",
+      "seotitle": "Confectionery tray — economy",
+      "longtitle": "Confectionery tray — economy",
+      "content": "<p>Versatile packaging for transport and presentation. Its simplified construction is intended for small, lightweight products that do not require additional structural strength.</p>",
+      "description": "FLAZER: confectionery tray — economy. Explore our corrugated cardboard and packaging business."
+    },
+    "25": {
+      "pagetitle": "Confectionery tray — reinforced",
+      "menutitle": "Confectionery tray — reinforced",
+      "seotitle": "Confectionery tray — reinforced",
+      "longtitle": "Confectionery tray — reinforced",
+      "content": "<p>Versatile packaging designed for transporting and presenting confectionery products.</p>",
+      "description": "FLAZER: confectionery tray — reinforced. Explore our corrugated cardboard and packaging business."
+    },
+    "26": {
+      "pagetitle": "Poultry tray",
+      "menutitle": "Poultry tray",
+      "seotitle": "Poultry tray",
+      "longtitle": "Poultry tray",
+      "content": "<p>Corrugated cardboard packaging with hydrophobic additives and ventilation openings. Intended for packing, storing and transporting poultry, other meat products, fruit and vegetables.</p>",
+      "description": "FLAZER: poultry tray. Explore our corrugated cardboard and packaging business."
+    },
+    "27": {
+      "pagetitle": "Wrap-around tray (FEFCO 406)",
+      "menutitle": "Wrap-around tray (FEFCO 406)",
+      "seotitle": "Wrap-around tray (FEFCO 406)",
+      "longtitle": "Wrap-around tray (FEFCO 406)",
+      "content": "<p>Lightweight, self-assembling corrugated cardboard packaging that helps protect products against moisture and mechanical damage during delivery.</p>",
+      "description": "FLAZER: wrap-around tray (fefco 406). Explore our corrugated cardboard and packaging business."
+    },
+    "28": {
+      "pagetitle": "Octabin",
+      "menutitle": "Octabin",
+      "seotitle": "Octabin",
+      "longtitle": "Octabin",
+      "content": "<p>Durable corrugated cardboard transport packaging intended for storing and transporting heavy loads, including granular and powdered products.</p>",
+      "description": "FLAZER: octabin. Explore our corrugated cardboard and packaging business."
+    },
+    "29": {
+      "pagetitle": "Box with lid (FEFCO 330)",
+      "menutitle": "Box with lid (FEFCO 330)",
+      "seotitle": "Box with lid (FEFCO 330)",
+      "longtitle": "Box with lid (FEFCO 330)",
+      "content": "<p>A two-piece box consisting of a base and a removable lid. Suitable for footwear, souvenirs and gifts.</p>",
+      "description": "FLAZER: box with lid (fefco 330). Explore our corrugated cardboard and packaging business."
+    },
+    "30": {
+      "pagetitle": "Box with lid (FEFCO 471)",
+      "menutitle": "Box with lid (FEFCO 471)",
+      "seotitle": "Box with lid (FEFCO 471)",
+      "longtitle": "Box with lid (FEFCO 471)",
+      "content": "<p>A low-profile, self-assembling box with a lid. Suitable for transporting bottles and jars.</p>",
+      "description": "FLAZER: box with lid (fefco 471). Explore our corrugated cardboard and packaging business."
+    },
+    "31": {
+      "pagetitle": "Box with lid (FEFCO 427)",
+      "menutitle": "Box with lid (FEFCO 427)",
+      "seotitle": "Box with lid (FEFCO 427)",
+      "longtitle": "Box with lid (FEFCO 427)",
+      "content": "<p>A low-profile, self-assembling box with a lid. Suitable for transporting bottles and jars.</p>",
+      "description": "FLAZER: box with lid (fefco 427). Explore our corrugated cardboard and packaging business."
+    }
+  },
+  "tvs": [
+    {
+      "contentid": "1",
+      "tmplvarid": "1",
+      "value": "CORRUGATED PACKAGING <span>for your products</span>"
+    },
+    {
+      "contentid": "1",
+      "tmplvarid": "3",
+      "value": "Discuss your packaging needs"
+    },
+    {
+      "contentid": "1",
+      "tmplvarid": "2",
+      "value": "<ul><li>Tell us about the product you need to pack</li><li>Agree on the design and materials</li><li>Confirm your order</li><li>Receive your finished packaging</li></ul>"
+    },
+    {
+      "contentid": "1",
+      "tmplvarid": "4",
+      "value": "[{\"MIGX_id\":\"3\",\"title\":\"About FLAZER\",\"ico\":\"assets/uploads/slider/slider1.png\",\"link\":\"7\"},{\"MIGX_id\":\"2\",\"title\":\"Our production\",\"ico\":\"assets/uploads/slider/slider2.jpg\",\"link\":\"7\"},{\"MIGX_id\":\"1\",\"title\":\"Information for clients\",\"ico\":\"assets/uploads/slider/slider3.png\",\"link\":\"9\"}]"
+    },
+    {
+      "contentid": "8",
+      "tmplvarid": "11",
+      "value": "[{\"MIGX_id\":\"1\",\"title\":\"Material selection\",\"desc\":\"<p>Our raw material suppliers offer paper and cardboard with different technical characteristics. We assess your packaging requirements to help select a suitable combination of materials.</p>\"}]"
+    },
+    {
+      "contentid": "9",
+      "tmplvarid": "14",
+      "value": "How to place an order"
+    },
+    {
+      "contentid": "9",
+      "tmplvarid": "13",
+      "value": "[{\"MIGX_id\":\"1\",\"title\":\"1. Send an enquiry\",\"desc\":\"<p>Use the website form or contact us by phone to tell us what you need.</p>\"},{\"MIGX_id\":\"2\",\"title\":\"2. Confirm the details\",\"desc\":\"<p>Our sales team will contact you to discuss the product, packaging design and order requirements.</p>\"},{\"MIGX_id\":\"3\",\"title\":\"3. Agree on your order\",\"desc\":\"<p>Confirm the specifications, price and production schedule with our team.</p>\"}]"
+    },
+    {
+      "contentid": "9",
+      "tmplvarid": "12",
+      "value": "[{\"MIGX_id\":\"1\",\"title\":\"Payment\",\"desc\":\"<p>Payment is made to the company bank account against an invoice. Please confirm the payment terms with our sales team.</p>\"},{\"MIGX_id\":\"2\",\"title\":\"Production lead times\",\"desc\":\"<p>Lead times are calculated individually for each order. Contact us to discuss your requirements and schedule.</p>\"}]"
+    },
+    {
+      "contentid": "1",
+      "tmplvarid": "7",
+      "value": "1"
+    },
+    {
+      "contentid": "1",
+      "tmplvarid": "8",
+      "value": "Have a question? Contact us"
+    },
+    {
+      "contentid": "1",
+      "tmplvarid": "9",
+      "value": "Or call us:"
+    },
+    {
+      "contentid": "7",
+      "tmplvarid": "7",
+      "value": "1"
+    },
+    {
+      "contentid": "7",
+      "tmplvarid": "8",
+      "value": "Have a question? Contact us"
+    },
+    {
+      "contentid": "7",
+      "tmplvarid": "9",
+      "value": "Or call us:"
+    },
+    {
+      "contentid": "8",
+      "tmplvarid": "7",
+      "value": "1"
+    },
+    {
+      "contentid": "8",
+      "tmplvarid": "8",
+      "value": "Have a question? Contact us"
+    },
+    {
+      "contentid": "8",
+      "tmplvarid": "9",
+      "value": "Or call us:"
+    },
+    {
+      "contentid": "9",
+      "tmplvarid": "7",
+      "value": "1"
+    },
+    {
+      "contentid": "9",
+      "tmplvarid": "8",
+      "value": "Have a question? Contact us"
+    },
+    {
+      "contentid": "9",
+      "tmplvarid": "9",
+      "value": "Or call us:"
+    },
+    {
+      "contentid": "10",
+      "tmplvarid": "7",
+      "value": "1"
+    },
+    {
+      "contentid": "10",
+      "tmplvarid": "8",
+      "value": "Have a question? Contact us"
+    },
+    {
+      "contentid": "10",
+      "tmplvarid": "9",
+      "value": "Or call us:"
+    },
+    {
+      "contentid": "12",
+      "tmplvarid": "7",
+      "value": "1"
+    },
+    {
+      "contentid": "12",
+      "tmplvarid": "8",
+      "value": "Have a question? Contact us"
+    },
+    {
+      "contentid": "12",
+      "tmplvarid": "9",
+      "value": "Or call us:"
+    },
+    {
+      "contentid": "14",
+      "tmplvarid": "7",
+      "value": "1"
+    },
+    {
+      "contentid": "14",
+      "tmplvarid": "8",
+      "value": "Have a question? Contact us"
+    },
+    {
+      "contentid": "14",
+      "tmplvarid": "9",
+      "value": "Or call us:"
+    },
+    {
+      "contentid": "12",
+      "tmplvarid": "15",
+      "value": "[{\"MIGX_id\":\"1\",\"title\":\"Key contacts\",\"desc\":\"<h3 class=\\\"mb30\\\">Contact our team</h3><div class=\\\"contacts__row\\\"><div class=\\\"contacts__item\\\"><p><strong>Eldar Alishakhban oglu Pashayev</strong> — Financial Director</p><p><a href=\\\"tel:+994503343387\\\">+994 50 334 33 87</a></p></div><div class=\\\"contacts__item\\\"><p><strong>Roman Alekseevich Eltyshev</strong> — Foreign Economic Activity Manager</p><p><a href=\\\"tel:+79822391339\\\">+7 982 239 13 39</a></p></div><div class=\\\"contacts__item\\\"><p><strong>Jamilya Salimovna Mikhaylova</strong> — Secretary</p><p><a href=\\\"tel:+994504374550\\\">+994 50 437 45 50</a></p></div></div>\"},{\"MIGX_id\":\"2\",\"title\":\"Office contacts\",\"desc\":\"<p><a href=\\\"tel:+994502091187\\\">+994 50 209 11 87</a><br><a href=\\\"mailto:info@flazer.az\\\">info@flazer.az</a></p><p>12 B. Buniadova Street, Bakikhanov settlement, Baku, Azerbaijan, AZ1040</p><p>Monday–Friday: 09:00–18:00</p>\"},{\"MIGX_id\":\"3\",\"title\":\"Production location\",\"desc\":\"<p><iframe style=\\\"border: 0;\\\" src=\\\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3037.067104362528!2d49.93981531525828!3d40.429512979363565!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x86d13f231af5c8a!2zNDDCsDI1JzQ2LjMiTiA0OcKwNTYnMzEuMiJF!5e0!3m2!1sru!2sru!4v1638243355689!5m2!1sru!2sru\\\" width=\\\"100%\\\" height=\\\"450\\\" allowfullscreen=\\\"allowfullscreen\\\" loading=\\\"lazy\\\"></iframe></p>\"}]"
+    },
+    {
+      "contentid": "7",
+      "tmplvarid": "16",
+      "value": "[{\"MIGX_id\":\"1\",\"title\":\"Director's appeal\",\"desc\":\"<blockquote>\\n<p><span style=\\\"font-family: arial, helvetica, sans-serif;\\\"><strong><em>Dear colleagues! Dear friends!</em></strong></span></p>\\n<p><span style=\\\"font-family: arial, helvetica, sans-serif;\\\"><em>Thank you for your attention to our Company. \\\"<strong>FLAZER\\\" is one of the largest enterprises in Azerbaijan for the production of corrugated cardboard and packaging from it.</strong> Our activity is based on the principles of an individual approach to each client and improving the quality of the service provided, because each client for us is a new page in the history of our success. </em></span></p>\\n<p><span style=\\\"font-family: arial, helvetica, sans-serif;\\\"><em>Striving to meet customer requirements and a high level of professionalism allows us to create unique products and implement the most complex projects. </em></span></p>\\n<p><span style=\\\"font-family: arial, helvetica, sans-serif;\\\"><em>The main task of our corporate website is to acquaint you with the history of the creation of our Company, areas of activity and the latest news. You can get acquainted with the catalog of our products and services that we offer.</em></span></p>\\n<p><strong><em>We are sincerely glad to see you on our official website!</em></strong></p>\\n<p><strong><em>General Director of FLAZER Kuliyev Elshad Farhad oglu</em></strong></p>\\n</blockquote>\"},{\"MIGX_id\":\"2\",\"title\":\"Key employees of our company\",\"desc\":\"<ul>\\n<li>General Director &ndash; Elshad Farhad oglu Kuliyev</li>\\n<li>Director of Economics &ndash; Eldar Alishakhban oglu Pashayev</li>\\n<li>Production Director &ndash; Allahverdi Yusuf oglu Hajiyev</li>\\n<li>Representative for CIS countries &ndash; Roman Alekseevich Eltyshev</li>\\n<li>Head of Marketing &ndash; Ilgar Mammad oglu Huseynov</li>\\n<li>Head of Sales Department &ndash; Rashad Alekber oglu Mammadov</li>\\n</ul>\"},{\"MIGX_id\":\"3\",\"title\":\"The history of the company's creation\",\"desc\":\"<p><span style=\\\"font-family: arial, helvetica, sans-serif;\\\">The company was founded in <strong>2018.</strong>&nbsp; We have our own production site equipped with modern equipment for the production of three-layer, five-layer and micro-corrugated cardboard, as well as packages in a wide range.</span></p>\\n<p><span style=\\\"font-family: arial, helvetica, sans-serif;\\\">At the initial stage of the work, a plan for the reconstruction of the main production site was agreed and approved. Construction work has begun, redevelopment of premises, supply of necessary utility lines have been carried out.</span></p>\\n<p><span style=\\\"font-family: arial, helvetica, sans-serif;\\\">At the further stages of the work, deliveries of the J.S.Machine 2500 mm corrugated unit and related equipment for the production of packaging containers, installation of equipment at the production site, as well as the supply of a steam boiler for the corrugated unit were carried out. Then the zoning of warehouses for raw materials and finished products was carried out.</span></p>\\n<p><span style=\\\"font-family: arial, helvetica, sans-serif;\\\">Then the first commissioning works were carried out on the main and related equipment. The organizational structure of personnel management was formed, and the implementation of the procurement program began. The last stage of the factory's creation consisted in forming a portfolio of clients, signing cooperation agreements and bringing the main equipment to production capacity.</span></p>\"},{\"MIGX_id\":\"4\",\"title\":\"Features of FLAZER production\",\"desc\":\"<div class=\\\"row\\\">\\n<div class=\\\"col-md-6\\\">\\n<div class=\\\"page-block2__inner\\\">\\n<h4><span style=\\\"font-family: arial, helvetica, sans-serif;\\\"><em>Functionality</em></span></h4>\\n<p>&nbsp;</p>\\n<p><span style=\\\"font-family: arial, helvetica, sans-serif;\\\">From the development of the layout and die-cutting, to full-color coloring and assembly of the box.</span></p>\\n</div>\\n</div>\\n<div class=\\\"col-md-6\\\">\\n<div class=\\\"page-block2__inner\\\">\\n<h4><span style=\\\"font-family: arial, helvetica, sans-serif;\\\"><em>Scale of production</em></span></h4>\\n<p><span style=\\\"font-family: arial, helvetica, sans-serif;\\\"><strong>The total production area is 9000 sq. m</strong></span></p>\\n<p><span style=\\\"font-family: arial, helvetica, sans-serif;\\\">Modern equipment and qualified personnel are able to ensure timely fulfillment of our obligations.</span></p>\\n</div>\\n</div>\\n<div class=\\\"col-md-6\\\">\\n<div class=\\\"page-block2__inner\\\">\\n<h4><span style=\\\"font-family: arial, helvetica, sans-serif;\\\"><em>Product quality</em></span></h4>\\n<p>&nbsp;</p>\\n<p style=\\\"line-height: 2;\\\"><span style=\\\"font-family: arial, helvetica, sans-serif;\\\">All manufactured products are certified by the OTC laboratory.</span></p>\\n<p style=\\\"line-height: 2;\\\"><span style=\\\"font-family: arial, helvetica, sans-serif;\\\"><strong>Quality assurance regardless of the order volume.</strong></span></p>\\n</div>\\n</div>\\n<div class=\\\"col-md-6\\\">\\n<div class=\\\"page-block2__inner\\\">\\n<h4><span style=\\\"font-family: arial, helvetica, sans-serif;\\\"><em>Service</em></span></h4>\\n<p>&nbsp;</p>\\n<p><span style=\\\"font-family: arial, helvetica, sans-serif;\\\">The key feature of our business is customer relations. At any stage of the project, we provide professional service.</span></p>\\n<p><span style=\\\"font-family: arial, helvetica, sans-serif;\\\"><strong>Individual approach to each order.</strong></span></p>\\n</div>\\n</div>\\n</div>\"},{\"MIGX_id\":\"5\",\"title\":\"Quality control\",\"desc\":\"<p><span style=\\\"font-family: arial, helvetica, sans-serif;\\\">Ensuring high&ndash;quality production is the most important task of our development strategy. We do everything to maintain the characteristics of Flazer products at a high level, because the quality of products in modern production conditions is the most important component of the long&ndash;term efficiency of the enterprise.</span></p>\\n<p><span style=\\\"font-family: arial, helvetica, sans-serif;\\\">The Factory continuously carries out multi-stage quality control of corrugated cardboard and corrugated packaging at all stages of work according to the relevant international requirements.</span></p>\\n<p><span style=\\\"font-family: arial, helvetica, sans-serif;\\\">The main requirements of such control:</span></p>\\n<ul>\\n<li><span style=\\\"font-family: arial, helvetica, sans-serif;\\\">Annular compression test;</span></li>\\n<li><span style=\\\"font-family: arial, helvetica, sans-serif;\\\">Tensile strength;</span></li>\\n<li><span style=\\\"font-family: arial, helvetica, sans-serif;\\\">Breathability;</span></li>\\n<li><span style=\\\"font-family: arial, helvetica, sans-serif;\\\">Moisture content;</span></li>\\n<li><span style=\\\"font-family: arial, helvetica, sans-serif;\\\">Weight (analytical scales).</span></li>\\n</ul>\\n<p><span style=\\\"font-family: arial, helvetica, sans-serif;\\\">All products are certified and fully comply with the requirements of technical specifications.</span></p>\"},{\"MIGX_id\":\"6\",\"title\":\"Geography of supplies\",\"desc\":\"<p><span style=\\\"font-family: arial, helvetica, sans-serif;\\\">To date, FLAZER supplies to all regions of Azerbaijan.</span></p>\\n<p><span style=\\\"font-family: arial, helvetica, sans-serif;\\\">In the process of development, the Company plans to increase its customer base and carry out deliveries to near and far abroad.</span></p>\"}]"
+    },
+    {
+      "contentid": "7",
+      "tmplvarid": "17",
+      "value": "[{\"MIGX_id\":\"1\",\"title\":\"Corrugated Cardboard production line\",\"desc\":\"<p><span style=\\\"font-family: arial, helvetica, sans-serif;\\\">In our work, we use a corrugated unit from Hubei Jingshan Light Industrial Machinery Co., Ltd with profiles of corrugators \\\"B\\\", \\\"C\\\", \\\"E\\\". The maximum technical speed of the equipment is 150 m/min when using paper with a density of 100 &mdash; 175 g/m2 and a maximum width of 2500 mm. This set of parameters allows us to produce up to 15 million square meters of corrugated cardboard per month.</span></p>\\n<p><span style=\\\"font-family: arial, helvetica, sans-serif;\\\">An adhesive station with an indicator of the volume of glue, a drying and cooling table with an automatic cleaning device and automatic leveling of the cloth ensure constant quality of the products.</span></p>\"},{\"MIGX_id\":\"2\",\"title\":\"Equipment for the production of corrugated packaging\",\"desc\":\"<p><span style=\\\"font-family: arial, helvetica, sans-serif;\\\">For the production of corrugated packaging, we use the SG-2400 gluing machine from Kunshan Indeed Machine Co and a 4-color printer-slotter.</span></p>\"}]"
+    },
+    {
+      "contentid": "7",
+      "tmplvarid": "18",
+      "value": "Production equipment"
+    },
+    {
+      "contentid": "15",
+      "tmplvarid": "6",
+      "value": "assets/uploads/news_img/m5.jpg"
+    },
+    {
+      "contentid": "23",
+      "tmplvarid": "10",
+      "value": "assets/uploads/product/Коробка под пиццу (Fefco 426).png"
+    },
+    {
+      "contentid": "24",
+      "tmplvarid": "10",
+      "value": "assets/uploads/product/Кондитерский лоток (экономичный).png"
+    },
+    {
+      "contentid": "25",
+      "tmplvarid": "10",
+      "value": "assets/uploads/product/Кондитерский лоток (прочный).png"
+    },
+    {
+      "contentid": "26",
+      "tmplvarid": "10",
+      "value": "assets/uploads/product/Куриный лоток.png"
+    },
+    {
+      "contentid": "27",
+      "tmplvarid": "10",
+      "value": "assets/uploads/product/Лоток оберточный (Fefco 406).png"
+    },
+    {
+      "contentid": "28",
+      "tmplvarid": "10",
+      "value": "assets/uploads/product/Октобин.png"
+    },
+    {
+      "contentid": "29",
+      "tmplvarid": "10",
+      "value": "assets/uploads/product/Лоток с крышкой (Fefco 330).png"
+    },
+    {
+      "contentid": "30",
+      "tmplvarid": "10",
+      "value": "assets/uploads/product/Лоток с крышкой (Fefco 471).png"
+    },
+    {
+      "contentid": "31",
+      "tmplvarid": "10",
+      "value": "assets/uploads/product/Лоток с крышкой (Fefco 427).png"
+    }
+  ],
+  "lexicon": {
+    "loc_1": "FLAZER news",
+    "loc_3": "View",
+    "loc11": "Send an enquiry",
+    "loc_23": "Request a quote",
+    "loc_26": "Contact us",
+    "loc_32": "Call me now",
+    "loc_34": "Choose a convenient date and time for your callback",
+    "loc_search": "Search",
+    "loc_search_results": "Search results",
+    "loc_search_empty": "No results found. Try a different search term."
+  }
+}

@@ -1,0 +1,198 @@
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+
+## [1.5.1-pl] - 2026-12-07
+
+### Fixed
+- [#77] Cron notifier no longer emits warnings or caches a false hash when the error log exists but cannot be read; the previous hash is preserved for the next run.
+- [#60] `web/clear` now propagates nested processor failures instead of returning a modified success-shaped response; `web/get` also guards against missing response fields.
+- [#61] `control_frontend` fallback in the plugin now matches the transport default (`false`), so the frontend panel stays opt-in when the setting is missing.
+- [#67] Cron no longer saves the log hash after a failed mail send, so the next run retries the notification; the cron script exits with code 1 on mail errors.
+- [#58] Unreadable log failures are shown in the manager UI instead of being silently ignored; empty-path and size handling are hardened in the log reader.
+- [#57] Clearing a case-variant or symlink alias of the main log no longer deletes the main log file; only real copies are removed.
+- [#56] The manager window no longer drops `api_url`/`token` after a log refresh, so "Download" works after the window is opened and after refreshes.
+- [#62] The log message parser keeps type/file/line when the message text is empty and no longer swallows ` : N)` inside the message into the file path; the parsed message version is bumped to invalidate cached renders.
+- [#58] An unreadable error log file returns a failure with a clear message instead of a TypeError on PHP 8.
+- [#64] The empty log table is rendered from the manager lexicon instead of hardcoded Russian headers, and the Dutch lexicon no longer contains English strings.
+
+## [1.5.0-pl] - 2026-12-04
+
+The changes since 1.4.6-pl add new settings, endpoints and response fields, so the minor version is bumped instead of the patch version.
+
+### Security
+- [#44] Log downloads no longer expose the session token in the URL: the manager panel posts it to `api.php`, and denied requests return a JSON failure with HTTP 403. Session tokens are generated with `random_bytes(32)` for both manager and frontend panels.
+- [#44] Download headers are sanitized: `Content-Disposition` has no CRLF or raw control characters, and request names containing NUL bytes are rejected.
+- [#40] The public API rejects malformed token values without a TypeError.
+
+### Added
+- [#30] Optional `includeMessages: true` property in `mgr/get`: returns parsed log entries (`date`, `time`, `type`, `message`, and when present `def`, `file`, `line`). It reuses the rendered-log parse and cache and is omitted from config-only requests, large logs and `web/get`.
+- [#26] Optional description for error log copies.
+- [#41] New `cache_table` system setting and a rendered-log cache.
+- [#43] Shared MODX bootstrap for all entry points and an injectable cron notifier, covered by isolated tests.
+- [#45] A single `make test` command and behavioural test suites replacing source-text assertions.
+- Expanded the CI matrix to PHP 7.4 and 8.0–8.5.
+- Added a GitHub Actions release workflow: a version tag builds the transport package on MODX 2.8.8-pl and publishes a GitHub Release with changelog notes.
+
+### Changed
+- [#44] `mgr/download` now returns a response descriptor; `api.php` streams it through `celDownloadResponder`. Permissions on the main log and on copies use one `PermissionPolicy` and one `resolveRequestedLog()`.
+- [#42] Unified relative log name normalization and validation in shared primitives for runtime, configured and request names.
+- [#41] The rendered-log cache is invalidated by file content, template, date format, language, output format and parsed message shape.
+- [#15] Active FILE log target options set in the current request are honored when locating the error log.
+- [#30] `web/get` forwards only `includeContent`, `token` and `file` to `mgr/get`.
+- [#22] Clarified the email notification setup and the global `date_format` behaviour in the documentation.
+
+### Fixed
+- [#32] Custom error log path and filename are no longer ignored.
+- [#21] Fixed the "controlErrorLog is not defined" error on manager and frontend pages.
+- [#38] Copy listing works for log targets that use a filepath prefix instead of a directory.
+- [#45] Undefined JSON flags when building the frontend inline config.
+- [#39] Config-only manager and frontend requests no longer read, render or cache the log.
+- [#44] The download processor no longer calls `header()`, `readfile()` or `die()`; it can be called through `runProcessor()` and tested without real headers.
+- [#30] Structured messages work with raw output, empty logs and legacy cache entries without extra reads.
+
+### Removed
+- [#41] Obsolete `controlerrorlog.date_format` system setting. Delete any leftover setting record manually on upgrade.
+- [#44] Direct header emission and process termination from the download processor.
+
+## [1.4.6-pl] - 2022-01-22
+
+### Fixed
+- Incorrect Smarty compilation path (#31).
+
+## [1.4.5-pl] - 2021-09-29
+
+### Fixed
+- Updating the controlErrorLog icon.
+- Parsing of fatal errors.
+
+## [1.4.4-pl] - 2021-06-22
+
+### Changed
+- Removed the Smarty compilation path definition.
+
+## [1.4.3-pl] - 2021-05-01
+
+### Fixed
+- Hashing of a missing log file.
+
+### Changed
+- MODX 3 compatibility.
+
+## [1.4.2-pl] - 2021-01-20
+
+### Fixed
+- Check for the user menu existence (#27).
+
+## [1.4.1-beta] - 2020-10-12
+
+### Added
+- `enable` system setting to manage controlErrorLog in the manager.
+
+### Fixed
+- Too large mode.
+
+### Changed
+- Restored PHP 5 support.
+
+## [1.4.0-beta] - 2020-09-04
+
+### Added
+- Formatted error log output.
+
+### Changed
+- `control_frontend` now controls the frontend log panel (useful in development mode).
+
+## [1.3.1-pl] - 2019-05-06
+
+### Added
+- Closing the window by clicking the icon.
+
+## [1.3.0-pl] - 2018-10-13
+
+### Added
+- Log copy management.
+
+## [1.2.1-pl] - 2018-02-09
+
+### Changed
+- Moved the "Make a copy" button to the left (PR #16).
+
+## [1.2.0-pl] - 2017-12-25
+
+### Added
+- "Make a copy" button that creates a timestamped copy of the error log.
+
+### Changed
+- Admin notification event switched from `OnHandleRequest` to `OnWebPageComplete`.
+
+## [1.1.3-pl] - 2017-06-30
+
+### Fixed
+- Memory error with a large log (#14).
+
+## [1.1.2-pl] - 2016-12-11
+
+### Added
+- Cron script for checking the error log (`core/components/controlerrorlog/cron/checkerrorlog.php`).
+
+### Changed
+- Code optimization.
+
+## [1.1.1-pl] - 2016-04-20
+
+### Changed
+- Updated the Dutch lexicon.
+
+## [1.1.0-pl] - 2016-04-01
+
+### Added
+- Frontend log panel and admin notification.
+
+## [1.0.5-pl] - 2015-09-21
+
+### Fixed
+- Lexicon strings with some CMPs (#6).
+
+## [1.0.4-pl] - 2015-08-27
+
+### Fixed
+- Error #5.
+
+## [1.0.3-pl] - 2015-08-25
+
+### Added
+- Per-minute error log check that can be disabled.
+- `last_lines`, `refresh_freq` and `auto_refresh` system settings.
+
+### Changed
+- The window closes on icon click and refreshes the log when opened.
+
+## [1.0.2-pl] - 2015-08-10
+
+### Removed
+- Table creation script.
+
+## [1.0.1-pl] - 2015-08-01
+
+### Added
+- Dutch lexicon.
+
+### Changed
+- Error indicator appearance.
+
+### Fixed
+- Indicator is shown only to users with `error_log_view`.
+
+### Removed
+- Error Log button.
+
+## [1.0.0-pl]
+
+### Added
+- Initial release.

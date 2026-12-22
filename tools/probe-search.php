@@ -1,0 +1,3 @@
+<?php
+require __DIR__.'/../local-site/config.core.php';require MODX_CORE_PATH.'model/modx/modx.class.php';$m=new modX();$m->initialize('web');require MODX_CORE_PATH.'components/flazersearch/search.class.php';$s=new FlazerSearch($m);
+foreach(['en'=>['pizza','426','corrugated cardboard','production','poultry'],'ru'=>['пицца','пиццы','гофрокартон','оборудование','оплата'],'az'=>['büzməli','buzmeli','ŞİRNİYYAT','qutu','avadanlıq'],'tr'=>['oluklu','İLETİŞİM','şekerleme','sekerleme','ödeme']] as $lang=>$queries)foreach($queries as $q){$r=$s->find($q,$lang);echo json_encode([$lang,$q,array_column($r,'id'),array_column($r,'title')],JSON_UNESCAPED_UNICODE).PHP_EOL;}

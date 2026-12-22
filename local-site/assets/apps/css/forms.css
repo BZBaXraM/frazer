@@ -1,0 +1,41 @@
+.flazer-form .flazer-field-error { display:block; color:#a21d1d; font-size:14px; margin-top:5px; }
+.flazer-form [aria-invalid="true"] { border:2px solid #a21d1d; }
+.flazer-form textarea { width:100%; box-sizing:border-box; font:inherit; padding:10px; border:1px solid #999; }
+.flazer-form .flazer-consent { margin:14px 0; }
+.flazer-form .flazer-consent input, .flazer-form input[type="checkbox"] { width:auto; height:auto; margin-right:6px; }
+.flazer-form .flazer-consent a { text-decoration:underline; margin-left:6px; }
+.flazer-form .flazer-status { margin:10px 0; }
+.flazer-form .flazer-status.is-error { color:#a21d1d; }
+.flazer-form .flazer-status.is-success { color:#176b31; }
+.flazer-form button:disabled { opacity:.6; cursor:wait; }
+.flazer-form .flazer-product { margin:12px 0; }
+.flazer-form .flazer-honeypot { position:absolute; left:-10000px; width:1px; height:1px; overflow:hidden; }
+.flazer-callback .calc-row { margin-bottom:14px; }
+.flazer-form { min-width:0; }
+.flazer-form .calc-row,.flazer-form [class*="col-"] { min-width:0; }
+.flazer-form label,.flazer-form .flazer-field-error,.flazer-form .flazer-status { overflow-wrap:anywhere; }
+.flazer-form input:not([type="checkbox"]):not([type="hidden"]),.flazer-form textarea { min-height:44px; box-sizing:border-box; max-width:100%; font-size:16px; }
+.flazer-form input[type="checkbox"] { display:inline-block; flex:0 0 auto; width:20px; height:20px; vertical-align:middle; }
+.flazer-form .flazer-consent label,.flazer-form .flazer-now label { display:flex; align-items:flex-start; gap:8px; line-height:1.5; }
+.flazer-form .flazer-consent a { display:inline-block; padding-block:8px; margin-left:0; }
+.flazer-form button[type="submit"] { min-height:44px; }
+#callModal .modal-dialog { width:calc(100% - 24px); max-width:760px; margin:12px auto; min-height:calc(var(--flazer-viewport-height,100vh) - 24px); }
+#callModal { overflow:hidden; }
+#callModal .modal-content { padding-top:48px; box-sizing:border-box; max-height:calc(100vh - 24px); max-height:calc(var(--flazer-viewport-height,100dvh) - 24px); overflow:hidden; }
+#callModal .btn-close { width:44px; height:44px; top:2px; right:4px; padding:10px; box-sizing:border-box; z-index:2; }
+#callModal .btn-close:hover { transform:none; }
+#callModal .call-modal-inner { padding:0 24px 24px; overflow-y:auto; min-height:0; overscroll-behavior:contain; scroll-padding-block:16px; }
+#callModal .flazer-callback { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+#callModal .call-modal-inner form .calc-row { display:block; width:auto; margin:0; }
+#callModal .flazer-callback>.cmi-p,#callModal .flazer-callback>.flazer-product,#callModal .flazer-callback>.flazer-now,#callModal .flazer-callback>.flazer-consent,#callModal .flazer-callback>.flazer-status,#callModal .flazer-callback>div:last-child { grid-column:1 / -1; }
+#callModal .cmi-phone,#callModal .cmi-mail { max-width:100%; box-sizing:border-box; overflow-wrap:anywhere; }
+@media (max-width:600px) {
+ #callModal .modal-dialog { width:calc(100% - 16px); margin:8px auto; min-height:calc(var(--flazer-viewport-height,100vh) - 16px); }
+ #callModal .modal-content { max-height:calc(100vh - 16px); max-height:calc(var(--flazer-viewport-height,100dvh) - 16px); }
+ #callModal .call-modal-inner { padding:0 16px max(20px,env(safe-area-inset-bottom)); }
+ #callModal .flazer-callback { grid-template-columns:minmax(0,1fr); gap:14px; }
+ #callModal .cmi-phone,#callModal .cmi-mail { width:100%; margin-right:0; }
+ .flazer-form button[type="submit"] { width:100%; }
+ .yform.row { margin-inline:0; }
+ .yform>[class*="col-"] { padding-inline:0; }
+}

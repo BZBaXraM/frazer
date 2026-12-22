@@ -1,0 +1,49 @@
+# Проверки для каждого push и pull request. Render деплоит master только после них
+# (autoDeployTrigger: checksPass в render.yaml).
+name: CI
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    name: PHP and shell syntax
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: php -l (свой код, без MODX и сторонних дополнений)
+        run: |
+          docker run --rm -v "$PWD:/src:ro" -w /src php:8.4-cli sh -c \
+            'find deploy local-site/assets/apps local-site/core/components/flazer* -name "*.php" -print0 | xargs -0 -n1 -P4 php -l > /tmp/lint || { cat /tmp/lint; exit 1; }'
+      - run: for f in deploy/docker/*.sh deploy/render/*.sh; do sh -n "$f"; done
+
+  site:
+    name: Site images and smoke test
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      COMPOSE_FILE: deploy/render/compose.yaml
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose build
+      - run: docker compose up -d --wait --wait-timeout 300
+      - name: Smoke test (4 языка, формы, поиск, 404, sitemap, robots)
+        run: docker compose exec -T web php -d display_errors=1 /opt/flazer/smoke.php http://127.0.0.1:10000
+      - name: HTTPS за прокси и строка виджета
+        run: |
+          page=$(curl -fsS --max-redirs 0 -H 'Host: flazer-site.onrender.test' -H 'X-Forwarded-Proto: https' http://127.0.0.1:18085/)
+          echo "$page" | grep -F 'src="https://ai.bahram.site/widget.js"'
+      - name: Logs
+        if: failure()
+        run: docker compose logs --tail 200

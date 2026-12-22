@@ -1,0 +1,5 @@
+const fs=require('fs'),path=require('path'),crypto=require('crypto');
+const parent=path.resolve(__dirname,'../upgrade-lab/releases');const root=path.resolve(process.argv[2]||path.join(parent,'modx3-rc2'));
+if(!root.startsWith(parent+path.sep)||!/^modx3-rc\d+$/.test(path.basename(root)))throw new Error('Release directory required');
+const files=[];function walk(dir){for(const name of fs.readdirSync(dir).sort()){const p=path.join(dir,name),s=fs.lstatSync(p);if(s.isSymbolicLink())throw new Error('Unexpected symbolic link '+p);if(s.isDirectory())walk(p);else if(p!==path.join(root,'manifest.json')){const bytes=fs.readFileSync(p);files.push({path:path.relative(root,p).split(path.sep).join('/'),bytes:bytes.length,sha256:crypto.createHash('sha256').update(bytes).digest('hex').toUpperCase()});}}}walk(root);
+fs.writeFileSync(path.join(root,'manifest.json'),JSON.stringify({name:path.basename(root),source:'upgrade-lab/modx3/site',modx:'3.2.4-pl',testedPhp:'8.4.28',linuxDockerExecuted:false,files},null,2));console.log('Manifest written: '+files.length+' files');

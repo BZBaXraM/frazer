@@ -1,0 +1,34 @@
+<?php
+if(PHP_SAPI!=='cli')exit(1);$root=dirname(__DIR__);$audit=$root.'/upgrade-lab/modx3/audit/';require $root.'/upgrade-lab/modx3/site/config.core.php';require MODX_CORE_PATH.'model/modx/modx.class.php';$m=new modX();$m->initialize('mgr');require MODX_CORE_PATH.'components/flazersearch/index.class.php';$engine=new FlazerSearchEngine($m);$index=new FlazerSearchIndex($m);$checks=[];$created=[];$user=null;$languageBefore=null;$marker='qasearch3'.bin2hex(random_bytes(4));$locPath=MODX_CORE_PATH.'components/localizator3/processors/';
+function lifecycleCheck($ok,$name,$detail=''){global $checks;$checks[]=['case'=>$name,'passed'=>(bool)$ok,'detail'=>$ok?'':$detail];if(!$ok)throw new RuntimeException($name.' '.$detail);}
+function foundLife($query,$lang){global $m;return array_column((new FlazerSearch($m))->find($query,$lang),'id');}
+function processLife($action,$props,$options=[]){global $m;$r=$m->runProcessor($action,$props,$options);if($r->isError())throw new RuntimeException($action.': '.$r->getMessage());return $r;}
+try{
+ foreach(['пицце','пиццой','пиццу'] as $q)lifecycleCheck(in_array(23,foundLife($q,'ru'),true),'Russian inflection '.$q);
+ foreach(['boxes','corrugating'] as $q)lifecycleCheck(count(foundLife($q,'en'))>0,'English inflection '.$q);
+ lifecycleCheck(foundLife('pizza','ru')===[],'Foreign-language terms stay isolated');
+ lifecycleCheck(foundLife('pizza '.str_repeat('x',97),'en')===[],'Overlong token cannot broaden results');
+ lifecycleCheck(foundLife('pizza nonexistingxyzcase','en')===[],'All query words required');
+ lifecycleCheck(foundLife('pizza',"en' OR 1=1 --")===[],'Language injection rejected');
+ lifecycleCheck(!class_exists('mSearch2',false),'Legacy engine not loaded');
+ $legacyIncludes=array_filter(get_included_files(),static fn($file)=>stripos(str_replace('\\','/',$file),'/components/msearch2/')!==false);lifecycleCheck(!$legacyIncludes,'No legacy component files loaded');
+ $user=$m->newObject(\MODX\Revolution\modUser::class);$user->fromArray(['username'=>'qa_upgrade_search3_'.bin2hex(random_bytes(5)),'password'=>bin2hex(random_bytes(24)),'active'=>1]);$user->set('sudo',1);$profile=$m->newObject(\MODX\Revolution\modUserProfile::class);$profile->set('email','qa@example.invalid');$user->addOne($profile);$user->save();$user->joinGroup('Administrator',2);$m->user=$user;$user->addSessionContext('mgr');
+ foreach(['title','body'] as $kind){$r=processLife('resource/create',['pagetitle'=>'qa_upgrade_'.$marker.$kind,'alias'=>$marker.$kind,'class_key'=>\MODX\Revolution\modDocument::class,'context_key'=>'web','template'=>3,'published'=>1,'searchable'=>1,'hidemenu'=>1]);$id=(int)$r->getObject()['id'];$created[$kind]=$id;
+  if($kind==='title')lifecycleCheck(in_array($id,foundLife('qa upgrade','az'),true),'New resource default translation indexed after creation');
+  foreach(['az','en','ru','tr'] as $lang){$row=$m->getObject(\localizator3\localizatorContent::class,['resource_id'=>$id,'key'=>$lang]);$params=['resource_id'=>$id,'key'=>$lang,'active'=>1,'pagetitle'=>$kind==='title'?$marker.$lang:'Other '.$lang,'content'=>$kind==='body'?'<p>'.$marker.$lang.'</p>':'<p>Original body '.$lang.'</p>'];if($row)$params['id']=$row->id;
+   $action=$row?(class_exists('localizatorContentUpdateProcessor',false)?'localizatorContentUpdateProcessor':'mgr/content/update'):'mgr/content/create';processLife($action,$params,['processors_path'=>$locPath]);
+  }
+ }
+ $id=$created['title'];foreach(['az','en','ru','tr'] as $lang){$ids=foundLife($marker.$lang,$lang);lifecycleCheck(($ids[0]??null)===$id,'Title outranks body '.$lang);lifecycleCheck(count($ids)===2,'Both eligible fixture documents found '.$lang);}
+ $en=$m->getObject(\localizator3\localizatorContent::class,['resource_id'=>$id,'key'=>'en']);$props=$en->toArray();$props['serviceList']=json_encode([['MIGX_id'=>'1','title'=>$marker.'newblock','desc'=>'<p>Translated block</p>']]);processLife('localizatorContentUpdateProcessor',$props,['processors_path'=>$locPath]);lifecycleCheck(in_array($id,foundLife($marker.'newblock','en'),true),'Translated MIGX save updates index');lifecycleCheck(!in_array($id,foundLife($marker.'newblock','tr'),true),'Translated MIGX does not leak to another language');
+ $props['active']=0;processLife('localizatorContentUpdateProcessor',$props,['processors_path'=>$locPath]);lifecycleCheck(!in_array($id,foundLife($marker.'en','en'),true),'Inactive translation removed');$props['active']=1;processLife('localizatorContentUpdateProcessor',$props,['processors_path'=>$locPath]);
+ processLife('resource/unpublish',['id'=>$id]);lifecycleCheck((int)$engine->execute('SELECT COUNT(*) FROM `'.$engine->documents.'` WHERE resource=?',[$id])->fetchColumn()===0,'Native unpublish removes all language rows');processLife('resource/publish',['id'=>$id]);lifecycleCheck(in_array($id,foundLife($marker.'en','en'),true),'Native publish restores index');
+ processLife('resource/delete',['id'=>$id]);lifecycleCheck((int)$engine->execute('SELECT COUNT(*) FROM `'.$engine->terms.'` WHERE resource=?',[$id])->fetchColumn()===0,'Native delete clears terms');processLife('resource/undelete',['id'=>$id]);lifecycleCheck(in_array($id,foundLife($marker.'ru','ru'),true),'Native undelete restores index');
+ $language=$m->getObject(\localizator3\localizatorLanguage::class,['key'=>'tr']);$languageBefore=$language->toArray();$props=$languageBefore;$props['active']=0;processLife('mgr/language/update',$props,['processors_path'=>$locPath]);lifecycleCheck((int)$engine->execute('SELECT COUNT(*) FROM `'.$engine->documents.'` WHERE language=\'tr\'')->fetchColumn()===0,'Language deactivation removes all TR rows');processLife('mgr/language/update',$languageBefore,['processors_path'=>$locPath]);$languageBefore=null;lifecycleCheck(in_array($id,foundLife($marker.'tr','tr'),true),'Language reactivation rebuilds TR rows');
+ $row=$m->getObject(\localizator3\localizatorContent::class,['resource_id'=>$id,'key'=>'ru']);processLife('mgr/content/remove',['id'=>$row->id,'key'=>'ru'],['processors_path'=>$locPath]);lifecycleCheck(!in_array($id,foundLife($marker.'ru','ru'),true),'Removing a translation removes its result');
+}finally{
+ if($languageBefore){$r=$m->getObject(\localizator3\localizatorLanguage::class,$languageBefore['id']);$r->fromArray($languageBefore);$r->save();$m->invokeEvent('OnSaveLocalizatorLanguage',['object'=>$r]);}
+ foreach($created as $id){$m->removeCollection(\localizator3\locTemplateVarResource::class,['contentid'=>$id]);$m->removeCollection(\localizator3\localizatorContent::class,['resource_id'=>$id]);$r=$m->getObject(\MODX\Revolution\modResource::class,$id);if($r)$r->remove();$index->resource($id);}
+ if($user)$user->remove();$m->cacheManager->refresh();file_put_contents($audit.'search3-lifecycle-tests.json',json_encode($checks,JSON_PRETTY_PRINT|JSON_UNESCAPED_UNICODE));
+}
+echo count($checks)." search lifecycle checks passed; fixtures removed\n";

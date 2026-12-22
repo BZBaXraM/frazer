@@ -1,0 +1,3 @@
+const fs=require('fs');
+const files=fs.readdirSync('modx-elements/templates');
+for(const file of files){const path='modx-elements/templates/'+file;let s=fs.readFileSync(path,'utf8');if(file.startsWith('1-'))s=s.replace('{$_modx->resource.baseSliderTitle}</span></h1>','{$_modx->resource.baseSliderTitle}</h1>');if(file.startsWith('12-')){s=s.replace('{$_modx->resource.longtitle} "{$.get[\'query\']}"','{$_modx->resource.longtitle ?: $_modx->resource.pagetitle}');s=s.replace('>Искать!</button>',">{'loc_7' | lexicon}</button>");s=s.replace('value="{$.get[\'query\']}"','value="{$.get[\'query\'] | escape}"');}fs.writeFileSync(path,s);}

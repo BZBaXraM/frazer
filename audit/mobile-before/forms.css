@@ -1,0 +1,13 @@
+.flazer-form .flazer-field-error { display:block; color:#a21d1d; font-size:14px; margin-top:5px; }
+.flazer-form [aria-invalid="true"] { border:2px solid #a21d1d; }
+.flazer-form textarea { width:100%; box-sizing:border-box; font:inherit; padding:10px; border:1px solid #999; }
+.flazer-form .flazer-consent { margin:14px 0; }
+.flazer-form .flazer-consent input, .flazer-form input[type="checkbox"] { width:auto; height:auto; margin-right:6px; }
+.flazer-form .flazer-consent a { text-decoration:underline; margin-left:6px; }
+.flazer-form .flazer-status { margin:10px 0; }
+.flazer-form .flazer-status.is-error { color:#a21d1d; }
+.flazer-form .flazer-status.is-success { color:#176b31; }
+.flazer-form button:disabled { opacity:.6; cursor:wait; }
+.flazer-form .flazer-product { margin:12px 0; }
+.flazer-form .flazer-honeypot { position:absolute; left:-10000px; width:1px; height:1px; overflow:hidden; }
+.flazer-callback .calc-row { margin-bottom:14px; }

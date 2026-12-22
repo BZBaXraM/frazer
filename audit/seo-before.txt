@@ -1,0 +1,479 @@
+{"id":1,"title":"Главная","alias":"index","uri":"index","uri_override":0,"parent":0,"published":1,"class":"modDocument","content":""}
+{"id":2,"title":"Служебное","alias":"sl","uri":"sl\/","uri_override":0,"parent":0,"published":0,"class":"modDocument","content":""}
+{"id":3,"title":"robots.txt","alias":"robots","uri":"robots.txt","uri_override":0,"parent":2,"published":1,"class":"modDocument","content":"User-agent: *\r\nDisallow: \/\r\nDisallow: \/manager\/\r\nDisallow: \/assets\/components\/\r\nDisallow: \/core\/\r\nDisallow: \/mgr\/\r\nDisallow: \/connectors\/\r\nDisallow: \/index.php\r\nDisallow: *?\r\nHost: [[++http_host]]\r\nSitemap: [[++site_url]]sitemap.xml"}
+{"id":4,"title":"sitemap.xml","alias":"sitemap","uri":"sitemap.xml","uri_override":0,"parent":2,"published":1,"class":"modDocument","content":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<urlset xmlns=\"http:\/\/www.sitemaps.org\/schemas\/sitemap\/0.9\">\r\n{'!sitemapLocales' | snippet}\r\n<\/urlset>"}
+{"id":5,"title":"404","alias":"404","uri":"404","uri_override":0,"parent":2,"published":1,"class":"modDocument","content":""}
+{"id":6,"title":"Продукция","alias":"produktsiya","uri":"produktsiya\/","uri_override":0,"parent":0,"published":1,"class":"modDocument","content":""}
+{"id":7,"title":"Компания","alias":"kompaniya","uri":"kompaniya","uri_override":0,"parent":0,"published":1,"class":"modDocument","content":""}
+{"id":8,"title":"Услуги","alias":"uslugi","uri":"uslugi","uri_override":0,"parent":0,"published":1,"class":"modDocument","content":""}
+{"id":9,"title":"Клиентам","alias":"klientam","uri":"klientam","uri_override":0,"parent":0,"published":1,"class":"modDocument","content":""}
+{"id":10,"title":"Поставщикам","alias":"postavshchikam","uri":"postavshchikam","uri_override":0,"parent":0,"published":1,"class":"modDocument","content":""}
+{"id":11,"title":"Прес-центр","alias":"pres-tsentr","uri":"pres-tsentr\/","uri_override":0,"parent":0,"published":1,"class":"modDocument","content":""}
+{"id":12,"title":"Контакты","alias":"kontakty","uri":"kontakty","uri_override":0,"parent":0,"published":1,"class":"modDocument","content":""}
+{"id":13,"title":"Политика конфиденциальности","alias":"politika-konfidentsialnosti","uri":"politika-konfidentsialnosti","uri_override":0,"parent":0,"published":1,"class":"modDocument","content":""}
+{"id":14,"title":"Заключение договоров на поставку","alias":"zavershenie-stroitelstva","uri":"zavershenie-stroitelstva","uri_override":0,"parent":11,"published":1,"class":"modDocument","content":""}
+{"id":15,"title":"Завершение строительства","alias":"nachalo-stroitelstva","uri":"nachalo-stroitelstva","uri_override":0,"parent":11,"published":1,"class":"modDocument","content":""}
+{"id":16,"title":"Гофрокартон","alias":"gofrokarton","uri":"gofrokarton","uri_override":0,"parent":6,"published":1,"class":"modDocument","content":""}
+{"id":17,"title":"Гофроупаковка","alias":"gofroupakovka","uri":"gofroupakovka\/","uri_override":0,"parent":6,"published":1,"class":"modDocument","content":""}
+{"id":18,"title":"Овощной лоток (усиленный)","alias":"ovoshchnoy-lotok-usilennyy","uri":"ovoshchnoy-lotok-usilennyy","uri_override":0,"parent":17,"published":1,"class":"modDocument","content":""}
+{"id":20,"title":"Поиск","alias":"search","uri":"search","uri_override":0,"parent":2,"published":1,"class":"modDocument","content":""}
+{"id":23,"title":"Коробка под пиццу (FEFCO 426)","alias":"pizza-qutusu-fefco-426","uri":"pizza-qutusu-fefco-426","uri_override":0,"parent":17,"published":1,"class":"modDocument","content":""}
+{"id":24,"title":"Кондитерский лоток (экономичный)","alias":"sirniyyat-qutusu-qenaetli","uri":"sirniyyat-qutusu-qenaetli","uri_override":0,"parent":17,"published":1,"class":"modDocument","content":""}
+{"id":25,"title":"Кондитерский лоток (прочный)","alias":"sirniyyat-qutusu-davamli","uri":"sirniyyat-qutusu-davamli","uri_override":0,"parent":17,"published":1,"class":"modDocument","content":""}
+{"id":26,"title":"Куриный лоток","alias":"toyuq-mehsullari-ucun-qab","uri":"toyuq-mehsullari-ucun-qab","uri_override":0,"parent":17,"published":1,"class":"modDocument","content":""}
+{"id":27,"title":"Лоток оберточный (FEFCO 406)","alias":"bukmeli-qutu-fefco-406","uri":"bukmeli-qutu-fefco-406","uri_override":0,"parent":17,"published":1,"class":"modDocument","content":""}
+{"id":28,"title":"Октобин","alias":"oktobin","uri":"oktobin","uri_override":0,"parent":17,"published":1,"class":"modDocument","content":""}
+{"id":29,"title":"Лоток с крышкой (FEFCO 330)","alias":"qapaqli-qutu-fefco-330","uri":"qapaqli-qutu-fefco-330","uri_override":0,"parent":17,"published":1,"class":"modDocument","content":""}
+{"id":30,"title":"Лоток с крышкой (FEFCO 471)","alias":"qapaqli-qutut-fefco-471","uri":"qapaqli-qutut-fefco-471","uri_override":0,"parent":17,"published":1,"class":"modDocument","content":""}
+{"id":31,"title":"Лоток с крышкой (FEFCO 427)","alias":"qapaqli-qutut-fefco-427","uri":"qapaqli-qutut-fefco-427","uri_override":0,"parent":17,"published":1,"class":"modDocument","content":""}
+error_page=5
+friendly_urls=1
+friendly_urls_strict=0
+localizator_default_language=az
+server_protocol=http
+site_start=1
+site_status=1
+use_alias_path=0
+SNIPPET getLanguages
+$output = "";
+$pdo = $modx->getService('pdoTools');
+
+$uri = $_SERVER['REQUEST_URI'];
+if(substr($uri, 0, 1)) {
+	$uri = mb_substr($uri, 1);
+	$tmp = explode('/', $uri);
+	if($path = $tmp[0]) {
+		$tmp = $modx->getObject('localizatorLanguage', array('http_host:LIKE' => "%/{$path}/"));
+		if($tmp) {
+			$uri = str_replace("{$path}/", "", $uri);
+		}
+	}
+}
+
+$protocol = 'http://'; //изменить на https
+$languages = $modx->getIterator('localizatorLanguage', ['active' => 1]);
+foreach($languages as $language) {
+	if(mb_substr($language->http_host, -1) == '/') {
+		$placeholders = array(
+			'cultureKey'=>$language->key,
+			'active'=>$language->key == $modx->localizator_key ? 'active' : '',
+			'url'=>$protocol . $language->http_host . $uri,
+		);
+	} else {
+		$placeholders = array(
+			'cultureKey'=>$language->key,
+			'active'=>$language->key == $modx->localizator_key ? 'active' : '',
+			'url'=>$protocol . $language->http_host . '/' . $uri,
+		);
+	}
+	$output .= $pdo->getChunk($tpl, $placeholders);
+}
+
+return $output;
+SNIPPET hreflang
+$output = "";
+$default = "az"; // Указываем язык по умолчанию
+$id = $modx->resource->get('id');
+$start = $modx->getOption('site_start');
+$protocol = $modx->getOption('server_protocol').'://';
+
+$resources = $modx->runSnippet('pdoResources', [
+	'loadModels' => 'localizator',
+	'class' => 'localizatorLanguage',
+	'sortby' => 'id',
+	'limit' => '0',
+	'sortdir' => 'asc',
+	'where' => ['active' => 1],
+	'return' => 'json',
+]);
+
+if($resources) {
+	$resources = json_decode($resources);
+	foreach($resources as $resource) {
+
+		$key = $resource->key;
+		if($id != $start) {
+			$url = $resource->http_host.$modx->makeUrl($id);
+		} else {
+			$url = $resource->http_host;
+		}
+		if($key == $default) {
+			$output .= "<link rel='alternate' hreflang='x-default' href='{$protocol}{$url}' />";
+		}
+		
+		$output .= "<link rel='alternate' hreflang='{$key}' href='{$protocol}{$url}'>";
+	}
+}
+
+return $output;
+SNIPPET sitemapLocales
+$output = "";
+$resources = $modx->runSnippet('pdoResources', [
+	'parents' => 0,
+	'limit' => 0,
+	'leftJoin' => '{
+		"localizator" : {
+			"class" : "localizatorContent",
+			"alias" : "localizator",
+			"on" : "localizator.resource_id = modResource.id"
+		}
+	}',
+	'select' => '{ "localizator" : "modResource.*, localizator.*, modResource.id" }',
+	'where' => [
+		'localizator.key' => $modx->localizator_key,
+		'localizator.active' => 1,
+	],
+	'return' => 'json',
+]);
+
+if($resources) {
+	$resources = json_decode($resources);
+	foreach($resources as $resource) {
+
+		$url = $modx->config['site_url'] . $resource->uri;
+		$changefreq = 'weekly';
+		$priority = '0.5';
+
+		$lastmod = date('Y-m-d', $resource->editedon ?: $resource->createdon);
+
+		if(in_array($resource->parent, [3, 7, 11])) $changefreq = 'hourly';
+
+		if(in_array($resource->id, [13])) $priority = '1.0';
+
+		$output .= "
+		<url>
+		<loc>{$url}</loc>
+		<lastmod>{$lastmod}</lastmod>
+		<changefreq>{$changefreq}</changefreq>
+		<priority>{$priority}</priority>
+		</url>
+		";
+	}
+}
+
+return $output;
+PLUGIN localizator
+/* @var modX $modx */
+/* @var localizator $localizator */
+$localizator = $modx->getService('localizator');
+switch($modx->event->name) {
+    case 'OnTVFormPrerender':
+        $modx->controller->addLexiconTopic('localizator:default');
+        $modx->controller->addHtml('
+            <script type="text/javascript">
+                Ext.ComponentMgr.onAvailable("modx-panel-tv", function(config) {
+                    Ext.ComponentMgr.onAvailable("modx-tv-form", function() {
+                        this.items[1].items[1].items.push({
+                            xtype: "xcheckbox"
+                            ,boxLabel: _("tv_localizator_enabled")
+                            ,description: _("tv_localizator_enabled_msg")
+                            ,name: "localizator_enabled"
+                            ,id: "modx-tv-localizator_enabled"
+                            ,inputValue: 1
+                            ,checked: config.record.localizator_enabled || false
+                        });
+                    });
+                });
+            </script>
+            ');
+        break;
+    case 'OnDocFormPrerender':
+        if ($mode == 'upd' && $resource instanceof modResource){
+            $modx->controller->addLexiconTopic('localizator:default');
+            $modx->controller->addCss($localizator->config['cssUrl'] . 'mgr/main.css');
+            $modx->controller->addCss($localizator->config['cssUrl'] . 'mgr/bootstrap.buttons.css');
+            $modx->controller->addJavascript($localizator->config['jsUrl'] . 'mgr/localizator.js');
+            $modx->controller->addJavascript($localizator->config['jsUrl'] . 'mgr/misc/utils.js');
+            $modx->controller->addJavascript($localizator->config['jsUrl'] . 'mgr/misc/combo.js');
+            $modx->controller->addJavascript($localizator->config['jsUrl'] . 'mgr/widgets/content.grid.js');
+            $modx->controller->addHtml('
+            <script type="text/javascript">
+                localizator.config = ' . json_encode($localizator->config) . ';
+                localizator.config.connector_url = "' . $localizator->config['connectorUrl'] . '";
+                localizator.config.resource_template = "' . $resource->get('template') . '";
+                Ext.ComponentMgr.onAvailable("modx-resource-tabs", function() {
+                    this.on("beforerender", function() {
+                        this.add({
+                            title: _("localizator_tab"),
+                            id: "localizator-resource-tab",
+                            items: [{
+                                xtype: "localizator-grid-content",
+                                cls: "main-wrapper",
+                                resource_id: ' . $id . ',
+                            }]
+                        });
+                    });
+                });
+            </script>
+            ');
+        }
+        break;
+
+    case 'OnMODXInit':
+        $include = include_once($localizator->config['modelPath'] . 'localizator/plugin.mysql.inc.php');
+        if (is_array($include)) {
+            foreach ($include as $class => $map){
+                if (!isset($modx->map[$class])) {
+                    $modx->loadClass($class);
+                }
+                if (isset($modx->map[$class])) {
+                    foreach ($map as $key => $values) {
+                        $modx->map[$class][$key] = array_merge($modx->map[$class][$key], $values);
+                    }
+                }
+            }
+        }
+
+        $isAjax = !empty($_SERVER['HTTP_X_REQUESTED_WITH']) && $_SERVER['HTTP_X_REQUESTED_WITH'] == 'XMLHttpRequest';
+        if ($modx->getOption('friendly_urls') && $isAjax && isset($_SERVER['HTTP_REFERER'])){
+            $referer = parse_url($_SERVER['HTTP_REFERER']);
+            if (stripos($referer['path'], MODX_MANAGER_URL) === 0) return;
+            $localizator->findLocalization($referer['host'], ltrim($referer['path'], '/'));
+        }
+        break;
+
+    case 'OnHandleRequest':
+        if($modx->context->key == 'mgr' || !$modx->getOption('friendly_urls')) return;
+        $q_var = $modx->getOption('request_param_alias', null, 'q');
+        $localizator->findLocalization($_SERVER['HTTP_HOST'], $_REQUEST[$q_var]);
+        break;
+
+    case 'OnPageNotFound':
+        $localizator_key = $modx->localizator_key;
+        $q_var = $modx->getOption('request_param_alias', null, 'q');
+        $request = &$_REQUEST[$q_var];
+        if($request == $localizator_key) {
+            $modx->sendRedirect($request . '/', array('responseCode' => 'HTTP/1.1 301 Moved Permanently'));
+        } else if (preg_match('/^('.$localizator_key.')\//i', $request)) {
+            $request = preg_replace('/^'.$localizator_key.'\//', '', $request);
+        }
+        $resource_id = (!$request) ? $modx->getOption('site_start', null, 1) : $localizator->findResource($request);
+        if($modx->getObject('modResource',['id' => $resource_id, 'deleted' => 0, 'published' => 1])){
+            $modx->sendForward($resource_id);
+        }
+        break;
+
+    case 'OnLoadWebDocument':
+        $q = $modx->newQuery('localizatorContent');
+        $q->leftJoin('localizatorLanguage','localizatorLanguage', 'localizatorLanguage.key = localizatorContent.key');
+        $q->where(array(
+            'localizatorContent.resource_id' => $modx->resource->id,
+        ));
+        $q->where(array(
+            'localizatorLanguage.key' => $modx->localizator_key,
+            'OR:localizatorLanguage.cultureKey:=' => $modx->localizator_key,
+        ));
+        $content = $modx->getObject('localizatorContent', $q);
+        if($content) {
+            $placeholders = array();
+            $fields = explode(',', $modx->getOption('localizator_translate_fields'));
+            foreach($fields as $field) {
+                $value = $content->get($field);
+                if($field == 'content') {
+                    $placeholders['localizator_content'] = $value;
+                    $modx->resource->set('localizator_content', $value);
+                } else {
+                    $placeholders[$field] = $value;
+                    $modx->resource->set($field, $value);
+                }
+            }
+            foreach ($content->getTVKeys() as $field){
+                $value = $content->get($field);
+                if (!empty($value)){
+                    $value = localizatorContent::renderTVOutput($modx, $field, $value, $modx->resource->id);
+                    $modx->resource->_fieldMeta[$field] = [
+                        'dbtype' => 'mediumtext',
+                        'phptype' => 'string',
+                    ];
+                    
+                    $placeholders[$field] = $value;
+                    $modx->resource->set($field, $value);
+                }
+            }
+            $modx->setPlaceholders($placeholders, '*');
+        }
+        //$modx->resource->cacheable = false;
+        break;
+        
+    case 'OnDocFormSave':
+        if ($mode == 'new'){
+            if ($key = $modx->getOption('localizator_default_language', null, false, true)){
+                if ($fields = $modx->getOption('localizator_translate_fields', null, false, true)){
+                    //if (!$content = $modx->getObject('localizatorContent', ['resource_id' => $resource->get('id'), 'key' => $key])){
+                        $content = $modx->newObject('localizatorContent');
+                        $content->set('resource_id', $resource->get('id'));
+                        $content->set('key', $key);
+                    //}
+                    $fields = array_map('trim', explode(',', $fields));
+                    foreach ($fields as $field) {
+                        if (isset($resource->_fieldMeta[$field])){
+                            $v = $resource->get($field);
+                            if ($v){
+                                $content->set($field, $v);
+                            }
+                        }
+                    }
+                    foreach ($content->getTVKeys() as $field){
+                        //if (!in_array($field, $fields)) continue;
+                        $v = $resource->getTVValue($field);
+                        if ($v){
+                            $content->set($field, $v);
+                        }
+                    }
+                    $content->save();
+                }
+            }
+        }
+        elseif (in_array($resource->get('class_key'), array('modStaticResource', 'modSymLink', 'modWebLink'))){
+            $upd = $modx->prepare("UPDATE ".$modx->getTableName('localizatorContent')." SET `content` = ? WHERE `resource_id` = ?");
+            $upd->execute(array($resource->get('content'), $resource->get('id')));
+        }
+        break;
+
+    case 'OnEmptyTrash':
+        if (!empty($ids)){
+            $modx->removeCollection('localizatorContent', array('resource_id:IN' => $ids));
+            $modx->removeCollection('locTemplateVarResource', array('contentid:IN' => $ids));
+        }
+        break;
+
+    case 'mse2OnBeforeSearchIndex':
+        $keys = $mSearch2->fields;
+        unset($keys['comment']);
+
+        if ($contents = $modx->getCollection('localizatorContent', array('resource_id' => $resource->id))) {
+            foreach ($contents as $content) {
+                foreach ($keys as $k => $v) {
+                    $field = $k;
+                    if (strpos($field, 'tv_') !== false) {
+                        $field = substr($field, 3);
+                    }
+                    $value = $content->get($field);
+                    // Если поле заполнено
+                    if (!empty($value)) {
+                        $field_key = $content->key . '-' . $k;
+                        $mSearch2->fields[$field_key] = $v;
+                        $resource->set($field_key, $value);
+                    }
+                }
+            }
+        }
+        break;
+
+    case 'pdoToolsOnFenomInit':
+        /** @var Fenom $fenom */
+        $pdo = $modx->getService('pdoTools');
+
+        $fenom->addModifier('locfield', function ($id, $field = null) use ($pdo, $modx) {
+            /** @var modResource $resource */
+            if (empty($id)) {
+                $resource = $modx->resource;
+            } elseif (!is_numeric($id)) {
+                $field = $id;
+                $resource = $modx->resource;
+            } elseif (!$resource = $pdo->getStore($id, 'resource')) {
+                $resource = $modx->getObject('modResource', $id);
+                $pdo->setStore($id, $resource, 'resource');
+            }
+
+            if (!$resource)
+                return '';
+
+            $id = $resource->get('id');
+            $key = $modx->localizator_key;
+            $output = '';
+
+            if (in_array($field, array_diff(array_keys($modx->getFields('localizatorContent')), array('id', 'resource_id')))){
+                $q = $modx->newQuery("localizatorContent")
+                    ->where(array(
+                        "resource_id" => $id,
+                        "key" => $key,
+                    ))
+                    ->select($field);
+                if ($q->prepare() && $q->stmt->execute()){
+                    $output = $q->stmt->fetchColumn();
+                }
+            }
+            elseif (in_array($field, array_keys($modx->getFields('modResource')))){
+                $output = $resource->get($field);
+            }
+            elseif ($tv = $modx->getObject('modTemplateVar', array('name' => $field))){
+                if ($tv->get('localizator_enabled')){
+                    $q = $modx->newQuery("locTemplateVarResource")
+                        ->where(array(
+                            "contentid" => $id,
+                            "key" => $key,
+                            "tmplvarid" => $tv->get('id'),
+                        ))
+                        ->select('value');
+                    if ($q->prepare() && $q->stmt->execute()){
+                        if ($output = $q->stmt->fetchColumn()){
+                            $output = localizatorContent::renderTVOutput($modx, $tv, $output, $id);
+                        }
+                    }
+                }
+                else{
+                    $output = $resource->getTVValue($field);
+                }
+            }
+            return $output;
+        });
+        break;
+}
+PLUGIN firstprihod
+$eventName = $modx->event->name;
+switch($eventName) {
+    case 'OnHandleRequest':
+    	if($modx->context->get('key') == "mgr"){
+      break;
+    	}
+    	$isAjax = !empty($_SERVER['HTTP_X_REQUESTED_WITH']) && $_SERVER['HTTP_X_REQUESTED_WITH'] == 'XMLHttpRequest';
+			if ($isAjax) {
+				break;
+			}
+   // 	session_start();
+// Explicit language selection takes priority over geolocation.
+            if (preg_match('~^/(en|ru|tr|az)(?:/|$)~i', parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH), $selected)) {
+                $_SESSION['country'] = strtolower($selected[1]);
+                break;
+            }
+			$localizator = $modx->getService('localizator');
+			$country = '';
+			$ip = $_SERVER['REMOTE_ADDR'];
+			include MODX_CORE_PATH.'/elements/SxGeo/SxGeo.php';
+			$SxGeo = new SxGeo(MODX_CORE_PATH.'/elements/SxGeo/SxGeo.dat', SXGEO_MEMORY);
+			$country = $SxGeo->getCountry($ip);
+			unset($SxGeo);
+			// $ref_url = parse_url($_SERVER['HTTP_REFERER'], PHP_URL_HOST);
+			// $site_url = parse_url($modx->getOption('site_url'), PHP_URL_HOST);
+			//$modx->log(1, '$_SERVER='.print_r($_SERVER, true));
+			// $modx->log(1, '$refurl='.print_r($refurl, true));
+			// $modx->log(1, '$site_url='.print_r($site_url, true));
+			
+			$arr_lang = ['ru', 'en', 'az', 'tr'];
+		    if ($_SESSION['country'] == '') {
+		    	$_start_url = mb_strtolower(explode('/', $_SERVER['REQUEST_URI'])['1']);
+		    	if ($_start_url != mb_strtolower($country) && in_array(mb_strtolower($country), $arr_lang)) {
+		    		$_SESSION['country'] = mb_strtolower($country);
+		    		if(strlen($_start_url) == 2) {
+			    		$modx->sendRedirect('/'.$_SESSION['country'].str_replace('/'.$_start_url, '', $_SERVER['REQUEST_URI']),array('responseCode' => 'HTTP/1.1 301 Moved Permanently'));
+		    		} else {
+		    			$modx->sendRedirect('/'.$_SESSION['country'].$_SERVER['REQUEST_URI'],array('responseCode' => 'HTTP/1.1 301 Moved Permanently'));
+		    		}
+		    	} else if (in_array($_start_url, $arr_lang)) {
+		    		$_SESSION['country'] = $_start_url;
+	        	$modx->sendRedirect('/en'.str_replace('/'.$_start_url, '', $_SERVER['REQUEST_URI']),array('responseCode' => 'HTTP/1.1 301 Moved Permanently'));
+		    	} else if(strlen($_start_url) == 2) {
+	          $_SESSION['country'] = $_start_url;
+	        	$modx->sendRedirect('/en'.str_replace('/'.$_start_url, '', $_SERVER['REQUEST_URI']),array('responseCode' => 'HTTP/1.1 301 Moved Permanently'));
+		    	// }  else if (!in_array(mb_strtolower($country), $arr_lang)) {
+	      //     $_SESSION['country'] = 'en';
+	      //   	$modx->sendRedirect('/en'.$_SERVER['REQUEST_URI'],array('responseCode' => 'HTTP/1.1 301 Moved Permanently'));
+		    	} else {
+	          $_SESSION['country'] = mb_strtolower($country);
+	        	$modx->sendRedirect('/en'.$_SERVER['REQUEST_URI'],array('responseCode' => 'HTTP/1.1 301 Moved Permanently'));
+		    	}
+          
+        }
+        break;
+}

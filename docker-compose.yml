@@ -1,0 +1,87 @@
+name: flazer-dev
+
+services:
+  db:
+    image: mariadb:11.4
+    environment:
+      MARIADB_DATABASE: flazer_release3
+      MARIADB_USER: flazer
+      MARIADB_PASSWORD: ${DB_PASSWORD:-flazer_local_dev}
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:-flazer_local_root}
+    volumes:
+      - db:/var/lib/mysql
+      - ./database.sql:/docker-entrypoint-initdb.d/001-flazer.sql:ro
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  web:
+    build:
+      context: ./deploy/docker
+      dockerfile: Dockerfile.dev
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DB_HOST: db
+      DB_NAME: flazer_release3
+      DB_USER: flazer
+      DB_PASSWORD: ${DB_PASSWORD:-flazer_local_dev}
+      SITE_ORIGIN: http://127.0.0.1:${APP_PORT:-8084}
+      ASSISTANT_UPSTREAM_URL: http://assistant:3030
+    ports:
+      - "127.0.0.1:${APP_PORT:-8084}:80"
+    volumes:
+      - ./local-site:/var/www/html
+      - core-cache:/var/www/html/core/cache
+      - thumbnails:/var/www/html/assets/cache_image
+      - state:/var/lib/flazer
+
+  assistant-db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: flazer_ai
+      POSTGRES_USER: flazer_ai
+      POSTGRES_PASSWORD: ${ASSISTANT_DB_PASSWORD:-flazer_ai_local_dev}
+    volumes:
+      - assistant-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U flazer_ai -d flazer_ai"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  assistant:
+    build:
+      context: ./assistant
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    depends_on:
+      assistant-db:
+        condition: service_healthy
+    env_file:
+      - path: ./assistant/.env
+        required: true
+    environment:
+      ASSISTANT_HOST: 0.0.0.0
+      ASSISTANT_PORT: 3030
+      TARGET_SITE_URL: http://web
+      PUBLIC_SITE_URL: http://127.0.0.1:${APP_PORT:-8084}
+      # Локальный стенд: админ-маршруты без ADMIN_TOKEN закрыты, сервер стартует. Рабочая среда — assistant/docker-compose.yml.
+      APP_ENV: ${ASSISTANT_APP_ENV:-development}
+      DATABASE_URL: postgres://flazer_ai:${ASSISTANT_DB_PASSWORD:-flazer_ai_local_dev}@assistant-db:5432/flazer_ai
+      # Сайт ходит к ассистенту через PHP-прокси (web → assistant:3030): доверяем X-Forwarded-For от него.
+      TRUST_PROXY: "true"
+    ports:
+      - "127.0.0.1:${ASSISTANT_PORT:-3030}:3030"
+    volumes:
+      - ./assistant/data:/app/data
+
+volumes:
+  db:
+  assistant-db:
+  core-cache:
+  thumbnails:
+  state:

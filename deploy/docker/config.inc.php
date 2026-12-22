@@ -1,0 +1,10 @@
+<?php
+$database_type='mysql';$database_server=getenv('DB_HOST')?:'db';$database_port=getenv('DB_PORT')?:'3306';$database_connection_charset='utf8mb4';
+// The Windows SQL dump contains lowercase physical table names; Linux is case-sensitive.
+$table_prefix='gnvzduzv5ost_';$dbase=getenv('DB_NAME')?:'flazer_release3';$database_user=getenv('DB_USER')?:'flazer';$database_password=getenv('DB_PASSWORD')?:'';
+$database_dsn='mysql:host='.$database_server.';port='.$database_port.';dbname='.$dbase.';charset=utf8mb4';$config_options=[];$driver_options=[];
+$lastInstallTime=1797353972;$site_id='modx6b2171f4198fd5.50950983';$site_sessionname='FLAZERRC3';$https_port='443';$uuid='e5033e96-761b-4211-be05-0e6093466b70';
+$modx_base_path=rtrim(getenv('FLAZER_BASE_PATH')?:'/var/www/html/','/').'/';$modx_base_url='/';$modx_core_path=$modx_base_path.'core/';$modx_assets_path=$modx_base_path.'assets/';$modx_assets_url='/assets/';$modx_connectors_path=$modx_base_path.'connectors/';$modx_connectors_url='/connectors/';$modx_manager_path=$modx_base_path.'manager/';$modx_manager_url='/manager/';$modx_processors_path=$modx_core_path.'src/Revolution/Processors/';
+foreach(['MODX_BASE_PATH'=>$modx_base_path,'MODX_BASE_URL'=>$modx_base_url,'MODX_CORE_PATH'=>$modx_core_path,'MODX_ASSETS_PATH'=>$modx_assets_path,'MODX_ASSETS_URL'=>$modx_assets_url,'MODX_CONNECTORS_PATH'=>$modx_connectors_path,'MODX_CONNECTORS_URL'=>$modx_connectors_url,'MODX_MANAGER_PATH'=>$modx_manager_path,'MODX_MANAGER_URL'=>$modx_manager_url,'MODX_PROCESSORS_PATH'=>$modx_processors_path] as $key=>$value)if(!defined($key))define($key,$value);
+$origin=rtrim(getenv('SITE_ORIGIN')?:'http://127.0.0.1:8084','/');$url_scheme=parse_url($origin,PHP_URL_SCHEME).'://';$http_host=parse_url($origin,PHP_URL_HOST).(parse_url($origin,PHP_URL_PORT)?':'.parse_url($origin,PHP_URL_PORT):'');$site_url=$origin.'/';
+foreach(['MODX_URL_SCHEME'=>$url_scheme,'MODX_HTTP_HOST'=>$http_host,'MODX_SITE_URL'=>$site_url,'MODX_LOG_LEVEL_FATAL'=>0,'MODX_LOG_LEVEL_ERROR'=>1,'MODX_LOG_LEVEL_WARN'=>2,'MODX_LOG_LEVEL_INFO'=>3,'MODX_LOG_LEVEL_DEBUG'=>4] as $key=>$value)if(!defined($key))define($key,$value);

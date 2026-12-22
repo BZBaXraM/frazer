@@ -1,0 +1,7 @@
+database.sql
+*.tar.gz
+manifest.json
+docker/.env
+audit/
+public_html/core/cache/
+public_html/assets/cache_image/

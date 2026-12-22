@@ -1,0 +1,33 @@
+/upgrade-lab/
+/local-runtime/
+*.sql
+*.log
+*.cookies
+*.eml
+*.zip
+*.tar.gz
+.env
+**/core/cache/
+**/core/packages/
+**/assets/cache_image/
+**/setup/
+**/core/config/config.inc.php
+**/core/config/forms.local.php
+**/core/config/assistant.local.php
+**/config.core.php
+**/.DS_Store
+**/Thumbs.db
+/audit/*fixture*.json
+/dist/
+/audit/*.json
+/audit/main3/
+!/database.sql
+**/info.php
+/assistant/data/
+**/.env
+
+# Помощник — отдельный репозиторий BZBaXraM/ai-widget
+/assistant/
+# ТЗ заказчика, отчёты о безопасности и полный дамп (*.sql выше) в репозиторий не попадают
+/*.pdf
+/CODE_REVIEW*.md

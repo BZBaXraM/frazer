@@ -1,0 +1,69 @@
+# Тестовый сайт Flazer на Render (Blueprint). Инструкция — DEPLOY_RENDER.md.
+# Помощник разворачивается отдельно, из репозитория BZBaXraM/ai-widget: https://ai.bahram.site
+
+services:
+  - type: web
+    name: flazer-site
+    runtime: docker
+    region: frankfurt # после создания не меняется; у базы должен быть тот же
+    # plan не указан: наименьший платный тариф (бесплатный засыпает)
+    branch: master
+    dockerfilePath: ./deploy/render/web.Dockerfile
+    dockerContext: .
+    healthCheckPath: /healthz
+    # Деплой только после успешных проверок GitHub Actions (.github/workflows/ci.yml)
+    autoDeployTrigger: checksPass
+    envVars:
+      - key: PORT
+        value: '10000'
+      - key: DB_HOST
+        fromService:
+          name: flazer-site-db
+          type: pserv
+          property: host
+      - key: DB_NAME
+        value: flazer_release3
+      - key: DB_USER
+        value: flazer
+      - key: DB_PASSWORD
+        fromService:
+          name: flazer-site-db
+          type: pserv
+          envVarKey: MARIADB_PASSWORD
+      # Пароль admin для /manager/: смотреть в Dashboard → flazer-site → Environment
+      - key: MODX_ADMIN_PASSWORD
+        generateValue: true
+      - key: AI_WIDGET_URL
+        value: https://ai.bahram.site/widget.js
+      # Помощник даёт ссылки на flazer.az; виджет откроет те же страницы на тестовом домене
+      - key: AI_WIDGET_SITE_ORIGIN
+        value: https://flazer.az
+      # Адрес сайта берётся из RENDER_EXTERNAL_URL. Для своего домена добавьте SITE_ORIGIN в Dashboard.
+
+  # MariaDB: управляемой MySQL на Render нет. Сервис доступен только внутри приватной сети.
+  - type: pserv
+    name: flazer-site-db
+    runtime: docker
+    region: frankfurt
+    branch: master
+    dockerfilePath: ./deploy/render/db.Dockerfile
+    dockerContext: .
+    autoDeployTrigger: checksPass
+    # База перезапускается, только когда меняется она сама
+    buildFilter:
+      paths:
+        - database.sql
+        - deploy/render/db.Dockerfile
+    disk:
+      name: flazer-site-db-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: MARIADB_DATABASE
+        value: flazer_release3
+      - key: MARIADB_USER
+        value: flazer
+      - key: MARIADB_PASSWORD
+        generateValue: true
+      - key: MARIADB_RANDOM_ROOT_PASSWORD
+        value: '1'

@@ -1,0 +1,22 @@
+<?php
+if(PHP_SAPI!=='cli')exit(1);$root=dirname(__DIR__);$isThree=($argv[1]??'')==='modx3';$lab=$root.'/upgrade-lab'.($isThree?'/modx3':'');$port=$isThree?8082:8081;require $lab.'/site/config.core.php';require MODX_CORE_PATH.'model/modx/modx.class.php';$m=new modX();$m->initialize('mgr');$m->getService('localizator');
+if(!in_array($m->getOption('dbname',$m->config,$m->getOption('dbase')),['flazer_upgrade_lab','flazer_upgrade_modx3'],true))throw new RuntimeException('Lab database required');
+$results=[];function managerCheck($ok,$name){global $results;$results[]=['case'=>$name,'passed'=>(bool)$ok];echo ($ok?'PASS ':'FAIL ').$name.PHP_EOL;}
+$password=bin2hex(random_bytes(24));$name='qa_upgrade_'.bin2hex(random_bytes(5));$user=$m->newObject('modUser');$user->fromArray(['username'=>$name,'password'=>$password,'active'=>1]);$user->set('sudo',1);$profile=$m->newObject('modUserProfile');$profile->set('fullname','Disposable upgrade QA');$profile->set('email','upgrade-qa@example.invalid');$user->addOne($profile);$user->save();$rid=null;$cookie=$lab.'/sessions/manager-qa.cookies';
+try{
+ $user->joinGroup('Administrator',2);$m->user=$user;$user->addSessionContext('mgr');
+ $classKey=$isThree?'MODX\\Revolution\\modDocument':'modDocument';
+ $r=$m->runProcessor('resource/create',['pagetitle'=>$name,'alias'=>$name,'class_key'=>$classKey,'context_key'=>'web','template'=>1,'published'=>0,'searchable'=>0]);managerCheck(!$r->isError(),'Create unpublished resource');if($r->isError())throw new RuntimeException($r->getMessage());$rid=(int)$r->getObject()['id'];
+ $r=$m->runProcessor('resource/update',['id'=>$rid,'pagetitle'=>$name.' edited','class_key'=>$classKey,'content'=>'Upgrade QA body','context_key'=>'web','template'=>1,'published'=>0,'searchable'=>0]);managerCheck(!$r->isError(),'Edit resource');
+ $row=$m->newObject('localizatorContent');$row->fromArray(['resource_id'=>$rid,'key'=>'en','active'=>1,'pagetitle'=>'QA English','content'=>'QA content']);$row->save();
+ $r=$m->runProcessor('mgr/content/update',['id'=>$row->id,'resource_id'=>$rid,'key'=>'en','pagetitle'=>'QA translation edited','content'=>'QA translated body'],['processors_path'=>MODX_CORE_PATH.'components/localizator/processors/']);$row=$m->getObject('localizatorContent',$row->id);managerCheck(!$r->isError()&&$row->pagetitle==='QA translation edited','Save translation through Localizator processor');
+ $tv=$m->getObject('modTemplateVar',['name'=>'baseSlider']);$resource=$m->getObject('modResource',$rid);$json=json_encode([['title'=>'QA MIGX block','desc'=>'QA block body']]);$resource->setTVValue($tv->id,$json);managerCheck($resource->getTVValue($tv->id)===$json,'MIGX TV JSON round trip');
+ $file=MODX_ASSETS_PATH.'uploads/'.$name.'.txt';file_put_contents($file,'Disposable upload storage check');managerCheck(file_get_contents($file)==='Disposable upload storage check','Write/read media directory');unlink($file);
+ $c=curl_init('http://127.0.0.1:'.$port.'/manager/');curl_setopt_array($c,[CURLOPT_RETURNTRANSFER=>true,CURLOPT_COOKIEJAR=>$cookie,CURLOPT_COOKIEFILE=>$cookie,CURLOPT_TIMEOUT=>30]);$initial=curl_exec($c);$d=new DOMDocument();@$d->loadHTML($initial);$x=new DOMXPath($d);$fields=[];foreach($x->query('//form[@id="modx-login-form"]//input[@type="hidden"]') as $input)$fields[$input->getAttribute('name')]=$input->getAttribute('value');$fields=array_merge($fields,['username'=>$name,'password'=>$password,'login'=>1,'login_context'=>'mgr','returnUrl'=>'/manager/']);curl_setopt_array($c,[CURLOPT_POST=>true,CURLOPT_POSTFIELDS=>http_build_query($fields),CURLOPT_FOLLOWLOCATION=>true]);$html=curl_exec($c);$code=curl_getinfo($c,CURLINFO_HTTP_CODE);unset($c);file_put_contents($lab.'/audit/manager-after-login.html',$html);managerCheck($code===200&&strpos($html,'id="modx-login-form"')===false&&strpos($html,'MODx')!==false,'Real HTTP manager login');
+ $cacheResults=[];$m->cacheManager->refresh([],$cacheResults);managerCheck(!empty($cacheResults['system_settings'])&&!empty($cacheResults['context_settings']['web']),'Clear MODX cache');
+}finally{
+ if($rid){foreach($m->getCollection('localizatorContent',['resource_id'=>$rid]) as $r)$r->remove();foreach($m->getCollection('modTemplateVarResource',['contentid'=>$rid]) as $r)$r->remove();$r=$m->getObject('modResource',$rid);if($r)$r->remove();}
+ $user->remove();if(is_file($cookie))unlink($cookie);
+ file_put_contents($lab.'/audit/manager-tests.json',json_encode($results,JSON_PRETTY_PRINT|JSON_UNESCAPED_UNICODE));
+}
+exit(count(array_filter($results,function($r){return !$r['passed'];}))?1:0);

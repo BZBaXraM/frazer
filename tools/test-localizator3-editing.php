@@ -1,0 +1,20 @@
+<?php
+if(PHP_SAPI!=='cli')exit(1);$root=dirname(__DIR__);require $root.'/upgrade-lab/modx3/site/config.core.php';require MODX_CORE_PATH.'model/modx/modx.class.php';$m=new modX();$m->initialize('mgr');$m->getService('localizator3','localizator',MODX_CORE_PATH.'components/localizator3/model/localizator3/');
+$checks=[];$resource=$m->newObject(\MODX\Revolution\modResource::class);$id=0;$marker='qa_upgrade_loc3_'.bin2hex(random_bytes(4));$path=MODX_CORE_PATH.'components/localizator3/processors/';
+function editLocCheck($ok,$name,$detail=''){global $checks;$checks[]=['case'=>$name,'passed'=>(bool)$ok,'detail'=>$ok?'':$detail];if(!$ok)throw new RuntimeException($name.' '.$detail);}
+function otherLocaleRows($m,$id,$lang){$rows=[];foreach([\localizator3\localizatorContent::class,\localizator3\locTemplateVarResource::class] as $class){$foreign=$class===\localizator3\localizatorContent::class?'resource_id':'contentid';foreach($m->getCollection($class,[$foreign=>$id,'key:!='=>$lang]) as $row)$rows[]=json_encode($row->toArray());}sort($rows);return $rows;}
+try{
+ $resource->fromArray(['pagetitle'=>$marker,'alias'=>$marker,'class_key'=>\MODX\Revolution\modDocument::class,'template'=>3,'published'=>0,'searchable'=>0,'hidemenu'=>1,'context_key'=>'web']);editLocCheck($resource->save(),'Create unpublished edit fixture');$id=(int)$resource->id;
+ foreach(['az','en','ru','tr'] as $lang){$r=$m->runProcessor('mgr/content/create',['resource_id'=>$id,'key'=>$lang,'active'=>1,'pagetitle'=>$marker.$lang,'content'=>'<p>Initial '.$lang.'</p>'],['processors_path'=>$path]);editLocCheck(!$r->isError(),'Native translation create '.$lang,$r->getMessage());}
+ foreach(['az'=>'Əlaqə üçün sınaq','en'=>'Editing test','ru'=>'Проверка перевода','tr'=>'Türkçe düzenleme'] as $lang=>$text){$row=$m->getObject(\localizator3\localizatorContent::class,['resource_id'=>$id,'key'=>$lang]);$others=otherLocaleRows($m,$id,$lang);$json=json_encode([['MIGX_id'=>'1','title'=>$text,'desc'=>'<p>'.$marker.' '.$text.'</p>']],JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES);$title=$text.' '.$marker;
+  // create.class.php already requires update.class.php; in this single CLI request
+  // invoke the loaded processor class directly (browser saves use separate requests).
+  $r=$m->runProcessor('localizatorContentUpdateProcessor',['id'=>$row->id,'resource_id'=>$id,'key'=>$lang,'active'=>'true','pagetitle'=>$title,'content'=>'<p>'.$text.'</p>','tvlocalizator_serviceList'=>$json],['processors_path'=>$path]);editLocCheck(!$r->isError(),'Native translation/TV save '.$lang,$r->getMessage());
+  $row=$m->getObject(\localizator3\localizatorContent::class,['resource_id'=>$id,'key'=>$lang]);$tv=$m->getObject(\MODX\Revolution\modTemplateVar::class,['name'=>'serviceList']);$value=$m->getObject(\localizator3\locTemplateVarResource::class,['contentid'=>$id,'key'=>$lang,'tmplvarid'=>$tv->id]);editLocCheck($row->pagetitle===$title&&$row->content==='<p>'.$text.'</p>'&&(int)$row->active===1,'UTF-8 fields/active preserved '.$lang);editLocCheck($value&&$value->value===$json,'MIGX JSON byte equality '.$lang);editLocCheck(otherLocaleRows($m,$id,$lang)===$others,'Other languages unchanged '.$lang);
+  $config=$m->runProcessor('mgr/content/getformconfig',['resource_id'=>$id,'loc_id'=>$row->id],['processors_path'=>$path]);editLocCheck(!$config->isError(),'Vue form configuration '.$lang,$config->getMessage());$object=$config->getObject();editLocCheck(($object['totalActiveLanguages']??0)===4&&($object['record']['tvlocalizator_serviceList']??null)===$json,'Vue editor sees four languages and saved MIGX '.$lang);
+ }
+}finally{
+ if($id){$m->removeCollection(\localizator3\locTemplateVarResource::class,['contentid'=>$id]);$m->removeCollection(\localizator3\localizatorContent::class,['resource_id'=>$id]);$m->removeCollection('mseWord',['resource'=>$id]);$m->removeCollection('mseIntro',['resource'=>$id]);$resource->remove();}
+ file_put_contents($root.'/upgrade-lab/modx3/audit/localizator3-editing-tests.json',json_encode($checks,JSON_PRETTY_PRINT|JSON_UNESCAPED_UNICODE));
+}
+echo count($checks)." Localizator3 editing checks passed; fixture removed\n";

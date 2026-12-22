@@ -1,0 +1,1679 @@
+{
+  "source": "audit/pre-localization.json",
+  "languages": {
+    "ru": {
+      "pages": {
+        "1": {
+          "pagetitle": "Главная",
+          "longtitle": "Главная",
+          "menutitle": "Главная",
+          "seotitle": "Главная",
+          "keywords": "",
+          "description": "Гофрокартон и упаковка FLAZER. Ознакомьтесь с нашей продукцией, производственными возможностями и услугами в Азербайджане.",
+          "content": "",
+          "introtext": "",
+          "active": "1"
+        },
+        "5": {
+          "pagetitle": "Страница не найдена",
+          "longtitle": "Страница не найдена",
+          "menutitle": "Страница не найдена",
+          "seotitle": "Страница не найдена",
+          "keywords": "",
+          "description": "FLAZER: Страница не найдена. Познакомьтесь с нашим производством гофрокартона и упаковки.",
+          "content": "<p>Запрошенная страница не найдена.</p><p><a href=\"[[~1]]\">Вернитесь на главную</a> или воспользуйтесь поиском по сайту.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "6": {
+          "pagetitle": "Продукция",
+          "longtitle": "Продукция",
+          "menutitle": "Продукция",
+          "seotitle": "Продукция",
+          "keywords": "",
+          "description": "FLAZER: Продукция. Познакомьтесь с нашим производством гофрокартона и упаковки.",
+          "content": "<p>Ознакомьтесь с нашим ассортиментом гофрокартона и упаковки. Свяжитесь с нами, чтобы обсудить требования к упаковке вашей продукции.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "7": {
+          "pagetitle": "О компании FLAZER",
+          "longtitle": "О компании FLAZER",
+          "menutitle": "О компании FLAZER",
+          "seotitle": "О компании FLAZER",
+          "keywords": "",
+          "description": "FLAZER: О компании FLAZER. Познакомьтесь с нашим производством гофрокартона и упаковки.",
+          "content": "<p>Компания <strong>FLAZER</strong> производит и продаёт гофроупаковку для различных товаров. Завод расположен в Баку и представляет собой современное производственное предприятие, выпускающее изделия из гофрокартона любой сложности.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "8": {
+          "pagetitle": "Услуги",
+          "longtitle": "Услуги",
+          "menutitle": "Услуги",
+          "seotitle": "Услуги",
+          "keywords": "",
+          "description": "FLAZER: Услуги. Познакомьтесь с нашим производством гофрокартона и упаковки.",
+          "content": "<p>Наша команда поможет подобрать материалы и конструкцию упаковки для вашей продукции. Свяжитесь с нами, чтобы обсудить ваши требования.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "9": {
+          "pagetitle": "Клиентам",
+          "longtitle": "Клиентам",
+          "menutitle": "Клиентам",
+          "seotitle": "Клиентам",
+          "keywords": "",
+          "description": "FLAZER: Клиентам. Познакомьтесь с нашим производством гофрокартона и упаковки.",
+          "content": "",
+          "introtext": "",
+          "active": "1"
+        },
+        "10": {
+          "pagetitle": "Поставщикам",
+          "longtitle": "Поставщикам",
+          "menutitle": "Поставщикам",
+          "seotitle": "Поставщикам",
+          "keywords": "",
+          "description": "FLAZER: Поставщикам. Познакомьтесь с нашим производством гофрокартона и упаковки.",
+          "content": "<p>Мы приглашаем к сотрудничеству поставщиков бумаги, картона и материалов для производства гофроупаковки.</p><p>Свяжитесь с нами и расскажите о вашей компании и поставляемых материалах. Наша команда обсудит с вами дальнейшие шаги.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "11": {
+          "pagetitle": "Новости",
+          "longtitle": "Новости",
+          "menutitle": "Новости",
+          "seotitle": "Новости",
+          "keywords": "",
+          "description": "FLAZER: Новости. Познакомьтесь с нашим производством гофрокартона и упаковки.",
+          "content": "",
+          "introtext": "Новости компании FLAZER",
+          "active": "1"
+        },
+        "12": {
+          "pagetitle": "Контакты",
+          "longtitle": "Контакты",
+          "menutitle": "Контакты",
+          "seotitle": "Контакты",
+          "keywords": "",
+          "description": "FLAZER: Контакты. Познакомьтесь с нашим производством гофрокартона и упаковки.",
+          "content": "",
+          "introtext": "",
+          "active": "1"
+        },
+        "13": {
+          "pagetitle": "Политика конфиденциальности",
+          "longtitle": "Политика конфиденциальности",
+          "menutitle": "Политика конфиденциальности",
+          "seotitle": "Политика конфиденциальности",
+          "keywords": "",
+          "description": "FLAZER: Политика конфиденциальности. Познакомьтесь с нашим производством гофрокартона и упаковки.",
+          "content": "",
+          "introtext": "",
+          "active": "1"
+        },
+        "14": {
+          "pagetitle": "Договоры на поставку",
+          "longtitle": "Договоры на поставку",
+          "menutitle": "Договоры на поставку",
+          "seotitle": "Договоры на поставку",
+          "keywords": "",
+          "description": "FLAZER: Договоры на поставку. Познакомьтесь с нашим производством гофрокартона и упаковки.",
+          "content": "<p>Уважаемые клиенты и партнёры!</p><p>В рамках подготовки к планируемому запуску производства мы начали заключать договоры на поставку сырья для производства гофрокартона и упаковки.</p><p>Для обсуждения сотрудничества свяжитесь с нашей командой через форму обращения.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "15": {
+          "pagetitle": "Завершение строительства",
+          "longtitle": "Завершение строительства",
+          "menutitle": "Завершение строительства",
+          "seotitle": "Завершение строительства",
+          "keywords": "",
+          "description": "FLAZER: Завершение строительства. Познакомьтесь с нашим производством гофрокартона и упаковки.",
+          "content": "<p>Уважаемые клиенты и партнёры!</p><p>Рады сообщить о завершении строительных работ на производственной площадке.</p><p>Подробнее об истории компании — на странице <a href=\"[[~7]]\">«О компании FLAZER»</a>. По вопросам поставки сырья посетите раздел <a href=\"[[~10]]\">«Поставщикам»</a>.</p><p><a href=\"assets/uploads/news_img/m1.jpg\" data-fancybox=\"gallery\"><img src=\"assets/uploads/news_img/m1.jpg\" alt=\"Строительство производственной площадки FLAZER\" loading=\"lazy\"></a></p><p><a href=\"assets/uploads/news_img/m2.jpg\" data-fancybox=\"gallery\"><img src=\"assets/uploads/news_img/m2.jpg\" alt=\"Строительство производственной площадки FLAZER\" loading=\"lazy\"></a></p><p><a href=\"assets/uploads/news_img/m3.jpg\" data-fancybox=\"gallery\"><img src=\"assets/uploads/news_img/m3.jpg\" alt=\"Строительство производственной площадки FLAZER\" loading=\"lazy\"></a></p><p><a href=\"assets/uploads/news_img/m4.jpg\" data-fancybox=\"gallery\"><img src=\"assets/uploads/news_img/m4.jpg\" alt=\"Строительство производственной площадки FLAZER\" loading=\"lazy\"></a></p><p><a href=\"assets/uploads/news_img/m5.jpg\" data-fancybox=\"gallery\"><img src=\"assets/uploads/news_img/m5.jpg\" alt=\"Строительство производственной площадки FLAZER\" loading=\"lazy\"></a></p><p><a href=\"assets/uploads/news_img/m7.jpg\" data-fancybox=\"gallery\"><img src=\"assets/uploads/news_img/m7.jpg\" alt=\"Строительство производственной площадки FLAZER\" loading=\"lazy\"></a></p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "16": {
+          "pagetitle": "Гофрокартон",
+          "longtitle": "Гофрокартон",
+          "menutitle": "Гофрокартон",
+          "seotitle": "Гофрокартон",
+          "keywords": "",
+          "description": "FLAZER: Гофрокартон. Познакомьтесь с нашим производством гофрокартона и упаковки.",
+          "content": "<p>Гофрокартон — лёгкий упаковочный материал, состоящий из плоских и гофрированных слоёв. FLAZER производит трёхслойный и пятислойный гофрокартон.</p><h2>Профили гофры</h2><ul><li><strong>Профиль E:</strong> микрогофрокартон для компактной упаковки, сложных форм и печатного оформления.</li><li><strong>Профиль B:</strong> подходит для упаковки жёсткой тары и небольших коробок сложной конструкции.</li><li><strong>Профиль C:</strong> распространённый профиль с амортизирующими свойствами для более тяжёлых товаров.</li></ul><p>Свяжитесь с нами, чтобы обсудить материал и профиль гофры для вашей упаковки.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "17": {
+          "pagetitle": "Гофроупаковка",
+          "longtitle": "Гофроупаковка",
+          "menutitle": "Гофроупаковка",
+          "seotitle": "Гофроупаковка",
+          "keywords": "",
+          "description": "FLAZER: Гофроупаковка. Познакомьтесь с нашим производством гофрокартона и упаковки.",
+          "content": "<p>Ознакомьтесь с ассортиментом гофроупаковки и выберите товар, чтобы узнать подробнее. Свяжитесь с нашей командой для обсуждения ваших требований.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "18": {
+          "pagetitle": "Усиленный овощной лоток",
+          "longtitle": "Усиленный овощной лоток",
+          "menutitle": "Усиленный овощной лоток",
+          "seotitle": "Усиленный овощной лоток",
+          "keywords": "",
+          "description": "FLAZER: Усиленный овощной лоток. Познакомьтесь с нашим производством гофрокартона и упаковки.",
+          "content": "<p>Простая и прочная конструкция для более тяжёлых продуктов. Подходит для перевозки и хранения овощей и фруктов.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "20": {
+          "pagetitle": "Поиск",
+          "longtitle": "Поиск",
+          "menutitle": "Поиск",
+          "seotitle": "Поиск",
+          "keywords": "",
+          "description": "FLAZER: Поиск. Познакомьтесь с нашим производством гофрокартона и упаковки.",
+          "content": "",
+          "introtext": "",
+          "active": "1"
+        },
+        "23": {
+          "pagetitle": "Коробка для пиццы (FEFCO 426)",
+          "longtitle": "Коробка для пиццы (FEFCO 426)",
+          "menutitle": "Коробка для пиццы (FEFCO 426)",
+          "seotitle": "Коробка для пиццы (FEFCO 426)",
+          "keywords": "",
+          "description": "FLAZER: Коробка для пиццы (FEFCO 426). Познакомьтесь с нашим производством гофрокартона и упаковки.",
+          "content": "<p>Прямоугольная коробка с механизмом фиксации крышки. Такая упаковка помогает сохранять свежесть и температуру выпечки и подходит для пиццы.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "24": {
+          "pagetitle": "Кондитерский лоток — экономичный",
+          "longtitle": "Кондитерский лоток — экономичный",
+          "menutitle": "Кондитерский лоток — экономичный",
+          "seotitle": "Кондитерский лоток — экономичный",
+          "keywords": "",
+          "description": "FLAZER: Кондитерский лоток — экономичный. Познакомьтесь с нашим производством гофрокартона и упаковки.",
+          "content": "<p>Универсальная упаковка для перевозки и презентации продукции. Упрощённая конструкция предназначена для небольших и лёгких товаров, которым не требуется дополнительная прочность упаковки.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "25": {
+          "pagetitle": "Кондитерский лоток — усиленный",
+          "longtitle": "Кондитерский лоток — усиленный",
+          "menutitle": "Кондитерский лоток — усиленный",
+          "seotitle": "Кондитерский лоток — усиленный",
+          "keywords": "",
+          "description": "FLAZER: Кондитерский лоток — усиленный. Познакомьтесь с нашим производством гофрокартона и упаковки.",
+          "content": "<p>Универсальная упаковка для перевозки и презентации кондитерских изделий.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "26": {
+          "pagetitle": "Лоток для птицы",
+          "longtitle": "Лоток для птицы",
+          "menutitle": "Лоток для птицы",
+          "seotitle": "Лоток для птицы",
+          "keywords": "",
+          "description": "FLAZER: Лоток для птицы. Познакомьтесь с нашим производством гофрокартона и упаковки.",
+          "content": "<p>Упаковка из гофрокартона с гидрофобными добавками и вентиляционными отверстиями. Предназначена для упаковки, хранения и перевозки мяса птицы, других мясных продуктов, фруктов и овощей.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "27": {
+          "pagetitle": "Оберточный лоток (FEFCO 406)",
+          "longtitle": "Оберточный лоток (FEFCO 406)",
+          "menutitle": "Оберточный лоток (FEFCO 406)",
+          "seotitle": "Оберточный лоток (FEFCO 406)",
+          "keywords": "",
+          "description": "FLAZER: Оберточный лоток (FEFCO 406). Познакомьтесь с нашим производством гофрокартона и упаковки.",
+          "content": "<p>Лёгкая самосборная упаковка из гофрокартона, которая помогает защитить продукцию от влаги и механических повреждений при доставке.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "28": {
+          "pagetitle": "Октобин",
+          "longtitle": "Октобин",
+          "menutitle": "Октобин",
+          "seotitle": "Октобин",
+          "keywords": "",
+          "description": "FLAZER: Октобин. Познакомьтесь с нашим производством гофрокартона и упаковки.",
+          "content": "<p>Прочная транспортная упаковка из гофрокартона для хранения и перевозки тяжёлых грузов, в том числе гранулированных и порошкообразных продуктов.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "29": {
+          "pagetitle": "Коробка с крышкой (FEFCO 330)",
+          "longtitle": "Коробка с крышкой (FEFCO 330)",
+          "menutitle": "Коробка с крышкой (FEFCO 330)",
+          "seotitle": "Коробка с крышкой (FEFCO 330)",
+          "keywords": "",
+          "description": "FLAZER: Коробка с крышкой (FEFCO 330). Познакомьтесь с нашим производством гофрокартона и упаковки.",
+          "content": "<p>Коробка из двух частей: основания и съёмной крышки. Подходит для обуви, сувениров и подарков.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "30": {
+          "pagetitle": "Коробка с крышкой (FEFCO 471)",
+          "longtitle": "Коробка с крышкой (FEFCO 471)",
+          "menutitle": "Коробка с крышкой (FEFCO 471)",
+          "seotitle": "Коробка с крышкой (FEFCO 471)",
+          "keywords": "",
+          "description": "FLAZER: Коробка с крышкой (FEFCO 471). Познакомьтесь с нашим производством гофрокартона и упаковки.",
+          "content": "<p>Невысокая самосборная коробка с крышкой. Подходит для перевозки бутылок и банок.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "31": {
+          "pagetitle": "Коробка с крышкой (FEFCO 427)",
+          "longtitle": "Коробка с крышкой (FEFCO 427)",
+          "menutitle": "Коробка с крышкой (FEFCO 427)",
+          "seotitle": "Коробка с крышкой (FEFCO 427)",
+          "keywords": "",
+          "description": "FLAZER: Коробка с крышкой (FEFCO 427). Познакомьтесь с нашим производством гофрокартона и упаковки.",
+          "content": "<p>Невысокая самосборная коробка с крышкой. Подходит для перевозки бутылок и банок.</p>",
+          "introtext": "",
+          "active": "1"
+        }
+      },
+      "tvs": [
+        {
+          "contentid": "1",
+          "tmplvarid": "1",
+          "value": "ГОФРОУПАКОВКА <span>для вашей продукции</span>"
+        },
+        {
+          "contentid": "1",
+          "tmplvarid": "2",
+          "value": "<ul><li>Расскажите, какой продукт нужно упаковать</li><li>Согласуйте конструкцию и материалы</li><li>Подтвердите заказ</li><li>Получите готовую упаковку</li></ul>"
+        },
+        {
+          "contentid": "1",
+          "tmplvarid": "3",
+          "value": "Обсудить упаковку"
+        },
+        {
+          "contentid": "1",
+          "tmplvarid": "4",
+          "value": "[{\"MIGX_id\":\"3\",\"title\":\"О компании FLAZER\",\"ico\":\"assets/uploads/slider/slider1.png\",\"link\":\"7\"},{\"MIGX_id\":\"2\",\"title\":\"Наше производство\",\"ico\":\"assets/uploads/slider/slider2.jpg\",\"link\":\"7\"},{\"MIGX_id\":\"1\",\"title\":\"Информация для клиентов\",\"ico\":\"assets/uploads/slider/slider3.png\",\"link\":\"9\"}]"
+        },
+        {
+          "contentid": "14",
+          "tmplvarid": "6",
+          "value": "assets/uploads/blog/demo1.jpg"
+        },
+        {
+          "contentid": "15",
+          "tmplvarid": "6",
+          "value": "assets/uploads/news_img/m5.jpg"
+        },
+        {
+          "contentid": "1",
+          "tmplvarid": "7",
+          "value": "1"
+        },
+        {
+          "contentid": "1",
+          "tmplvarid": "8",
+          "value": "Есть вопросы? Свяжитесь с нами"
+        },
+        {
+          "contentid": "1",
+          "tmplvarid": "9",
+          "value": "Или позвоните:"
+        },
+        {
+          "contentid": "10",
+          "tmplvarid": "7",
+          "value": "1"
+        },
+        {
+          "contentid": "16",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/prod1.png"
+        },
+        {
+          "contentid": "17",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/prod2.png"
+        },
+        {
+          "contentid": "18",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/tovar1.png"
+        },
+        {
+          "contentid": "8",
+          "tmplvarid": "11",
+          "value": "[{\"MIGX_id\":\"1\",\"title\":\"Подбор материалов\",\"desc\":\"<p>Наши поставщики сырья предлагают бумагу и картон с различными техническими характеристиками. Мы анализируем требования к вашей упаковке, чтобы помочь подобрать подходящее сочетание материалов.</p>\"}]"
+        },
+        {
+          "contentid": "8",
+          "tmplvarid": "7",
+          "value": "1"
+        },
+        {
+          "contentid": "8",
+          "tmplvarid": "8",
+          "value": "Есть вопросы? Свяжитесь с нами"
+        },
+        {
+          "contentid": "8",
+          "tmplvarid": "9",
+          "value": "Или позвоните:"
+        },
+        {
+          "contentid": "9",
+          "tmplvarid": "14",
+          "value": "Как оформить заказ"
+        },
+        {
+          "contentid": "9",
+          "tmplvarid": "7",
+          "value": "1"
+        },
+        {
+          "contentid": "9",
+          "tmplvarid": "8",
+          "value": "Есть вопросы? Свяжитесь с нами"
+        },
+        {
+          "contentid": "9",
+          "tmplvarid": "12",
+          "value": "[{\"MIGX_id\":\"1\",\"title\":\"Оплата\",\"desc\":\"<p>Оплата производится на расчётный счёт компании на основании счёта. Уточните условия оплаты у нашего отдела продаж.</p>\"},{\"MIGX_id\":\"2\",\"title\":\"Сроки производства\",\"desc\":\"<p>Сроки рассчитываются индивидуально для каждого заказа. Свяжитесь с нами, чтобы обсудить ваши требования и график.</p>\"}]"
+        },
+        {
+          "contentid": "9",
+          "tmplvarid": "13",
+          "value": "[{\"MIGX_id\":\"1\",\"title\":\"1. Отправьте заявку\",\"desc\":\"<p>Воспользуйтесь формой на сайте или позвоните и расскажите, что вам нужно.</p>\"},{\"MIGX_id\":\"2\",\"title\":\"2. Уточните детали\",\"desc\":\"<p>Наш отдел продаж свяжется с вами, чтобы обсудить продукт, конструкцию упаковки и требования к заказу.</p>\"},{\"MIGX_id\":\"3\",\"title\":\"3. Согласуйте заказ\",\"desc\":\"<p>Согласуйте с нашей командой характеристики, цену и график производства.</p>\"}]"
+        },
+        {
+          "contentid": "9",
+          "tmplvarid": "9",
+          "value": "Или позвоните:"
+        },
+        {
+          "contentid": "12",
+          "tmplvarid": "7",
+          "value": "1"
+        },
+        {
+          "contentid": "12",
+          "tmplvarid": "15",
+          "value": "[{\"MIGX_id\":\"1\",\"title\":\"Основные контакты\",\"desc\":\"<h3 class=\\\"mb30\\\">Свяжитесь с нашей командой</h3><div class=\\\"contacts__row\\\"><div class=\\\"contacts__item\\\"><p><strong>Пашаев Эльдар Элишахбан оглы</strong> — Финансовый директор</p><p><a href=\\\"tel:+994503343387\\\">+994 50 334 33 87</a></p></div><div class=\\\"contacts__item\\\"><p><strong>Елтышев Роман Алексеевич</strong> — Руководитель внешнеэкономической деятельности</p><p><a href=\\\"tel:+79822391339\\\">+7 982 239 13 39</a></p></div><div class=\\\"contacts__item\\\"><p><strong>Михайлова Джамиля Салимовна</strong> — Секретарь</p><p><a href=\\\"tel:+994504374550\\\">+994 50 437 45 50</a></p></div></div>\"},{\"MIGX_id\":\"2\",\"title\":\"Контакты офиса\",\"desc\":\"<p><a href=\\\"tel:+994502091187\\\">+994 50 209 11 87</a><br><a href=\\\"mailto:info@flazer.az\\\">info@flazer.az</a></p><p>Азербайджан, Баку, посёлок Бакиханов, ул. Б. Буниадова, 12, AZ1040</p><p>Понедельник–пятница: 09:00–18:00</p>\"},{\"MIGX_id\":\"3\",\"title\":\"Расположение производства\",\"desc\":\"<p><iframe style=\\\"border: 0;\\\" src=\\\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3037.067104362528!2d49.93981531525828!3d40.429512979363565!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x86d13f231af5c8a!2zNDDCsDI1JzQ2LjMiTiA0OcKwNTYnMzEuMiJF!5e0!3m2!1sru!2sru!4v1638243355689!5m2!1sru!2sru\\\" width=\\\"100%\\\" height=\\\"450\\\" allowfullscreen=\\\"allowfullscreen\\\" loading=\\\"lazy\\\"></iframe></p>\"}]"
+        },
+        {
+          "contentid": "7",
+          "tmplvarid": "7",
+          "value": "1"
+        },
+        {
+          "contentid": "7",
+          "tmplvarid": "16",
+          "value": "[{\"MIGX_id\":\"1\",\"title\":\"Обращение директора\",\"desc\":\"<blockquote><p><strong>Уважаемые коллеги! Дорогие друзья!</strong></p><p>Благодарю вас за внимание к нашей компании. FLAZER — одно из крупнейших предприятий Азербайджана по производству гофрокартона и упаковки из него. Наша деятельность основана на индивидуальном подходе к каждому клиенту и повышении качества обслуживания: каждый клиент для нас — новая страница в истории нашего успеха.</p><p>Стремление соответствовать требованиям клиентов и высокий профессионализм позволяют нам создавать уникальные продукты и реализовывать самые сложные проекты.</p><p>Главная задача нашего корпоративного сайта — познакомить вас с историей создания компании, направлениями деятельности и последними новостями. Здесь вы можете ознакомиться с каталогом продукции и услуг.</p><p>Мы искренне рады видеть вас на нашем официальном сайте!</p><p><strong>Генеральный директор FLAZER Кулиев Эльшад Фархад оглы</strong></p></blockquote>\"},{\"MIGX_id\":\"2\",\"title\":\"Ключевые сотрудники компании\",\"desc\":\"<ul><li>Генеральный директор — Кулиев Эльшад Фархад оглы</li><li>Директор по экономике — Пашаев Эльдар Элишахбан оглы</li><li>Директор по производству — Гаджиев Аллахверди Юсуф оглы</li><li>Представитель по странам СНГ — Елтышев Роман Алексеевич</li><li>Руководитель маркетинга — Гусейнов Ильгар Мамед оглы</li><li>Руководитель отдела продаж — Мамедов Рашад Алекбер оглы</li></ul>\"},{\"MIGX_id\":\"3\",\"title\":\"История создания компании\",\"desc\":\"<p>Компания основана в <strong>2018 году</strong>. У нас есть собственная производственная площадка с современным оборудованием для выпуска трёхслойного, пятислойного и микрогофрокартона, а также широкого ассортимента упаковки.</p><p>На начальном этапе был согласован и утверждён план реконструкции основной производственной площадки. Начались строительные работы, перепланировка помещений и подведение необходимых инженерных коммуникаций.</p><p>На следующих этапах были поставлены гофроагрегат J.S.Machine шириной 2500 мм и сопутствующее оборудование для производства упаковки, выполнен монтаж оборудования, а также поставлен паровой котёл для гофроагрегата. Затем были выделены складские зоны для сырья и готовой продукции.</p><p>После этого прошли первые пусконаладочные работы на основном и сопутствующем оборудовании. Была сформирована организационная структура управления персоналом и началась реализация программы закупок. Завершающий этап создания фабрики включал формирование клиентского портфеля, подписание соглашений о сотрудничестве и вывод основного оборудования на производственную мощность.</p>\"},{\"MIGX_id\":\"4\",\"title\":\"Особенности производства FLAZER\",\"desc\":\"<div class=\\\"row\\\"><div class=\\\"col-md-6\\\"><div class=\\\"page-block2__inner\\\"><h4>Функциональность</h4><p>От разработки макета и высечки до полноцветной печати и сборки коробки.</p></div></div><div class=\\\"col-md-6\\\"><div class=\\\"page-block2__inner\\\"><h4>Масштаб производства</h4><p><strong>Общая производственная площадь — 9000 м².</strong></p><p>Современное оборудование и квалифицированный персонал позволяют своевременно выполнять обязательства.</p></div></div><div class=\\\"col-md-6\\\"><div class=\\\"page-block2__inner\\\"><h4>Качество продукции</h4><p>Вся выпускаемая продукция сертифицирована лабораторией ОТК.</p><p><strong>Гарантия качества независимо от объёма заказа.</strong></p></div></div><div class=\\\"col-md-6\\\"><div class=\\\"page-block2__inner\\\"><h4>Сервис</h4><p>Ключевая особенность нашего бизнеса — отношения с клиентами. На каждом этапе проекта мы предоставляем профессиональное обслуживание.</p><p><strong>Индивидуальный подход к каждому заказу.</strong></p></div></div></div>\"},{\"MIGX_id\":\"5\",\"title\":\"Контроль качества\",\"desc\":\"<p>Обеспечение высокого качества производства — важнейшая задача нашей стратегии развития. Мы поддерживаем характеристики продукции FLAZER на высоком уровне, поскольку качество продукции в современных условиях производства — важнейшая составляющая долгосрочной эффективности предприятия.</p><p>Фабрика непрерывно проводит многоступенчатый контроль качества гофрокартона и гофроупаковки на всех этапах работы в соответствии с применимыми международными требованиями.</p><p>Основные показатели контроля:</p><ul><li>Кольцевое сопротивление сжатию;</li><li>Прочность при растяжении;</li><li>Воздухопроницаемость;</li><li>Влажность;</li><li>Масса (аналитические весы).</li></ul><p>Вся продукция сертифицирована и полностью соответствует требованиям технических условий.</p>\"},{\"MIGX_id\":\"6\",\"title\":\"География поставок\",\"desc\":\"<p>FLAZER осуществляет поставки во все регионы Азербайджана.</p><p>В процессе развития компания планирует расширять клиентскую базу и поставлять продукцию в страны ближнего и дальнего зарубежья.</p>\"}]"
+        },
+        {
+          "contentid": "7",
+          "tmplvarid": "8",
+          "value": "Есть вопросы? Свяжитесь с нами"
+        },
+        {
+          "contentid": "7",
+          "tmplvarid": "9",
+          "value": "Или позвоните:"
+        },
+        {
+          "contentid": "7",
+          "tmplvarid": "18",
+          "value": "Производственное оборудование"
+        },
+        {
+          "contentid": "7",
+          "tmplvarid": "17",
+          "value": "[{\"MIGX_id\":\"1\",\"title\":\"Линия производства гофрокартона\",\"desc\":\"<p>В работе мы используем гофроагрегат Hubei Jingshan Light Industrial Machinery Co., Ltd с профилями гофры B, C и E. Максимальная техническая скорость оборудования — 150 м/мин при использовании бумаги плотностью 100–175 г/м² и максимальной шириной 2500 мм. Такое сочетание параметров позволяет производить до 15 миллионов квадратных метров гофрокартона в месяц.</p><p>Клеевая станция с индикатором объёма клея, сушильно-охлаждающий стол с автоматической очисткой и автоматическим выравниванием полотна обеспечивают стабильное качество продукции.</p>\"},{\"MIGX_id\":\"2\",\"title\":\"Оборудование для производства гофроупаковки\",\"desc\":\"<p>Для производства гофроупаковки мы используем склеивающую машину SG-2400 компании Kunshan Indeed Machine Co и четырёхцветный принтер-слоттер.</p>\"}]"
+        },
+        {
+          "contentid": "10",
+          "tmplvarid": "8",
+          "value": "Есть вопросы? Свяжитесь с нами"
+        },
+        {
+          "contentid": "10",
+          "tmplvarid": "9",
+          "value": "Или позвоните:"
+        },
+        {
+          "contentid": "12",
+          "tmplvarid": "8",
+          "value": "Есть вопросы? Свяжитесь с нами"
+        },
+        {
+          "contentid": "12",
+          "tmplvarid": "9",
+          "value": "Или позвоните:"
+        },
+        {
+          "contentid": "14",
+          "tmplvarid": "7",
+          "value": "1"
+        },
+        {
+          "contentid": "14",
+          "tmplvarid": "8",
+          "value": "Есть вопросы? Свяжитесь с нами"
+        },
+        {
+          "contentid": "14",
+          "tmplvarid": "9",
+          "value": "Или позвоните:"
+        },
+        {
+          "contentid": "23",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/Коробка под пиццу (Fefco 426).png"
+        },
+        {
+          "contentid": "24",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/Кондитерский лоток (экономичный).png"
+        },
+        {
+          "contentid": "25",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/Кондитерский лоток (прочный).png"
+        },
+        {
+          "contentid": "26",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/Куриный лоток.png"
+        },
+        {
+          "contentid": "27",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/Лоток оберточный (Fefco 406).png"
+        },
+        {
+          "contentid": "28",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/Октобин.png"
+        },
+        {
+          "contentid": "29",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/Лоток с крышкой (Fefco 330).png"
+        },
+        {
+          "contentid": "30",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/Лоток с крышкой (Fefco 471).png"
+        },
+        {
+          "contentid": "31",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/Лоток с крышкой (Fefco 427).png"
+        }
+      ],
+      "lexicon": {
+        "loc_1": "Новости FLAZER",
+        "loc_2": "Все новости",
+        "loc_3": "Подробнее",
+        "loc_4": "Дата публикации",
+        "loc_5": "ПРОДУКЦИЯ FLAZER",
+        "loc_6": "Вся продукция",
+        "loc_7": "Поиск по сайту",
+        "loc_8": "©2022 Flazer. Все права защищены. Копирование материалов сайта допускается со ссылкой на источник. <a href=\"{13 | url}\">Политика конфиденциальности</a>",
+        "loc_9": "Режим работы:",
+        "loc_10": "Понедельник–пятница: 09:00–18:00",
+        "loc11": "Отправить заявку",
+        "loc_12": "Азербайджан, Баку, посёлок Бакиханов, ул. Б. Буниадова, 12, AZ1040",
+        "loc_13": "Производство изделий из гофрокартона в Азербайджане. Доставка в любую точку мира.",
+        "loc_11": "Адрес:",
+        "loc_14": "+994 50 209 11 87",
+        "loc_15": "Собственное производство",
+        "loc_16": "от разработки макета и высечки до полноцветной печати и сборки.",
+        "loc_18": "от выявления потребностей и уточнения деталей до оперативной доставки.",
+        "loc_17": "Комплексный подход",
+        "loc_19": "Любой состав сырья",
+        "loc_20": "Подберём необходимый состав сырья любой сложности для вашей будущей упаковки.",
+        "loc_21": "Экологичность",
+        "loc_22": "производства соответствует концепции устойчивого развития компании.",
+        "loc_23": "Запросить предложение",
+        "loc_24": "Как вас зовут?",
+        "loc_25": "Ваш вопрос",
+        "loc_26": "Связаться с нами",
+        "loc_27": "Номер телефона",
+        "loc_28": "Я согласен на <a href=\"{13 | url}\"><b>обработку персональных данных</b></a>",
+        "loc_29": "Электронная почта:",
+        "loc_30": "info@flazer.az",
+        "loc_31": "Отправить",
+        "loc_32": "Позвонить мне сейчас",
+        "loc_33": "Введите ваше имя",
+        "loc_34": "Выберите удобные дату и время для обратного звонка",
+        "loc_35": "Или свяжитесь с нами прямо сейчас:",
+        "loc_search": "Поиск",
+        "loc_search_results": "Результаты поиска",
+        "loc_search_empty": "Ничего не найдено. Попробуйте другой запрос.",
+        "loc_close": "Закрыть"
+      }
+    },
+    "az": {
+      "pages": {
+        "1": {
+          "pagetitle": "Ana səhifə",
+          "longtitle": "Ana səhifə",
+          "menutitle": "Ana səhifə",
+          "seotitle": "Ana səhifə",
+          "keywords": "",
+          "description": "FLAZER-dən büzməli karton və qablaşdırma. Azərbaycanda məhsullarımız, istehsal imkanlarımız və xidmətlərimizlə tanış olun.",
+          "content": "",
+          "introtext": "",
+          "active": "1"
+        },
+        "5": {
+          "pagetitle": "Səhifə tapılmadı",
+          "longtitle": "Səhifə tapılmadı",
+          "menutitle": "Səhifə tapılmadı",
+          "seotitle": "Səhifə tapılmadı",
+          "keywords": "",
+          "description": "FLAZER: Səhifə tapılmadı. Büzməli karton və qablaşdırma istehsalımızla tanış olun.",
+          "content": "<p>Axtardığınız səhifə tapılmadı.</p><p><a href=\"[[~1]]\">Ana səhifəyə qayıdın</a> və ya lazım olan məlumatı tapmaq üçün saytın axtarışından istifadə edin.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "6": {
+          "pagetitle": "Məhsullar",
+          "longtitle": "Məhsullar",
+          "menutitle": "Məhsullar",
+          "seotitle": "Məhsullar",
+          "keywords": "",
+          "description": "FLAZER: Məhsullar. Büzməli karton və qablaşdırma istehsalımızla tanış olun.",
+          "content": "<p>Büzməli karton və qablaşdırma çeşidimizlə tanış olun. Məhsulunuzun qablaşdırma tələblərini müzakirə etmək üçün bizimlə əlaqə saxlayın.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "7": {
+          "pagetitle": "FLAZER haqqında",
+          "longtitle": "FLAZER haqqında",
+          "menutitle": "FLAZER haqqında",
+          "seotitle": "FLAZER haqqında",
+          "keywords": "",
+          "description": "FLAZER: FLAZER haqqında. Büzməli karton və qablaşdırma istehsalımızla tanış olun.",
+          "content": "<p><strong>FLAZER</strong> şirkəti müxtəlif məhsullar üçün büzməli karton qablaşdırma istehsal edir və satır. Bakı şəhərində yerləşən zavod istənilən mürəkkəblikdə büzməli karton məhsulları istehsal edən müasir müəssisədir.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "8": {
+          "pagetitle": "Xidmətlər",
+          "longtitle": "Xidmətlər",
+          "menutitle": "Xidmətlər",
+          "seotitle": "Xidmətlər",
+          "keywords": "",
+          "description": "FLAZER: Xidmətlər. Büzməli karton və qablaşdırma istehsalımızla tanış olun.",
+          "content": "<p>Komandamız məhsulunuz üçün material və qablaşdırma konstruksiyasını seçməyə kömək edir. Tələblərinizi müzakirə etmək üçün bizimlə əlaqə saxlayın.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "9": {
+          "pagetitle": "Müştərilər üçün",
+          "longtitle": "Müştərilər üçün",
+          "menutitle": "Müştərilər üçün",
+          "seotitle": "Müştərilər üçün",
+          "keywords": "",
+          "description": "FLAZER: Müştərilər üçün. Büzməli karton və qablaşdırma istehsalımızla tanış olun.",
+          "content": "",
+          "introtext": "",
+          "active": "1"
+        },
+        "10": {
+          "pagetitle": "Təchizatçılar üçün",
+          "longtitle": "Təchizatçılar üçün",
+          "menutitle": "Təchizatçılar üçün",
+          "seotitle": "Təchizatçılar üçün",
+          "keywords": "",
+          "description": "FLAZER: Təchizatçılar üçün. Büzməli karton və qablaşdırma istehsalımızla tanış olun.",
+          "content": "<p>Kağız, karton və büzməli qablaşdırma istehsalında istifadə olunan materialların təchizatçılarından əməkdaşlıq təkliflərini qəbul edirik.</p><p>Şirkətiniz və təchiz etdiyiniz materiallar haqqında məlumat vermək üçün bizimlə əlaqə saxlayın. Komandamız növbəti addımları sizinlə müzakirə edəcək.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "11": {
+          "pagetitle": "Xəbərlər",
+          "longtitle": "Xəbərlər",
+          "menutitle": "Xəbərlər",
+          "seotitle": "Xəbərlər",
+          "keywords": "",
+          "description": "FLAZER: Xəbərlər. Büzməli karton və qablaşdırma istehsalımızla tanış olun.",
+          "content": "",
+          "introtext": "FLAZER şirkətinin xəbərləri",
+          "active": "1"
+        },
+        "12": {
+          "pagetitle": "Əlaqə",
+          "longtitle": "Əlaqə",
+          "menutitle": "Əlaqə",
+          "seotitle": "Əlaqə",
+          "keywords": "",
+          "description": "FLAZER: Əlaqə. Büzməli karton və qablaşdırma istehsalımızla tanış olun.",
+          "content": "",
+          "introtext": "",
+          "active": "1"
+        },
+        "13": {
+          "pagetitle": "Məxfilik siyasəti",
+          "longtitle": "Məxfilik siyasəti",
+          "menutitle": "Məxfilik siyasəti",
+          "seotitle": "Məxfilik siyasəti",
+          "keywords": "",
+          "description": "FLAZER: Məxfilik siyasəti. Büzməli karton və qablaşdırma istehsalımızla tanış olun.",
+          "content": "",
+          "introtext": "",
+          "active": "1"
+        },
+        "14": {
+          "pagetitle": "Təchizat müqavilələri",
+          "longtitle": "Təchizat müqavilələri",
+          "menutitle": "Təchizat müqavilələri",
+          "seotitle": "Təchizat müqavilələri",
+          "keywords": "",
+          "description": "FLAZER: Təchizat müqavilələri. Büzməli karton və qablaşdırma istehsalımızla tanış olun.",
+          "content": "<p>Hörmətli müştərilər və tərəfdaşlar!</p><p>İstehsalın planlaşdırılan başlanmasına hazırlıq çərçivəsində büzməli karton və qablaşdırma istehsalı üçün xammal təchizatı müqavilələrinin bağlanmasına başlamışıq.</p><p>Əməkdaşlığı müzakirə etmək üçün müraciət forması vasitəsilə komandamızla əlaqə saxlayın.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "15": {
+          "pagetitle": "Tikintinin başa çatması",
+          "longtitle": "Tikintinin başa çatması",
+          "menutitle": "Tikintinin başa çatması",
+          "seotitle": "Tikintinin başa çatması",
+          "keywords": "",
+          "description": "FLAZER: Tikintinin başa çatması. Büzməli karton və qablaşdırma istehsalımızla tanış olun.",
+          "content": "<p>Hörmətli müştərilər və tərəfdaşlar!</p><p>İstehsalat sahəsində tikinti işlərinin başa çatdığını məmnuniyyətlə bildiririk.</p><p>Şirkətimizin tarixi haqqında <a href=\"[[~7]]\">FLAZER haqqında</a> səhifəsində ətraflı məlumat əldə edə bilərsiniz. Xammal təchizatı ilə bağlı müraciətlər üçün <a href=\"[[~10]]\">Təchizatçılar üçün</a> bölməsinə keçin.</p><p><a href=\"assets/uploads/news_img/m1.jpg\" data-fancybox=\"gallery\"><img src=\"assets/uploads/news_img/m1.jpg\" alt=\"FLAZER istehsalat sahəsinin tikintisi\" loading=\"lazy\"></a></p><p><a href=\"assets/uploads/news_img/m2.jpg\" data-fancybox=\"gallery\"><img src=\"assets/uploads/news_img/m2.jpg\" alt=\"FLAZER istehsalat sahəsinin tikintisi\" loading=\"lazy\"></a></p><p><a href=\"assets/uploads/news_img/m3.jpg\" data-fancybox=\"gallery\"><img src=\"assets/uploads/news_img/m3.jpg\" alt=\"FLAZER istehsalat sahəsinin tikintisi\" loading=\"lazy\"></a></p><p><a href=\"assets/uploads/news_img/m4.jpg\" data-fancybox=\"gallery\"><img src=\"assets/uploads/news_img/m4.jpg\" alt=\"FLAZER istehsalat sahəsinin tikintisi\" loading=\"lazy\"></a></p><p><a href=\"assets/uploads/news_img/m5.jpg\" data-fancybox=\"gallery\"><img src=\"assets/uploads/news_img/m5.jpg\" alt=\"FLAZER istehsalat sahəsinin tikintisi\" loading=\"lazy\"></a></p><p><a href=\"assets/uploads/news_img/m7.jpg\" data-fancybox=\"gallery\"><img src=\"assets/uploads/news_img/m7.jpg\" alt=\"FLAZER istehsalat sahəsinin tikintisi\" loading=\"lazy\"></a></p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "16": {
+          "pagetitle": "Büzməli karton",
+          "longtitle": "Büzməli karton",
+          "menutitle": "Büzməli karton",
+          "seotitle": "Büzməli karton",
+          "keywords": "",
+          "description": "FLAZER: Büzməli karton. Büzməli karton və qablaşdırma istehsalımızla tanış olun.",
+          "content": "<p>Büzməli karton düz və dalğalı qatlardan ibarət yüngül qablaşdırma materialıdır. FLAZER üçqatlı və beşqatlı büzməli karton istehsal edir.</p><h2>Dalğa profilləri</h2><ul><li><strong>E profili:</strong> yığcam qablaşdırma, mürəkkəb formalar və çaplı tərtibat üçün mikrobüzməli karton.</li><li><strong>B profili:</strong> sərt qabların və mürəkkəb konstruksiyalı kiçik qutuların qablaşdırılması üçün uyğundur.</li><li><strong>C profili:</strong> daha ağır məhsullar üçün amortizasiya təmin edən geniş yayılmış profil.</li></ul><p>Qablaşdırmanız üçün materialı və dalğa profilini müzakirə etmək üçün bizimlə əlaqə saxlayın.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "17": {
+          "pagetitle": "Büzməli qablaşdırma",
+          "longtitle": "Büzməli qablaşdırma",
+          "menutitle": "Büzməli qablaşdırma",
+          "seotitle": "Büzməli qablaşdırma",
+          "keywords": "",
+          "description": "FLAZER: Büzməli qablaşdırma. Büzməli karton və qablaşdırma istehsalımızla tanış olun.",
+          "content": "<p>Büzməli qablaşdırma çeşidimizə baxın və ətraflı məlumat üçün məhsul seçin. Tələblərinizi müzakirə etmək üçün komandamızla əlaqə saxlayın.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "18": {
+          "pagetitle": "Gücləndirilmiş tərəvəz qutusu",
+          "longtitle": "Gücləndirilmiş tərəvəz qutusu",
+          "menutitle": "Gücləndirilmiş tərəvəz qutusu",
+          "seotitle": "Gücləndirilmiş tərəvəz qutusu",
+          "keywords": "",
+          "description": "FLAZER: Gücləndirilmiş tərəvəz qutusu. Büzməli karton və qablaşdırma istehsalımızla tanış olun.",
+          "content": "<p>Daha ağır məhsullar üçün nəzərdə tutulmuş sadə və möhkəm konstruksiya. Tərəvəz və meyvələrin daşınması və saxlanması üçün uyğundur.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "20": {
+          "pagetitle": "Axtarış",
+          "longtitle": "Axtarış",
+          "menutitle": "Axtarış",
+          "seotitle": "Axtarış",
+          "keywords": "",
+          "description": "FLAZER: Axtarış. Büzməli karton və qablaşdırma istehsalımızla tanış olun.",
+          "content": "",
+          "introtext": "",
+          "active": "1"
+        },
+        "23": {
+          "pagetitle": "Pizza qutusu (FEFCO 426)",
+          "longtitle": "Pizza qutusu (FEFCO 426)",
+          "menutitle": "Pizza qutusu (FEFCO 426)",
+          "seotitle": "Pizza qutusu (FEFCO 426)",
+          "keywords": "",
+          "description": "FLAZER: Pizza qutusu (FEFCO 426). Büzməli karton və qablaşdırma istehsalımızla tanış olun.",
+          "content": "<p>Qapağın bərkidilmə mexanizmi olan düzbucaqlı qutu. Bu qablaşdırma bişmiş məhsulların təravətini və temperaturunu saxlamağa kömək edir və pizza üçün uyğundur.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "24": {
+          "pagetitle": "Şirniyyat qutusu — qənaətli",
+          "longtitle": "Şirniyyat qutusu — qənaətli",
+          "menutitle": "Şirniyyat qutusu — qənaətli",
+          "seotitle": "Şirniyyat qutusu — qənaətli",
+          "keywords": "",
+          "description": "FLAZER: Şirniyyat qutusu — qənaətli. Büzməli karton və qablaşdırma istehsalımızla tanış olun.",
+          "content": "<p>Daşınma və təqdimat üçün universal qablaşdırma. Sadələşdirilmiş konstruksiya əlavə möhkəmlik tələb etməyən kiçik və yüngül məhsullar üçün nəzərdə tutulub.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "25": {
+          "pagetitle": "Şirniyyat qutusu — gücləndirilmiş",
+          "longtitle": "Şirniyyat qutusu — gücləndirilmiş",
+          "menutitle": "Şirniyyat qutusu — gücləndirilmiş",
+          "seotitle": "Şirniyyat qutusu — gücləndirilmiş",
+          "keywords": "",
+          "description": "FLAZER: Şirniyyat qutusu — gücləndirilmiş. Büzməli karton və qablaşdırma istehsalımızla tanış olun.",
+          "content": "<p>Şirniyyat məhsullarının daşınması və təqdimatı üçün nəzərdə tutulmuş universal qablaşdırma.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "26": {
+          "pagetitle": "Quş əti üçün qab",
+          "longtitle": "Quş əti üçün qab",
+          "menutitle": "Quş əti üçün qab",
+          "seotitle": "Quş əti üçün qab",
+          "keywords": "",
+          "description": "FLAZER: Quş əti üçün qab. Büzməli karton və qablaşdırma istehsalımızla tanış olun.",
+          "content": "<p>Hidrofob əlavələri və havalandırma dəlikləri olan büzməli karton qablaşdırma. Quş əti, digər ət məhsulları, meyvə və tərəvəzlərin qablaşdırılması, saxlanması və daşınması üçün nəzərdə tutulub.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "27": {
+          "pagetitle": "Bükməli qutu (FEFCO 406)",
+          "longtitle": "Bükməli qutu (FEFCO 406)",
+          "menutitle": "Bükməli qutu (FEFCO 406)",
+          "seotitle": "Bükməli qutu (FEFCO 406)",
+          "keywords": "",
+          "description": "FLAZER: Bükməli qutu (FEFCO 406). Büzməli karton və qablaşdırma istehsalımızla tanış olun.",
+          "content": "<p>Çatdırılma zamanı məhsulları nəmdən və mexaniki zədələrdən qorumağa kömək edən yüngül, özüyığılan büzməli karton qablaşdırma.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "28": {
+          "pagetitle": "Oktobin",
+          "longtitle": "Oktobin",
+          "menutitle": "Oktobin",
+          "seotitle": "Oktobin",
+          "keywords": "",
+          "description": "FLAZER: Oktobin. Büzməli karton və qablaşdırma istehsalımızla tanış olun.",
+          "content": "<p>Ağır yüklərin, o cümlədən dənəvər və tozşəkilli məhsulların saxlanması və daşınması üçün nəzərdə tutulmuş möhkəm büzməli karton nəqliyyat qablaşdırması.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "29": {
+          "pagetitle": "Qapaqlı qutu (FEFCO 330)",
+          "longtitle": "Qapaqlı qutu (FEFCO 330)",
+          "menutitle": "Qapaqlı qutu (FEFCO 330)",
+          "seotitle": "Qapaqlı qutu (FEFCO 330)",
+          "keywords": "",
+          "description": "FLAZER: Qapaqlı qutu (FEFCO 330). Büzməli karton və qablaşdırma istehsalımızla tanış olun.",
+          "content": "<p>Altlıq və çıxarıla bilən qapaqdan ibarət ikihissəli qutu. Ayaqqabı, suvenir və hədiyyələr üçün uyğundur.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "30": {
+          "pagetitle": "Qapaqlı qutu (FEFCO 471)",
+          "longtitle": "Qapaqlı qutu (FEFCO 471)",
+          "menutitle": "Qapaqlı qutu (FEFCO 471)",
+          "seotitle": "Qapaqlı qutu (FEFCO 471)",
+          "keywords": "",
+          "description": "FLAZER: Qapaqlı qutu (FEFCO 471). Büzməli karton və qablaşdırma istehsalımızla tanış olun.",
+          "content": "<p>Qapaqlı, alçaq hündürlüklü özüyığılan qutu. Butulka və bankaların daşınması üçün uyğundur.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "31": {
+          "pagetitle": "Qapaqlı qutu (FEFCO 427)",
+          "longtitle": "Qapaqlı qutu (FEFCO 427)",
+          "menutitle": "Qapaqlı qutu (FEFCO 427)",
+          "seotitle": "Qapaqlı qutu (FEFCO 427)",
+          "keywords": "",
+          "description": "FLAZER: Qapaqlı qutu (FEFCO 427). Büzməli karton və qablaşdırma istehsalımızla tanış olun.",
+          "content": "<p>Qapaqlı, alçaq hündürlüklü özüyığılan qutu. Butulka və bankaların daşınması üçün uyğundur.</p>",
+          "introtext": "",
+          "active": "1"
+        }
+      },
+      "tvs": [
+        {
+          "contentid": "1",
+          "tmplvarid": "1",
+          "value": "BÜZMƏLİ QABLAŞDIRMA <span>məhsullarınız üçün</span>"
+        },
+        {
+          "contentid": "1",
+          "tmplvarid": "2",
+          "value": "<ul><li>Qablaşdırmaq istədiyiniz məhsul haqqında məlumat verin</li><li>Konstruksiyanı və materialları razılaşdırın</li><li>Sifarişinizi təsdiqləyin</li><li>Hazır qablaşdırmanızı alın</li></ul>"
+        },
+        {
+          "contentid": "1",
+          "tmplvarid": "3",
+          "value": "Qablaşdırmanı müzakirə edin"
+        },
+        {
+          "contentid": "1",
+          "tmplvarid": "4",
+          "value": "[{\"MIGX_id\":\"3\",\"title\":\"FLAZER haqqında\",\"ico\":\"assets/uploads/slider/slider1.png\",\"link\":\"7\"},{\"MIGX_id\":\"2\",\"title\":\"İstehsalımız\",\"ico\":\"assets/uploads/slider/slider2.jpg\",\"link\":\"7\"},{\"MIGX_id\":\"1\",\"title\":\"Müştərilər üçün məlumat\",\"ico\":\"assets/uploads/slider/slider3.png\",\"link\":\"9\"}]"
+        },
+        {
+          "contentid": "14",
+          "tmplvarid": "6",
+          "value": "assets/uploads/blog/demo1.jpg"
+        },
+        {
+          "contentid": "15",
+          "tmplvarid": "6",
+          "value": "assets/uploads/news_img/m5.jpg"
+        },
+        {
+          "contentid": "1",
+          "tmplvarid": "7",
+          "value": "1"
+        },
+        {
+          "contentid": "1",
+          "tmplvarid": "8",
+          "value": "Sualınız var? Bizimlə əlaqə saxlayın"
+        },
+        {
+          "contentid": "1",
+          "tmplvarid": "9",
+          "value": "Və ya zəng edin:"
+        },
+        {
+          "contentid": "10",
+          "tmplvarid": "7",
+          "value": "1"
+        },
+        {
+          "contentid": "16",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/prod1.png"
+        },
+        {
+          "contentid": "17",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/prod2.png"
+        },
+        {
+          "contentid": "18",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/tovar1.png"
+        },
+        {
+          "contentid": "8",
+          "tmplvarid": "11",
+          "value": "[{\"MIGX_id\":\"1\",\"title\":\"Material seçimi\",\"desc\":\"<p>Xammal təchizatçılarımız müxtəlif texniki xüsusiyyətlərə malik kağız və karton təklif edirlər. Uyğun material birləşməsini seçməyə kömək etmək üçün qablaşdırma tələblərinizi qiymətləndiririk.</p>\"}]"
+        },
+        {
+          "contentid": "8",
+          "tmplvarid": "7",
+          "value": "1"
+        },
+        {
+          "contentid": "8",
+          "tmplvarid": "8",
+          "value": "Sualınız var? Bizimlə əlaqə saxlayın"
+        },
+        {
+          "contentid": "8",
+          "tmplvarid": "9",
+          "value": "Və ya zəng edin:"
+        },
+        {
+          "contentid": "9",
+          "tmplvarid": "14",
+          "value": "Sifariş necə verilir"
+        },
+        {
+          "contentid": "9",
+          "tmplvarid": "7",
+          "value": "1"
+        },
+        {
+          "contentid": "9",
+          "tmplvarid": "8",
+          "value": "Sualınız var? Bizimlə əlaqə saxlayın"
+        },
+        {
+          "contentid": "9",
+          "tmplvarid": "12",
+          "value": "[{\"MIGX_id\":\"1\",\"title\":\"Ödəniş\",\"desc\":\"<p>Ödəniş hesab-faktura əsasında şirkətin bank hesabına edilir. Ödəniş şərtlərini satış komandamızla dəqiqləşdirin.</p>\"},{\"MIGX_id\":\"2\",\"title\":\"İstehsal müddəti\",\"desc\":\"<p>Müddət hər sifariş üçün fərdi qaydada hesablanır. Tələblərinizi və qrafiki müzakirə etmək üçün bizimlə əlaqə saxlayın.</p>\"}]"
+        },
+        {
+          "contentid": "9",
+          "tmplvarid": "13",
+          "value": "[{\"MIGX_id\":\"1\",\"title\":\"1. Müraciət göndərin\",\"desc\":\"<p>Ehtiyaclarınızı bildirmək üçün saytdakı formadan istifadə edin və ya bizə zəng edin.</p>\"},{\"MIGX_id\":\"2\",\"title\":\"2. Detalları dəqiqləşdirin\",\"desc\":\"<p>Satış komandamız məhsulu, qablaşdırma konstruksiyasını və sifariş tələblərini müzakirə etmək üçün sizinlə əlaqə saxlayacaq.</p>\"},{\"MIGX_id\":\"3\",\"title\":\"3. Sifarişi razılaşdırın\",\"desc\":\"<p>Texniki xüsusiyyətləri, qiyməti və istehsal qrafikini komandamızla razılaşdırın.</p>\"}]"
+        },
+        {
+          "contentid": "9",
+          "tmplvarid": "9",
+          "value": "Və ya zəng edin:"
+        },
+        {
+          "contentid": "12",
+          "tmplvarid": "7",
+          "value": "1"
+        },
+        {
+          "contentid": "12",
+          "tmplvarid": "15",
+          "value": "[{\"MIGX_id\":\"1\",\"title\":\"Əsas əlaqələr\",\"desc\":\"<h3 class=\\\"mb30\\\">Komandamızla əlaqə saxlayın</h3><div class=\\\"contacts__row\\\"><div class=\\\"contacts__item\\\"><p><strong>Eldar Əlişahban oğlu Paşayev</strong> — Maliyyə direktoru</p><p><a href=\\\"tel:+994503343387\\\">+994 50 334 33 87</a></p></div><div class=\\\"contacts__item\\\"><p><strong>Roman Alekseyeviç Eltışev</strong> — Xarici iqtisadi fəaliyyət üzrə rəhbər</p><p><a href=\\\"tel:+79822391339\\\">+7 982 239 13 39</a></p></div><div class=\\\"contacts__item\\\"><p><strong>Cəmilə Salimovna Mixaylova</strong> — Katib</p><p><a href=\\\"tel:+994504374550\\\">+994 50 437 45 50</a></p></div></div>\"},{\"MIGX_id\":\"2\",\"title\":\"Ofis əlaqələri\",\"desc\":\"<p><a href=\\\"tel:+994502091187\\\">+994 50 209 11 87</a><br><a href=\\\"mailto:info@flazer.az\\\">info@flazer.az</a></p><p>Azərbaycan, Bakı, Bakıxanov qəsəbəsi, B. Bünyadov küçəsi 12, AZ1040</p><p>Bazar ertəsi–cümə: 09:00–18:00</p>\"},{\"MIGX_id\":\"3\",\"title\":\"İstehsalatın yerləşdiyi yer\",\"desc\":\"<p><iframe style=\\\"border: 0;\\\" src=\\\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3037.067104362528!2d49.93981531525828!3d40.429512979363565!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x86d13f231af5c8a!2zNDDCsDI1JzQ2LjMiTiA0OcKwNTYnMzEuMiJF!5e0!3m2!1saz!2saz!4v1638243355689!5m2!1saz!2saz\\\" width=\\\"100%\\\" height=\\\"450\\\" allowfullscreen=\\\"allowfullscreen\\\" loading=\\\"lazy\\\"></iframe></p>\"}]"
+        },
+        {
+          "contentid": "7",
+          "tmplvarid": "7",
+          "value": "1"
+        },
+        {
+          "contentid": "7",
+          "tmplvarid": "16",
+          "value": "[{\"MIGX_id\":\"1\",\"title\":\"Direktorun müraciəti\",\"desc\":\"<blockquote><p><strong>Hörmətli həmkarlar! Əziz dostlar!</strong></p><p>Şirkətimizə göstərdiyiniz diqqətə görə təşəkkür edirəm. FLAZER Azərbaycanda büzməli karton və ondan hazırlanan qablaşdırma istehsalı üzrə ən böyük müəssisələrdən biridir. Fəaliyyətimiz hər bir müştəriyə fərdi yanaşma və xidmət keyfiyyətinin yüksəldilməsi prinsiplərinə əsaslanır: hər müştəri bizim üçün uğur tariximizin yeni səhifəsidir.</p><p>Müştəri tələblərinə cavab vermək əzmi və yüksək peşəkarlıq unikal məhsullar yaratmağa və ən mürəkkəb layihələri həyata keçirməyə imkan verir.</p><p>Korporativ saytımızın əsas məqsədi sizi şirkətimizin yaranma tarixi, fəaliyyət istiqamətləri və son xəbərlərlə tanış etməkdir. Burada məhsul və xidmət kataloqumuzla tanış ola bilərsiniz.</p><p>Sizi rəsmi saytımızda görməyə səmimi qəlbdən şadıq!</p><p><strong>FLAZER-in baş direktoru Elşad Fərhad oğlu Quliyev</strong></p></blockquote>\"},{\"MIGX_id\":\"2\",\"title\":\"Şirkətimizin əsas əməkdaşları\",\"desc\":\"<ul><li>Baş direktor — Elşad Fərhad oğlu Quliyev</li><li>İqtisadiyyat üzrə direktor — Eldar Əlişahban oğlu Paşayev</li><li>İstehsalat direktoru — Allahverdi Yusuf oğlu Hacıyev</li><li>MDB ölkələri üzrə nümayəndə — Roman Alekseyeviç Eltışev</li><li>Marketinq rəhbəri — İlqar Məmməd oğlu Hüseynov</li><li>Satış şöbəsinin rəhbəri — Rəşad Ələkbər oğlu Məmmədov</li></ul>\"},{\"MIGX_id\":\"3\",\"title\":\"Şirkətin yaranma tarixi\",\"desc\":\"<p>Şirkət <strong>2018-ci ildə</strong> yaradılıb. Üçqatlı, beşqatlı və mikrobüzməli karton, həmçinin geniş çeşiddə qablaşdırma istehsalı üçün müasir avadanlıqla təchiz olunmuş öz istehsalat sahəmiz var.</p><p>İlkin mərhələdə əsas istehsalat sahəsinin yenidən qurulması planı razılaşdırılaraq təsdiq edilib. Tikinti işlərinə başlanıb, otaqların yenidən planlaşdırılması və zəruri mühəndis xətlərinin çəkilməsi həyata keçirilib.</p><p>Sonrakı mərhələlərdə 2500 mm enli J.S.Machine büzməli karton aqreqatı və qablaşdırma istehsalı üçün əlavə avadanlıq təchiz edilib, istehsalat sahəsində quraşdırma aparılıb və aqreqat üçün buxar qazanı gətirilib. Daha sonra xammal və hazır məhsullar üçün anbar zonaları ayrılıb.</p><p>Bundan sonra əsas və əlavə avadanlıqlarda ilk sazlama işləri aparılıb. Heyətin idarə edilməsinin təşkilati strukturu formalaşdırılıb və satınalma proqramının icrasına başlanıb. Fabrikin yaradılmasının son mərhələsi müştəri portfelinin formalaşdırılmasını, əməkdaşlıq sazişlərinin imzalanmasını və əsas avadanlığın istehsal gücünə çatdırılmasını əhatə edib.</p>\"},{\"MIGX_id\":\"4\",\"title\":\"FLAZER istehsalının xüsusiyyətləri\",\"desc\":\"<div class=\\\"row\\\"><div class=\\\"col-md-6\\\"><div class=\\\"page-block2__inner\\\"><h4>Funksionallıq</h4><p>Maketin və kəsim qəlibinin hazırlanmasından tamrəngli çapa və qutunun yığılmasına qədər.</p></div></div><div class=\\\"col-md-6\\\"><div class=\\\"page-block2__inner\\\"><h4>İstehsal miqyası</h4><p><strong>Ümumi istehsalat sahəsi 9000 m²-dir.</strong></p><p>Müasir avadanlıq və ixtisaslı heyət öhdəliklərimizi vaxtında yerinə yetirməyə imkan verir.</p></div></div><div class=\\\"col-md-6\\\"><div class=\\\"page-block2__inner\\\"><h4>Məhsulun keyfiyyəti</h4><p>İstehsal olunan bütün məhsullar keyfiyyətə nəzarət laboratoriyası tərəfindən sertifikatlaşdırılır.</p><p><strong>Sifariş həcmindən asılı olmayaraq keyfiyyət təminatı.</strong></p></div></div><div class=\\\"col-md-6\\\"><div class=\\\"page-block2__inner\\\"><h4>Xidmət</h4><p>Fəaliyyətimizin əsas xüsusiyyəti müştərilərlə münasibətlərdir. Layihənin hər mərhələsində peşəkar xidmət göstəririk.</p><p><strong>Hər sifarişə fərdi yanaşma.</strong></p></div></div></div>\"},{\"MIGX_id\":\"5\",\"title\":\"Keyfiyyətə nəzarət\",\"desc\":\"<p>Yüksək keyfiyyətli istehsalın təmin edilməsi inkişaf strategiyamızın ən vacib vəzifəsidir. FLAZER məhsullarının xüsusiyyətlərini yüksək səviyyədə saxlamaq üçün çalışırıq, çünki müasir istehsal şəraitində məhsulun keyfiyyəti müəssisənin uzunmüddətli səmərəliliyinin əsas tərkib hissəsidir.</p><p>Fabrik işin bütün mərhələlərində müvafiq beynəlxalq tələblərə uyğun olaraq büzməli karton və qablaşdırmanın çoxmərhələli keyfiyyət nəzarətini fasiləsiz həyata keçirir.</p><p>Əsas nəzarət göstəriciləri:</p><ul><li>Halqavari sıxılmaya müqavimət;</li><li>Dartılma möhkəmliyi;</li><li>Hava keçiriciliyi;</li><li>Nəmlik;</li><li>Kütlə (analitik tərəzi).</li></ul><p>Bütün məhsullar sertifikatlaşdırılıb və texniki şərtlərin tələblərinə tam cavab verir.</p>\"},{\"MIGX_id\":\"6\",\"title\":\"Təchizat coğrafiyası\",\"desc\":\"<p>FLAZER Azərbaycanın bütün bölgələrinə məhsul təchiz edir.</p><p>İnkişaf prosesində şirkət müştəri bazasını genişləndirməyi, yaxın və uzaq xarici ölkələrə tədarük həyata keçirməyi planlaşdırır.</p>\"}]"
+        },
+        {
+          "contentid": "7",
+          "tmplvarid": "8",
+          "value": "Sualınız var? Bizimlə əlaqə saxlayın"
+        },
+        {
+          "contentid": "7",
+          "tmplvarid": "9",
+          "value": "Və ya zəng edin:"
+        },
+        {
+          "contentid": "7",
+          "tmplvarid": "18",
+          "value": "İstehsal avadanlığı"
+        },
+        {
+          "contentid": "7",
+          "tmplvarid": "17",
+          "value": "[{\"MIGX_id\":\"1\",\"title\":\"Büzməli karton istehsal xətti\",\"desc\":\"<p>İstehsalatda Hubei Jingshan Light Industrial Machinery Co., Ltd şirkətinin B, C və E dalğa profilli aqreqatından istifadə edirik. Sıxlığı 100–175 q/m² və maksimum eni 2500 mm olan kağızdan istifadə edildikdə avadanlığın maksimal texniki sürəti 150 m/dəq-dir. Bu parametrlər ayda 15 milyon kvadrat metrədək büzməli karton istehsal etməyə imkan verir.</p><p>Yapışqan həcmi göstəricisi olan yapışdırma stansiyası, avtomatik təmizləmə və kağız lentinin avtomatik hamarlanması funksiyalı qurutma-soyutma masası məhsulun sabit keyfiyyətini təmin edir.</p>\"},{\"MIGX_id\":\"2\",\"title\":\"Büzməli qablaşdırma istehsalı üçün avadanlıq\",\"desc\":\"<p>Büzməli qablaşdırma istehsalı üçün Kunshan Indeed Machine Co şirkətinin SG-2400 yapışdırma maşınından və dördrəngli printer-slotterdən istifadə edirik.</p>\"}]"
+        },
+        {
+          "contentid": "10",
+          "tmplvarid": "8",
+          "value": "Sualınız var? Bizimlə əlaqə saxlayın"
+        },
+        {
+          "contentid": "10",
+          "tmplvarid": "9",
+          "value": "Və ya zəng edin:"
+        },
+        {
+          "contentid": "12",
+          "tmplvarid": "8",
+          "value": "Sualınız var? Bizimlə əlaqə saxlayın"
+        },
+        {
+          "contentid": "12",
+          "tmplvarid": "9",
+          "value": "Və ya zəng edin:"
+        },
+        {
+          "contentid": "14",
+          "tmplvarid": "7",
+          "value": "1"
+        },
+        {
+          "contentid": "14",
+          "tmplvarid": "8",
+          "value": "Sualınız var? Bizimlə əlaqə saxlayın"
+        },
+        {
+          "contentid": "14",
+          "tmplvarid": "9",
+          "value": "Və ya zəng edin:"
+        },
+        {
+          "contentid": "23",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/Коробка под пиццу (Fefco 426).png"
+        },
+        {
+          "contentid": "24",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/Кондитерский лоток (экономичный).png"
+        },
+        {
+          "contentid": "25",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/Кондитерский лоток (прочный).png"
+        },
+        {
+          "contentid": "26",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/Куриный лоток.png"
+        },
+        {
+          "contentid": "27",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/Лоток оберточный (Fefco 406).png"
+        },
+        {
+          "contentid": "28",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/Октобин.png"
+        },
+        {
+          "contentid": "29",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/Лоток с крышкой (Fefco 330).png"
+        },
+        {
+          "contentid": "30",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/Лоток с крышкой (Fefco 471).png"
+        },
+        {
+          "contentid": "31",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/Лоток с крышкой (Fefco 427).png"
+        }
+      ],
+      "lexicon": {
+        "loc_1": "FLAZER xəbərləri",
+        "loc_2": "Bütün xəbərlər",
+        "loc_3": "Ətraflı",
+        "loc_4": "Dərc tarixi",
+        "loc_5": "FLAZER MƏHSULLARI",
+        "loc_6": "Bütün məhsullar",
+        "loc_7": "Saytda axtarış",
+        "loc_8": "©2022 Flazer. Bütün hüquqlar qorunur. Sayt materiallarından mənbəyə istinad etməklə istifadə etmək olar. <a href=\"{13 | url}\">Məxfilik siyasəti</a>",
+        "loc_9": "İş saatları:",
+        "loc_10": "Bazar ertəsi–cümə: 09:00–18:00",
+        "loc11": "Müraciət göndərin",
+        "loc_12": "Azərbaycan, Bakı, Bakıxanov qəsəbəsi, B. Bünyadov küçəsi 12, AZ1040",
+        "loc_13": "Azərbaycanda büzməli karton məhsullarının istehsalı. Dünyanın istənilən nöqtəsinə çatdırılma.",
+        "loc_11": "Ünvan:",
+        "loc_14": "+994 50 209 11 87",
+        "loc_15": "Öz istehsalımız",
+        "loc_16": "maketin və kəsim qəlibinin hazırlanmasından tamrəngli çapa və yığılmaya qədər.",
+        "loc_18": "ehtiyacların müəyyənləşdirilməsi və detalların dəqiqləşdirilməsindən operativ çatdırılmaya qədər.",
+        "loc_17": "Kompleks yanaşma",
+        "loc_19": "İstənilən xammal tərkibi",
+        "loc_20": "Gələcək qablaşdırmanız üçün istənilən mürəkkəblikdə zəruri xammal tərkibini seçərik.",
+        "loc_21": "Ekoloji yanaşma",
+        "loc_22": "istehsalımız şirkətin dayanıqlı inkişaf konsepsiyasına uyğundur.",
+        "loc_23": "Qiymət təklifi alın",
+        "loc_24": "Adınız nədir?",
+        "loc_25": "Sualınız",
+        "loc_26": "Bizimlə əlaqə saxlayın",
+        "loc_27": "Telefon nömrəsi",
+        "loc_28": "<a href=\"{13 | url}\"><b>Fərdi məlumatlarımın emalına</b></a> razıyam",
+        "loc_29": "E-poçt:",
+        "loc_30": "info@flazer.az",
+        "loc_31": "Göndər",
+        "loc_32": "İndi zəng edin",
+        "loc_33": "Adınızı daxil edin",
+        "loc_34": "Geri zəng üçün uyğun tarix və saatı seçin",
+        "loc_35": "Və ya elə indi bizimlə əlaqə saxlayın:",
+        "loc_search": "Axtarış",
+        "loc_search_results": "Axtarış nəticələri",
+        "loc_search_empty": "Nəticə tapılmadı. Başqa sorğu ilə axtarın.",
+        "loc_close": "Bağla"
+      }
+    },
+    "tr": {
+      "pages": {
+        "1": {
+          "pagetitle": "Ana sayfa",
+          "longtitle": "Ana sayfa",
+          "menutitle": "Ana sayfa",
+          "seotitle": "Ana sayfa",
+          "keywords": "",
+          "description": "FLAZER’den oluklu mukavva ve ambalaj. Azerbaycan’daki ürünlerimizi, üretim olanaklarımızı ve hizmetlerimizi keşfedin.",
+          "content": "",
+          "introtext": "",
+          "active": "1"
+        },
+        "5": {
+          "pagetitle": "Sayfa bulunamadı",
+          "longtitle": "Sayfa bulunamadı",
+          "menutitle": "Sayfa bulunamadı",
+          "seotitle": "Sayfa bulunamadı",
+          "keywords": "",
+          "description": "FLAZER: Sayfa bulunamadı. Oluklu mukavva ve ambalaj üretimimizi keşfedin.",
+          "content": "<p>İstediğiniz sayfa bulunamadı.</p><p><a href=\"[[~1]]\">Ana sayfaya dönün</a> veya ihtiyacınız olan bilgiyi bulmak için site aramasını kullanın.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "6": {
+          "pagetitle": "Ürünler",
+          "longtitle": "Ürünler",
+          "menutitle": "Ürünler",
+          "seotitle": "Ürünler",
+          "keywords": "",
+          "description": "FLAZER: Ürünler. Oluklu mukavva ve ambalaj üretimimizi keşfedin.",
+          "content": "<p>Oluklu mukavva ve ambalaj ürünlerimizi inceleyin. Ürününüzün ambalaj gereksinimlerini görüşmek için bizimle iletişime geçin.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "7": {
+          "pagetitle": "FLAZER hakkında",
+          "longtitle": "FLAZER hakkında",
+          "menutitle": "FLAZER hakkında",
+          "seotitle": "FLAZER hakkında",
+          "keywords": "",
+          "description": "FLAZER: FLAZER hakkında. Oluklu mukavva ve ambalaj üretimimizi keşfedin.",
+          "content": "<p><strong>FLAZER</strong>, çeşitli ürünler için oluklu ambalaj üretir ve satar. Bakü’de bulunan fabrika, her türlü karmaşıklıkta oluklu mukavva ürünleri üreten modern bir üretim tesisidir.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "8": {
+          "pagetitle": "Hizmetler",
+          "longtitle": "Hizmetler",
+          "menutitle": "Hizmetler",
+          "seotitle": "Hizmetler",
+          "keywords": "",
+          "description": "FLAZER: Hizmetler. Oluklu mukavva ve ambalaj üretimimizi keşfedin.",
+          "content": "<p>Ekibimiz, ürününüz için malzeme ve ambalaj tasarımı seçmenize yardımcı olur. Gereksinimlerinizi görüşmek için bizimle iletişime geçin.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "9": {
+          "pagetitle": "Müşteriler için",
+          "longtitle": "Müşteriler için",
+          "menutitle": "Müşteriler için",
+          "seotitle": "Müşteriler için",
+          "keywords": "",
+          "description": "FLAZER: Müşteriler için. Oluklu mukavva ve ambalaj üretimimizi keşfedin.",
+          "content": "",
+          "introtext": "",
+          "active": "1"
+        },
+        "10": {
+          "pagetitle": "Tedarikçiler için",
+          "longtitle": "Tedarikçiler için",
+          "menutitle": "Tedarikçiler için",
+          "seotitle": "Tedarikçiler için",
+          "keywords": "",
+          "description": "FLAZER: Tedarikçiler için. Oluklu mukavva ve ambalaj üretimimizi keşfedin.",
+          "content": "<p>Oluklu ambalaj üretiminde kullanılan kâğıt, mukavva ve diğer malzemelerin tedarikçilerinden gelen iş birliği taleplerini memnuniyetle karşılıyoruz.</p><p>Şirketiniz ve tedarik ettiğiniz malzemeler hakkında bilgi vermek için bizimle iletişime geçin. Ekibimiz sonraki adımları sizinle görüşecektir.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "11": {
+          "pagetitle": "Haberler",
+          "longtitle": "Haberler",
+          "menutitle": "Haberler",
+          "seotitle": "Haberler",
+          "keywords": "",
+          "description": "FLAZER: Haberler. Oluklu mukavva ve ambalaj üretimimizi keşfedin.",
+          "content": "",
+          "introtext": "FLAZER şirket haberleri",
+          "active": "1"
+        },
+        "12": {
+          "pagetitle": "İletişim",
+          "longtitle": "İletişim",
+          "menutitle": "İletişim",
+          "seotitle": "İletişim",
+          "keywords": "",
+          "description": "FLAZER: İletişim. Oluklu mukavva ve ambalaj üretimimizi keşfedin.",
+          "content": "",
+          "introtext": "",
+          "active": "1"
+        },
+        "13": {
+          "pagetitle": "Gizlilik politikası",
+          "longtitle": "Gizlilik politikası",
+          "menutitle": "Gizlilik politikası",
+          "seotitle": "Gizlilik politikası",
+          "keywords": "",
+          "description": "FLAZER: Gizlilik politikası. Oluklu mukavva ve ambalaj üretimimizi keşfedin.",
+          "content": "",
+          "introtext": "",
+          "active": "1"
+        },
+        "14": {
+          "pagetitle": "Tedarik sözleşmeleri",
+          "longtitle": "Tedarik sözleşmeleri",
+          "menutitle": "Tedarik sözleşmeleri",
+          "seotitle": "Tedarik sözleşmeleri",
+          "keywords": "",
+          "description": "FLAZER: Tedarik sözleşmeleri. Oluklu mukavva ve ambalaj üretimimizi keşfedin.",
+          "content": "<p>Değerli müşterilerimiz ve iş ortaklarımız,</p><p>Planlanan üretim başlangığına hazırlık kapsamında, oluklu mukavva ve ambalaj üretimi için ham madde tedarik sözleşmeleri yapmaya başladık.</p><p>İş birliğini görüşmek için iletişim formu aracılığıyla ekibimizle iletişime geçin.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "15": {
+          "pagetitle": "İnşaatın tamamlanması",
+          "longtitle": "İnşaatın tamamlanması",
+          "menutitle": "İnşaatın tamamlanması",
+          "seotitle": "İnşaatın tamamlanması",
+          "keywords": "",
+          "description": "FLAZER: İnşaatın tamamlanması. Oluklu mukavva ve ambalaj üretimimizi keşfedin.",
+          "content": "<p>Değerli müşterilerimiz ve iş ortaklarımız,</p><p>Üretim sahasındaki inşaat çalışmalarının tamamlandığını duyurmaktan mutluluk duyuyoruz.</p><p>Şirketimizin geçmişi hakkında <a href=\"[[~7]]\">FLAZER hakkında</a> sayfasından bilgi alabilirsiniz. Ham madde tedarikiyle ilgili talepler için <a href=\"[[~10]]\">Tedarikçiler için</a> bölümünü ziyaret edin.</p><p><a href=\"assets/uploads/news_img/m1.jpg\" data-fancybox=\"gallery\"><img src=\"assets/uploads/news_img/m1.jpg\" alt=\"FLAZER üretim sahasının inşaatı\" loading=\"lazy\"></a></p><p><a href=\"assets/uploads/news_img/m2.jpg\" data-fancybox=\"gallery\"><img src=\"assets/uploads/news_img/m2.jpg\" alt=\"FLAZER üretim sahasının inşaatı\" loading=\"lazy\"></a></p><p><a href=\"assets/uploads/news_img/m3.jpg\" data-fancybox=\"gallery\"><img src=\"assets/uploads/news_img/m3.jpg\" alt=\"FLAZER üretim sahasının inşaatı\" loading=\"lazy\"></a></p><p><a href=\"assets/uploads/news_img/m4.jpg\" data-fancybox=\"gallery\"><img src=\"assets/uploads/news_img/m4.jpg\" alt=\"FLAZER üretim sahasının inşaatı\" loading=\"lazy\"></a></p><p><a href=\"assets/uploads/news_img/m5.jpg\" data-fancybox=\"gallery\"><img src=\"assets/uploads/news_img/m5.jpg\" alt=\"FLAZER üretim sahasının inşaatı\" loading=\"lazy\"></a></p><p><a href=\"assets/uploads/news_img/m7.jpg\" data-fancybox=\"gallery\"><img src=\"assets/uploads/news_img/m7.jpg\" alt=\"FLAZER üretim sahasının inşaatı\" loading=\"lazy\"></a></p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "16": {
+          "pagetitle": "Oluklu mukavva",
+          "longtitle": "Oluklu mukavva",
+          "menutitle": "Oluklu mukavva",
+          "seotitle": "Oluklu mukavva",
+          "keywords": "",
+          "description": "FLAZER: Oluklu mukavva. Oluklu mukavva ve ambalaj üretimimizi keşfedin.",
+          "content": "<p>Oluklu mukavva, düz ve oluklu katmanlardan oluşan hafif bir ambalaj malzemesidir. FLAZER, üç katlı ve beş katlı oluklu mukavva üretir.</p><h2>Oluk profilleri</h2><ul><li><strong>E oluk:</strong> kompakt ambalajlar, karmaşık şekiller ve baskılı sunumlar için mikro oluklu mukavva.</li><li><strong>B oluk:</strong> sert kapların ve karmaşık tasarımlı küçük kutuların ambalajlanması için uygundur.</li><li><strong>C oluk:</strong> daha ağır ürünler için darbe sönümleme sağlayan, yaygın olarak kullanılan bir profildir.</li></ul><p>Ambalajınız için malzeme ve oluk profilini görüşmek üzere bizimle iletişime geçin.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "17": {
+          "pagetitle": "Oluklu ambalaj",
+          "longtitle": "Oluklu ambalaj",
+          "menutitle": "Oluklu ambalaj",
+          "seotitle": "Oluklu ambalaj",
+          "keywords": "",
+          "description": "FLAZER: Oluklu ambalaj. Oluklu mukavva ve ambalaj üretimimizi keşfedin.",
+          "content": "<p>Oluklu ambalaj ürünlerimizi inceleyin ve ayrıntılı bilgi için bir ürün seçin. Gereksinimlerinizi görüşmek üzere ekibimizle iletişime geçin.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "18": {
+          "pagetitle": "Güçlendirilmiş sebze kasası",
+          "longtitle": "Güçlendirilmiş sebze kasası",
+          "menutitle": "Güçlendirilmiş sebze kasası",
+          "seotitle": "Güçlendirilmiş sebze kasası",
+          "keywords": "",
+          "description": "FLAZER: Güçlendirilmiş sebze kasası. Oluklu mukavva ve ambalaj üretimimizi keşfedin.",
+          "content": "<p>Daha ağır ürünler için tasarlanmış basit ve dayanıklı bir yapı. Sebze ve meyvelerin taşınması ve depolanması için uygundur.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "20": {
+          "pagetitle": "Arama",
+          "longtitle": "Arama",
+          "menutitle": "Arama",
+          "seotitle": "Arama",
+          "keywords": "",
+          "description": "FLAZER: Arama. Oluklu mukavva ve ambalaj üretimimizi keşfedin.",
+          "content": "",
+          "introtext": "",
+          "active": "1"
+        },
+        "23": {
+          "pagetitle": "Pizza kutusu (FEFCO 426)",
+          "longtitle": "Pizza kutusu (FEFCO 426)",
+          "menutitle": "Pizza kutusu (FEFCO 426)",
+          "seotitle": "Pizza kutusu (FEFCO 426)",
+          "keywords": "",
+          "description": "FLAZER: Pizza kutusu (FEFCO 426). Oluklu mukavva ve ambalaj üretimimizi keşfedin.",
+          "content": "<p>Kapak kilitleme mekanizmasına sahip dikdörtgen bir kutu. Bu ambalaj, unlu mamullerin tazeliğini ve sıcaklığını korumaya yardımcı olur ve pizza için uygundur.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "24": {
+          "pagetitle": "Şekerleme tepsisi — ekonomik",
+          "longtitle": "Şekerleme tepsisi — ekonomik",
+          "menutitle": "Şekerleme tepsisi — ekonomik",
+          "seotitle": "Şekerleme tepsisi — ekonomik",
+          "keywords": "",
+          "description": "FLAZER: Şekerleme tepsisi — ekonomik. Oluklu mukavva ve ambalaj üretimimizi keşfedin.",
+          "content": "<p>Taşıma ve sunum için çok amaçlı ambalaj. Basitleştirilmiş yapısı, ek yapısal dayanıklılık gerektirmeyen küçük ve hafif ürünler için tasarlanmıştır.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "25": {
+          "pagetitle": "Şekerleme tepsisi — güçlendirilmiş",
+          "longtitle": "Şekerleme tepsisi — güçlendirilmiş",
+          "menutitle": "Şekerleme tepsisi — güçlendirilmiş",
+          "seotitle": "Şekerleme tepsisi — güçlendirilmiş",
+          "keywords": "",
+          "description": "FLAZER: Şekerleme tepsisi — güçlendirilmiş. Oluklu mukavva ve ambalaj üretimimizi keşfedin.",
+          "content": "<p>Şekerleme ürünlerinin taşınması ve sunumu için tasarlanmış çok amaçlı ambalaj.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "26": {
+          "pagetitle": "Kanatlı eti tepsisi",
+          "longtitle": "Kanatlı eti tepsisi",
+          "menutitle": "Kanatlı eti tepsisi",
+          "seotitle": "Kanatlı eti tepsisi",
+          "keywords": "",
+          "description": "FLAZER: Kanatlı eti tepsisi. Oluklu mukavva ve ambalaj üretimimizi keşfedin.",
+          "content": "<p>Hidrofobik katkılar ve havalandırma delikleri içeren oluklu mukavva ambalaj. Kanatlı eti, diğer et ürünleri, meyve ve sebzelerin ambalajlanması, depolanması ve taşınması için tasarlanmıştır.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "27": {
+          "pagetitle": "Sarmalı tepsi (FEFCO 406)",
+          "longtitle": "Sarmalı tepsi (FEFCO 406)",
+          "menutitle": "Sarmalı tepsi (FEFCO 406)",
+          "seotitle": "Sarmalı tepsi (FEFCO 406)",
+          "keywords": "",
+          "description": "FLAZER: Sarmalı tepsi (FEFCO 406). Oluklu mukavva ve ambalaj üretimimizi keşfedin.",
+          "content": "<p>Teslimat sırasında ürünleri nemden ve mekanik hasardan korumaya yardımcı olan hafif, kendinden kilitli oluklu mukavva ambalaj.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "28": {
+          "pagetitle": "Oktabin",
+          "longtitle": "Oktabin",
+          "menutitle": "Oktabin",
+          "seotitle": "Oktabin",
+          "keywords": "",
+          "description": "FLAZER: Oktabin. Oluklu mukavva ve ambalaj üretimimizi keşfedin.",
+          "content": "<p>Granül ve toz ürünler dâhil ağır yüklerin depolanması ve taşınması için tasarlanmış dayanıklı oluklu mukavva nakliye ambalajı.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "29": {
+          "pagetitle": "Kapaklı kutu (FEFCO 330)",
+          "longtitle": "Kapaklı kutu (FEFCO 330)",
+          "menutitle": "Kapaklı kutu (FEFCO 330)",
+          "seotitle": "Kapaklı kutu (FEFCO 330)",
+          "keywords": "",
+          "description": "FLAZER: Kapaklı kutu (FEFCO 330). Oluklu mukavva ve ambalaj üretimimizi keşfedin.",
+          "content": "<p>Bir taban ve çıkarılabilir kapaktan oluşan iki parçalı kutu. Ayakkabı, hediyelik eşya ve hediyeler için uygundur.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "30": {
+          "pagetitle": "Kapaklı kutu (FEFCO 471)",
+          "longtitle": "Kapaklı kutu (FEFCO 471)",
+          "menutitle": "Kapaklı kutu (FEFCO 471)",
+          "seotitle": "Kapaklı kutu (FEFCO 471)",
+          "keywords": "",
+          "description": "FLAZER: Kapaklı kutu (FEFCO 471). Oluklu mukavva ve ambalaj üretimimizi keşfedin.",
+          "content": "<p>Alçak profilli, kapaklı ve kendinden kilitli kutu. Şişe ve kavanozların taşınması için uygundur.</p>",
+          "introtext": "",
+          "active": "1"
+        },
+        "31": {
+          "pagetitle": "Kapaklı kutu (FEFCO 427)",
+          "longtitle": "Kapaklı kutu (FEFCO 427)",
+          "menutitle": "Kapaklı kutu (FEFCO 427)",
+          "seotitle": "Kapaklı kutu (FEFCO 427)",
+          "keywords": "",
+          "description": "FLAZER: Kapaklı kutu (FEFCO 427). Oluklu mukavva ve ambalaj üretimimizi keşfedin.",
+          "content": "<p>Alçak profilli, kapaklı ve kendinden kilitli kutu. Şişe ve kavanozların taşınması için uygundur.</p>",
+          "introtext": "",
+          "active": "1"
+        }
+      },
+      "tvs": [
+        {
+          "contentid": "1",
+          "tmplvarid": "1",
+          "value": "OLUKLU AMBALAJ <span>ürünleriniz için</span>"
+        },
+        {
+          "contentid": "1",
+          "tmplvarid": "2",
+          "value": "<ul><li>Ambalajlanacak ürününüzü anlatın</li><li>Tasarım ve malzemeler üzerinde anlaşın</li><li>Siparişinizi onaylayın</li><li>Hazır ambalajınızı teslim alın</li></ul>"
+        },
+        {
+          "contentid": "1",
+          "tmplvarid": "3",
+          "value": "Ambalaj ihtiyaçlarınızı görüşelim"
+        },
+        {
+          "contentid": "1",
+          "tmplvarid": "4",
+          "value": "[{\"MIGX_id\":\"3\",\"title\":\"FLAZER hakkında\",\"ico\":\"assets/uploads/slider/slider1.png\",\"link\":\"7\"},{\"MIGX_id\":\"2\",\"title\":\"Üretimimiz\",\"ico\":\"assets/uploads/slider/slider2.jpg\",\"link\":\"7\"},{\"MIGX_id\":\"1\",\"title\":\"Müşteriler için bilgiler\",\"ico\":\"assets/uploads/slider/slider3.png\",\"link\":\"9\"}]"
+        },
+        {
+          "contentid": "14",
+          "tmplvarid": "6",
+          "value": "assets/uploads/blog/demo1.jpg"
+        },
+        {
+          "contentid": "15",
+          "tmplvarid": "6",
+          "value": "assets/uploads/news_img/m5.jpg"
+        },
+        {
+          "contentid": "1",
+          "tmplvarid": "7",
+          "value": "1"
+        },
+        {
+          "contentid": "1",
+          "tmplvarid": "8",
+          "value": "Sorunuz mu var? Bize ulaşın"
+        },
+        {
+          "contentid": "1",
+          "tmplvarid": "9",
+          "value": "Ya da bizi arayın:"
+        },
+        {
+          "contentid": "10",
+          "tmplvarid": "7",
+          "value": "1"
+        },
+        {
+          "contentid": "16",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/prod1.png"
+        },
+        {
+          "contentid": "17",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/prod2.png"
+        },
+        {
+          "contentid": "18",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/tovar1.png"
+        },
+        {
+          "contentid": "8",
+          "tmplvarid": "11",
+          "value": "[{\"MIGX_id\":\"1\",\"title\":\"Malzeme seçimi\",\"desc\":\"<p>Ham madde tedarikçilerimiz, farklı teknik özelliklere sahip kâğıt ve mukavva sunar. Uygun malzeme bileşimini seçmenize yardımcı olmak için ambalaj gereksinimlerinizi değerlendiririz.</p>\"}]"
+        },
+        {
+          "contentid": "8",
+          "tmplvarid": "7",
+          "value": "1"
+        },
+        {
+          "contentid": "8",
+          "tmplvarid": "8",
+          "value": "Sorunuz mu var? Bize ulaşın"
+        },
+        {
+          "contentid": "8",
+          "tmplvarid": "9",
+          "value": "Ya da bizi arayın:"
+        },
+        {
+          "contentid": "9",
+          "tmplvarid": "14",
+          "value": "Nasıl sipariş verilir"
+        },
+        {
+          "contentid": "9",
+          "tmplvarid": "7",
+          "value": "1"
+        },
+        {
+          "contentid": "9",
+          "tmplvarid": "8",
+          "value": "Sorunuz mu var? Bize ulaşın"
+        },
+        {
+          "contentid": "9",
+          "tmplvarid": "12",
+          "value": "[{\"MIGX_id\":\"1\",\"title\":\"Ödeme\",\"desc\":\"<p>Ödeme, fatura karşılığında şirketin banka hesabına yapılır. Ödeme koşullarını satış ekibimizle teyit edin.</p>\"},{\"MIGX_id\":\"2\",\"title\":\"Üretim süreleri\",\"desc\":\"<p>Üretim süresi her sipariş için ayrı ayrı hesaplanır. Gereksinimlerinizi ve takvimi görüşmek için bizimle iletişime geçin.</p>\"}]"
+        },
+        {
+          "contentid": "9",
+          "tmplvarid": "13",
+          "value": "[{\"MIGX_id\":\"1\",\"title\":\"1. Talep gönderin\",\"desc\":\"<p>İhtiyaçlarınızı iletmek için web sitesindeki formu kullanın veya bizi arayın.</p>\"},{\"MIGX_id\":\"2\",\"title\":\"2. Ayrıntıları netleştirin\",\"desc\":\"<p>Satış ekibimiz ürününüzü, ambalaj tasarımını ve sipariş gereksinimlerini görüşmek için sizinle iletişime geçecektir.</p>\"},{\"MIGX_id\":\"3\",\"title\":\"3. Siparişinizi kararlaştırın\",\"desc\":\"<p>Teknik özellikleri, fiyatı ve üretim takvimini ekibimizle onaylayın.</p>\"}]"
+        },
+        {
+          "contentid": "9",
+          "tmplvarid": "9",
+          "value": "Ya da bizi arayın:"
+        },
+        {
+          "contentid": "12",
+          "tmplvarid": "7",
+          "value": "1"
+        },
+        {
+          "contentid": "12",
+          "tmplvarid": "15",
+          "value": "[{\"MIGX_id\":\"1\",\"title\":\"Başlıca kişiler\",\"desc\":\"<h3 class=\\\"mb30\\\">Ekibimizle iletişime geçin</h3><div class=\\\"contacts__row\\\"><div class=\\\"contacts__item\\\"><p><strong>Eldar Alishakhban oglu Pashayev</strong> — Finans Direktörü</p><p><a href=\\\"tel:+994503343387\\\">+994 50 334 33 87</a></p></div><div class=\\\"contacts__item\\\"><p><strong>Roman Alekseevich Eltyshev</strong> — Dış Ekonomik Faaliyetler Müdürü</p><p><a href=\\\"tel:+79822391339\\\">+7 982 239 13 39</a></p></div><div class=\\\"contacts__item\\\"><p><strong>Jamilya Salimovna Mikhaylova</strong> — Sekreter</p><p><a href=\\\"tel:+994504374550\\\">+994 50 437 45 50</a></p></div></div>\"},{\"MIGX_id\":\"2\",\"title\":\"Ofis iletişim bilgileri\",\"desc\":\"<p><a href=\\\"tel:+994502091187\\\">+994 50 209 11 87</a><br><a href=\\\"mailto:info@flazer.az\\\">info@flazer.az</a></p><p>Azerbaycan, Bakü, Bakıhanov yerleşimi, B. Bünyadov Caddesi 12, AZ1040</p><p>Pazartesi–Cuma: 09:00–18:00</p>\"},{\"MIGX_id\":\"3\",\"title\":\"Üretim yeri\",\"desc\":\"<p><iframe style=\\\"border: 0;\\\" src=\\\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3037.067104362528!2d49.93981531525828!3d40.429512979363565!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x86d13f231af5c8a!2zNDDCsDI1JzQ2LjMiTiA0OcKwNTYnMzEuMiJF!5e0!3m2!1str!2str!4v1638243355689!5m2!1str!2str\\\" width=\\\"100%\\\" height=\\\"450\\\" allowfullscreen=\\\"allowfullscreen\\\" loading=\\\"lazy\\\"></iframe></p>\"}]"
+        },
+        {
+          "contentid": "7",
+          "tmplvarid": "7",
+          "value": "1"
+        },
+        {
+          "contentid": "7",
+          "tmplvarid": "16",
+          "value": "[{\"MIGX_id\":\"1\",\"title\":\"Genel müdürün mesajı\",\"desc\":\"<blockquote><p><strong>Değerli meslektaşlarım! Sevgili dostlar!</strong></p><p>Şirketimize gösterdiğiniz ilgi için teşekkür ederim. FLAZER, Azerbaycan’ın oluklu mukavva ve bu malzemeden ambalaj üreten en büyük işletmelerinden biridir. Faaliyetlerimiz her müşteriye özel yaklaşım ve hizmet kalitesini geliştirme ilkelerine dayanır; her müşteri bizim için başarı hikâyemizin yeni bir sayfasıdır.</p><p>Müşteri gereksinimlerini karşılama isteğimiz ve yüksek profesyonellik düzeyimiz, benzersiz ürünler geliştirmemizi ve en karmaşık projeleri gerçekleştirmemizi sağlar.</p><p>Kurumsal web sitemizin temel amacı, şirketimizin kuruluş hikâyesini, faaliyet alanlarını ve son haberlerini sizlere tanıtmaktır. Burada ürün ve hizmet kataloğumuzu inceleyebilirsiniz.</p><p>Sizi resmî web sitemizde görmekten içtenlikle mutluluk duyuyoruz!</p><p><strong>FLAZER Genel Müdürü Elshad Farhad oglu Kuliyev</strong></p></blockquote>\"},{\"MIGX_id\":\"2\",\"title\":\"Şirketimizin kilit çalışanları\",\"desc\":\"<ul><li>Genel Müdür — Elshad Farhad oglu Kuliyev</li><li>Ekonomi Direktörü — Eldar Alishakhban oglu Pashayev</li><li>Üretim Direktörü — Allahverdi Yusuf oglu Hajiyev</li><li>BDT ülkeleri temsilcisi — Roman Alekseevich Eltyshev</li><li>Pazarlama Müdürü — Ilgar Mammad oglu Huseynov</li><li>Satış Departmanı Müdürü — Rashad Alekber oglu Mammadov</li></ul>\"},{\"MIGX_id\":\"3\",\"title\":\"Şirketin kuruluş tarihi\",\"desc\":\"<p>Şirket <strong>2018 yılında</strong> kurulmuştur. Üç katlı, beş katlı ve mikro oluklu mukavva ile geniş bir ambalaj yelpazesinin üretimi için modern ekipmanlarla donatılmış kendi üretim sahamız bulunmaktadır.</p><p>İlk aşamada ana üretim sahasının yeniden yapılandırılmasına ilişkin plan üzerinde anlaşılmış ve plan onaylanmıştır. İnşaat çalışmalarına başlanmış, mekânlar yeniden düzenlenmiş ve gerekli altyapı hatları döşenmiştir.</p><p>Sonraki aşamalarda 2500 mm genişliğinde J.S.Machine oluklu mukavva hattı ve ambalaj üretimine yönelik yardımcı ekipmanlar tedarik edilmiş, üretim sahasında montaj yapılmış ve hat için buhar kazanı temin edilmiştir. Ardından ham madde ve bitmiş ürünler için depo alanları ayrılmıştır.</p><p>Daha sonra ana ve yardımcı ekipmanlarda ilk devreye alma çalışmaları gerçekleştirilmiştir. Personel yönetiminin organizasyon yapısı oluşturulmuş ve satın alma programının uygulanmasına başlanmıştır. Fabrikanın kuruluşunun son aşaması, müşteri portföyünün oluşturulmasını, iş birliği anlaşmalarının imzalanmasını ve ana ekipmanın üretim kapasitesine ulaştırılmasını kapsamıştır.</p>\"},{\"MIGX_id\":\"4\",\"title\":\"FLAZER üretiminin özellikleri\",\"desc\":\"<div class=\\\"row\\\"><div class=\\\"col-md-6\\\"><div class=\\\"page-block2__inner\\\"><h4>İşlevsellik</h4><p>Tasarım ve kalıp kesiminden tam renkli baskıya ve kutu montajına kadar.</p></div></div><div class=\\\"col-md-6\\\"><div class=\\\"page-block2__inner\\\"><h4>Üretim ölçeği</h4><p><strong>Toplam üretim alanı 9000 m²’dir.</strong></p><p>Modern ekipmanlar ve nitelikli personel, taahhütlerimizi zamanında yerine getirmemizi sağlar.</p></div></div><div class=\\\"col-md-6\\\"><div class=\\\"page-block2__inner\\\"><h4>Ürün kalitesi</h4><p>Üretilen tüm ürünler kalite kontrol laboratuvarı tarafından sertifikalandırılmaktadır.</p><p><strong>Sipariş hacminden bağımsız kalite güvencesi.</strong></p></div></div><div class=\\\"col-md-6\\\"><div class=\\\"page-block2__inner\\\"><h4>Hizmet</h4><p>İşimizin temel özelliği müşteri ilişkileridir. Projenin her aşamasında profesyonel hizmet sunarız.</p><p><strong>Her siparişe özel yaklaşım.</strong></p></div></div></div>\"},{\"MIGX_id\":\"5\",\"title\":\"Kalite kontrolü\",\"desc\":\"<p>Yüksek kaliteli üretimin sağlanması, gelişim stratejimizin en önemli görevidir. Modern üretim koşullarında ürün kalitesi, işletmenin uzun vadeli verimliliğinin temel bileşeni olduğundan FLAZER ürünlerinin özelliklerini yüksek düzeyde tutmak için çalışıyoruz.</p><p>Fabrika, çalışmanın tüm aşamalarında ilgili uluslararası gerekliliklere uygun olarak oluklu mukavva ve ambalajın çok aşamalı kalite kontrolünü kesintisiz yürütür.</p><p>Başlıca kontrol ölçütleri:</p><ul><li>Halka ezilme direnci;</li><li>Çekme dayanımı;</li><li>Hava geçirgenliği;</li><li>Nem içeriği;</li><li>Ağırlık (analitik terazi).</li></ul><p>Tüm ürünler sertifikalıdır ve teknik şartnamelerin gerekliliklerine tamamen uygundur.</p>\"},{\"MIGX_id\":\"6\",\"title\":\"Tedarik coğrafyası\",\"desc\":\"<p>FLAZER, Azerbaycan’ın tüm bölgelerine tedarik sağlar.</p><p>Şirket, gelişim sürecinde müşteri tabanını genişletmeyi ve yakın ve uzak ülkelere tedarik gerçekleştirmeyi planlamaktadır.</p>\"}]"
+        },
+        {
+          "contentid": "7",
+          "tmplvarid": "8",
+          "value": "Sorunuz mu var? Bize ulaşın"
+        },
+        {
+          "contentid": "7",
+          "tmplvarid": "9",
+          "value": "Ya da bizi arayın:"
+        },
+        {
+          "contentid": "7",
+          "tmplvarid": "18",
+          "value": "Üretim ekipmanları"
+        },
+        {
+          "contentid": "7",
+          "tmplvarid": "17",
+          "value": "[{\"MIGX_id\":\"1\",\"title\":\"Oluklu mukavva üretim hattı\",\"desc\":\"<p>Üretimde Hubei Jingshan Light Industrial Machinery Co., Ltd şirketinin B, C ve E oluk profillerine sahip hattını kullanıyoruz. Ekipmanın maksimum teknik hızı, 100–175 g/m² gramajında ve en fazla 2500 mm genişliğinde kâğıt kullanıldığında 150 m/dakikadır. Bu parametreler ayda 15 milyon metrekareye kadar oluklu mukavva üretmemizi sağlar.</p><p>Tutkal hacmi göstergeli tutkal ünitesi ile otomatik temizleme ve kâğıt şeridini otomatik düzleştirme işlevlerine sahip kurutma ve soğutma masası, ürünlerin istikrarlı kalitesini sağlar.</p>\"},{\"MIGX_id\":\"2\",\"title\":\"Oluklu ambalaj üretim ekipmanları\",\"desc\":\"<p>Oluklu ambalaj üretiminde Kunshan Indeed Machine Co şirketinin SG-2400 yapıştırma makinesini ve dört renkli printer-slotter kullanıyoruz.</p>\"}]"
+        },
+        {
+          "contentid": "10",
+          "tmplvarid": "8",
+          "value": "Sorunuz mu var? Bize ulaşın"
+        },
+        {
+          "contentid": "10",
+          "tmplvarid": "9",
+          "value": "Ya da bizi arayın:"
+        },
+        {
+          "contentid": "12",
+          "tmplvarid": "8",
+          "value": "Sorunuz mu var? Bize ulaşın"
+        },
+        {
+          "contentid": "12",
+          "tmplvarid": "9",
+          "value": "Ya da bizi arayın:"
+        },
+        {
+          "contentid": "14",
+          "tmplvarid": "7",
+          "value": "1"
+        },
+        {
+          "contentid": "14",
+          "tmplvarid": "8",
+          "value": "Sorunuz mu var? Bize ulaşın"
+        },
+        {
+          "contentid": "14",
+          "tmplvarid": "9",
+          "value": "Ya da bizi arayın:"
+        },
+        {
+          "contentid": "23",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/Коробка под пиццу (Fefco 426).png"
+        },
+        {
+          "contentid": "24",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/Кондитерский лоток (экономичный).png"
+        },
+        {
+          "contentid": "25",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/Кондитерский лоток (прочный).png"
+        },
+        {
+          "contentid": "26",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/Куриный лоток.png"
+        },
+        {
+          "contentid": "27",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/Лоток оберточный (Fefco 406).png"
+        },
+        {
+          "contentid": "28",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/Октобин.png"
+        },
+        {
+          "contentid": "29",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/Лоток с крышкой (Fefco 330).png"
+        },
+        {
+          "contentid": "30",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/Лоток с крышкой (Fefco 471).png"
+        },
+        {
+          "contentid": "31",
+          "tmplvarid": "10",
+          "value": "assets/uploads/product/Лоток с крышкой (Fefco 427).png"
+        }
+      ],
+      "lexicon": {
+        "loc_1": "FLAZER haberleri",
+        "loc_2": "Tüm haberler",
+        "loc_3": "İncele",
+        "loc_4": "Yayın tarihi",
+        "loc_5": "FLAZER ÜRÜNLERİ",
+        "loc_6": "Tüm ürünler",
+        "loc_7": "Site içinde arama",
+        "loc_8": "©2022 Flazer. Tüm hakları saklıdır. Site içerikleri kaynak gösterilerek kopyalanabilir. <a href=\"{13 | url}\">Gizlilik politikası</a>",
+        "loc_9": "Çalışma saatleri:",
+        "loc_10": "Pazartesi–Cuma: 09:00–18:00",
+        "loc11": "Talep gönderin",
+        "loc_12": "Azerbaycan, Bakü, Bakıhanov yerleşimi, B. Bünyadov Caddesi 12, AZ1040",
+        "loc_13": "Azerbaycan’da oluklu mukavva ürünleri üretimi. Dünyanın her yerine teslimat.",
+        "loc_11": "Adres:",
+        "loc_14": "+994 50 209 11 87",
+        "loc_15": "Kendi üretimimiz",
+        "loc_16": "tasarım ve kalıp kesiminden tam renkli baskıya ve montaja kadar.",
+        "loc_18": "ihtiyaçların belirlenmesi ve ayrıntıların netleştirilmesinden hızlı teslimata kadar.",
+        "loc_17": "Kapsamlı yaklaşım",
+        "loc_19": "Her türlü ham madde bileşimi",
+        "loc_20": "Gelecekteki ambalajınız için her türlü karmaşıklıkta gerekli ham madde bileşimini seçeriz.",
+        "loc_21": "Çevre dostu üretim",
+        "loc_22": "şirketin sürdürülebilir kalkınma anlayışına uygundur.",
+        "loc_23": "Fiyat teklifi isteyin",
+        "loc_24": "Adınız nedir?",
+        "loc_25": "Sorunuz",
+        "loc_26": "Bize ulaşın",
+        "loc_27": "Telefon numarası",
+        "loc_28": "<a href=\"{13 | url}\"><b>Kişisel verilerimin işlenmesini</b></a> kabul ediyorum",
+        "loc_29": "E-posta:",
+        "loc_30": "info@flazer.az",
+        "loc_31": "Gönder",
+        "loc_32": "Beni şimdi arayın",
+        "loc_33": "Adınızı girin",
+        "loc_34": "Geri arama için uygun tarih ve saati seçin",
+        "loc_35": "Ya da hemen bizimle iletişime geçin:",
+        "loc_search": "Ara",
+        "loc_search_results": "Arama sonuçları",
+        "loc_search_empty": "Sonuç bulunamadı. Farklı bir arama terimi deneyin.",
+        "loc_close": "Kapat"
+      }
+    }
+  }
+}

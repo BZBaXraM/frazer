@@ -1,0 +1,10 @@
+<?php
+$root=dirname(__DIR__);$prefix='gnvZDUzv5OSt_';$out=[];
+foreach(['original'=>['cd46448_devberry','local-site'],'modx2'=>['flazer_upgrade_lab','upgrade-lab/site'],'modx3'=>['flazer_upgrade_modx3','upgrade-lab/modx3/site']] as $name=>[$db,$site]){
+ $p=new PDO('mysql:host=127.0.0.1;port=3307;dbname='.$db.';charset=utf8mb4','root','',[PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION,PDO::ATTR_DEFAULT_FETCH_MODE=>PDO::FETCH_ASSOC]);
+ $version=require $root.'/'.$site.'/core/docs/version.inc.php';$record=['database'=>$db,'version'=>$version['full_version'],'site'=>$site,'packages'=>$p->query('SELECT signature,installed FROM '.$prefix.'transport_packages ORDER BY package_name,installed')->fetchAll(),'resource_count'=>$p->query('SELECT COUNT(*) FROM '.$prefix.'site_content')->fetchColumn(),'qa_resources'=>$p->query("SELECT COUNT(*) FROM {$prefix}site_content WHERE pagetitle LIKE 'qa_upgrade_%'")->fetchColumn(),'qa_users'=>$p->query("SELECT COUNT(*) FROM {$prefix}users WHERE username LIKE 'qa_upgrade_%'")->fetchColumn()];
+ if($name==='original'){$before=json_decode(file_get_contents($root.'/audit/after-seo.json'),true);$record['unchanged_since_seo']=[];foreach(['site_content','site_templates','site_htmlsnippets','localizator_content','localizator_tmplvar_contentvalues'] as $table){$rows=$p->query('SELECT * FROM '.$prefix.$table)->fetchAll();$normalize=function($rows){$result=[];foreach($rows as $row){foreach($row as &$value)if($value!==null)$value=(string)$value;unset($value);ksort($row);$result[]=json_encode($row,JSON_UNESCAPED_UNICODE);}sort($result);return $result;};$record['unchanged_since_seo'][$table]=$normalize($rows)===$normalize($before[$table]);}}
+ $out[$name]=$record;
+}
+file_put_contents($root.'/upgrade-lab/audit/summary.json',json_encode($out,JSON_PRETTY_PRINT|JSON_UNESCAPED_UNICODE));foreach($out as $name=>$row)echo $name.' MODX '.$row['version'].' resources='.$row['resource_count'].' QA users/resources='.$row['qa_users'].'/'.$row['qa_resources'].PHP_EOL;
+echo json_encode($out['original']['unchanged_since_seo']).PHP_EOL;

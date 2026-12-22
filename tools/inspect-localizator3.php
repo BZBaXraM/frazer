@@ -1,0 +1,6 @@
+<?php
+if(PHP_SAPI!=='cli')exit(1);$root=dirname(__DIR__);$p=new PDO('mysql:host=127.0.0.1;port=3307;dbname=flazer_upgrade_modx3;charset=utf8mb4','root','',[PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION,PDO::ATTR_DEFAULT_FETCH_MODE=>PDO::FETCH_ASSOC]);$prefix='gnvZDUzv5OSt_';$out=[];
+foreach($p->query("SHOW TABLES LIKE '%localizator%'")->fetchAll(PDO::FETCH_COLUMN) as $table){$out[$table]=['schema'=>$p->query('SHOW CREATE TABLE `'.$table.'`')->fetch(),'count'=>$p->query('SELECT COUNT(*) FROM `'.$table.'`')->fetchColumn()];echo $table.' '.$out[$table]['count'].PHP_EOL;}
+foreach(['localizator_languages','localizator_content','localizator_tmplvar_contentvalues'] as $table){echo $table.PHP_EOL;foreach($p->query('SELECT `key`,COUNT(*) n FROM '.$prefix.$table.' GROUP BY `key`')->fetchAll() as $row)echo json_encode($row,JSON_UNESCAPED_UNICODE).PHP_EOL;}
+$out['tv_schema']=$p->query('SHOW CREATE TABLE '.$prefix.'site_tmplvars')->fetch();file_put_contents($root.'/upgrade-lab/modx3/audit/localizator3-schemas.json',json_encode($out,JSON_PRETTY_PRINT|JSON_UNESCAPED_UNICODE));
+foreach($p->query("SELECT name,disabled FROM {$prefix}site_plugins WHERE name LIKE '%Localizator%' OR name='FlazerSearchIndex'") as $r)echo json_encode($r).PHP_EOL;

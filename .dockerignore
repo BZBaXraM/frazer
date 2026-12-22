@@ -1,0 +1,15 @@
+# Контекст сборки — только то, что копируют deploy/render/*.Dockerfile
+*
+!database.sql
+!deploy/docker
+!deploy/render
+!local-site
+**/.DS_Store
+local-site/core/cache
+local-site/assets/cache_image
+local-site/config.core.php
+local-site/manager/config.core.php
+local-site/connectors/config.core.php
+local-site/core/config/config.inc.php
+local-site/core/config/forms.local.php
+local-site/core/config/assistant.local.php

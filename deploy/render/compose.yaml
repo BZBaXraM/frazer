@@ -1,0 +1,44 @@
+# Те же образы, что на Render, с имитацией его прокси (X-Forwarded-Proto). Используют CI и локальная проверка:
+#   docker compose -f deploy/render/compose.yaml up --build -d --wait
+#   docker compose -f deploy/render/compose.yaml exec web php /opt/flazer/smoke.php http://127.0.0.1:10000
+#   docker compose -f deploy/render/compose.yaml down -v
+name: flazer-render-check
+
+services:
+  db:
+    build:
+      context: ../..
+      dockerfile: deploy/render/db.Dockerfile
+    environment:
+      MARIADB_DATABASE: flazer_release3
+      MARIADB_USER: flazer
+      MARIADB_PASSWORD: local-check-only
+      MARIADB_RANDOM_ROOT_PASSWORD: "1"
+    volumes:
+      - db:/data
+
+  web:
+    build:
+      context: ../..
+      dockerfile: deploy/render/web.Dockerfile
+    depends_on: [db]
+    environment:
+      PORT: "10000"
+      RENDER_EXTERNAL_URL: https://flazer-site.onrender.test
+      DB_HOST: db
+      DB_NAME: flazer_release3
+      DB_USER: flazer
+      DB_PASSWORD: local-check-only
+      MODX_ADMIN_PASSWORD: local-check-only-password
+      AI_WIDGET_URL: https://ai.bahram.site/widget.js
+      AI_WIDGET_SITE_ORIGIN: https://flazer.az
+    ports:
+      - "127.0.0.1:${RENDER_CHECK_PORT:-18085}:10000"
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:10000/healthz"]
+      interval: 5s
+      timeout: 5s
+      retries: 60
+
+volumes:
+  db:

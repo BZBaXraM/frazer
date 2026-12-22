@@ -1,0 +1,3 @@
+<?php
+if(PHP_SAPI!=='cli')exit(1);$root=dirname(__DIR__);require $root.'/upgrade-lab/modx3/site/config.core.php';require MODX_CORE_PATH.'model/modx/modx.class.php';$m=new modX();$m->initialize('mgr');if($m->getOption('dbname',$m->config,$m->getOption('dbase'))!=='flazer_upgrade_modx3')throw new RuntimeException('Lab only');
+$plugin=$m->getObject(\MODX\Revolution\modPlugin::class,['name'=>'mixedImage']);$code=file_get_contents(MODX_CORE_PATH.'components/mixedimage/elements/plugins/plugin.mixedImage.php');$code=preg_replace('/^<\?php\s*/','',$code);$plugin->set('plugincode',$code);if(!$plugin->save())throw new RuntimeException('Plugin save failed');$m->cacheManager->refresh();echo "MixedImage asset version refreshed in MODX 3 lab only.\n";

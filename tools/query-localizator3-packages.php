@@ -1,0 +1,4 @@
+<?php
+if(PHP_SAPI!=='cli')exit(1);$root=dirname(__DIR__);require $root.'/upgrade-lab/modx3/site/config.core.php';require MODX_CORE_PATH.'model/modx/modx.class.php';$m=new modX();$m->initialize('mgr');$provider=$m->getObject('MODX\\Revolution\\Transport\\modTransportProvider',2);$out=[];
+foreach(['vuetools','localizator3'] as $name){$response=$provider->request('package','GET',['query'=>$name,'limit'=>20]);$rows=[];if($response&&$response->getStatusCode()===200)foreach(simplexml_load_string((string)$response->getBody()) as $row){$data=json_decode(json_encode($row),true);if(strpos($data['signature']??'',$name.'-')===0){$rows[]=$data;echo $data['signature'].PHP_EOL;}}$out[$name]=$rows;}
+file_put_contents($root.'/upgrade-lab/modx3/audit/localizator3-packages.json',json_encode($out,JSON_PRETTY_PRINT|JSON_UNESCAPED_UNICODE));
