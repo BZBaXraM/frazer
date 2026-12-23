@@ -1,5 +1,5 @@
 /**
- * FLAZER Products — Same-Origin Shadow DOM Voice & Chat Widget (ElevenLabs ConvAI + Scribe v2 + Streaming TTS).
+ * FLAZER Products — Same-Origin Shadow DOM Chat Widget. Голос (ElevenLabs) — этап 2: виден, только если сервер включил VOICE_ENABLED.
  * Работает напрямую через PHP-прокси /assets/apps/ai-assistant.php (без CORS и Mixed Content).
  */
 (function () {
@@ -27,10 +27,10 @@
 
   // Тексты этапа 1: пометка об AI, ошибки и обрывы связи (RU/AZ обязательно).
   var EXTRA_COPY = {
-    ru: { leadTitle: 'Заявка FLAZER', leadManager: 'Менеджер', newChat: 'Новый чат', close: 'Закрыть', httpsRequired: 'Для микрофона нужен защищённый адрес (https)', voiceConnError: 'Ошибка голосового соединения', speed: 'Скорость', ttsFailed: 'Не удалось озвучить ответ', aiNotice: 'Вы общаетесь с AI-помощником', stopped: '(ответ остановлен)', connectionLost: 'Связь прервалась — ответ получен не полностью. Отправьте вопрос ещё раз.', errorGeneric: 'Не удалось получить ответ. Попробуйте ещё раз.', micDenied: 'Нет доступа к микрофону. Разрешите его в настройках браузера', voiceFailed: 'Не удалось включить голос. Попробуйте ещё раз', opening: 'Открываю страницу…' },
-    az: { leadTitle: 'FLAZER müraciəti', leadManager: 'Menecer', newChat: 'Yeni söhbət', close: 'Bağla', httpsRequired: 'Mikrofon üçün təhlükəsiz ünvan (https) lazımdır', voiceConnError: 'Səsli bağlantı xətası', speed: 'Sürət', ttsFailed: 'Cavabı səsləndirmək mümkün olmadı', aiNotice: 'Siz AI köməkçi ilə danışırsınız', stopped: '(cavab dayandırıldı)', connectionLost: 'Əlaqə kəsildi — cavab tam alınmadı. Sualı yenidən göndərin.', errorGeneric: 'Cavab almaq mümkün olmadı. Yenidən cəhd edin.', micDenied: 'Mikrofona giriş yoxdur. Brauzer ayarlarında icazə verin', voiceFailed: 'Səsi açmaq mümkün olmadı. Yenidən cəhd edin', opening: 'Səhifə açılır…' },
-    en: { leadTitle: 'FLAZER request', leadManager: 'Manager', newChat: 'New chat', close: 'Close', httpsRequired: 'The microphone needs a secure (https) address', voiceConnError: 'Voice connection error', speed: 'Speed', ttsFailed: 'Could not read the answer aloud', aiNotice: 'You are chatting with an AI assistant', stopped: '(answer stopped)', connectionLost: 'Connection lost — the answer is incomplete. Please send your question again.', errorGeneric: 'Could not get an answer. Please try again.', micDenied: 'No access to the microphone. Allow it in your browser settings', voiceFailed: 'Could not start voice. Please try again', opening: 'Opening the page…' },
-    tr: { leadTitle: 'FLAZER talebi', leadManager: 'Yönetici', newChat: 'Yeni sohbet', close: 'Kapat', httpsRequired: 'Mikrofon için güvenli (https) adres gerekir', voiceConnError: 'Sesli bağlantı hatası', speed: 'Hız', ttsFailed: 'Yanıt seslendirilemedi', aiNotice: 'Bir AI asistanıyla konuşuyorsunuz', stopped: '(yanıt durduruldu)', connectionLost: 'Bağlantı kesildi — yanıt tamamlanmadı. Lütfen sorunuzu tekrar gönderin.', errorGeneric: 'Yanıt alınamadı. Lütfen tekrar deneyin.', micDenied: 'Mikrofona erişim yok. Tarayıcı ayarlarından izin verin', voiceFailed: 'Ses başlatılamadı. Lütfen tekrar deneyin', opening: 'Sayfa açılıyor…' },
+    ru: { leadTitle: 'Заявка FLAZER', leadPhone: 'Тел.', leadProduct: 'Товар', leadSize: 'Размеры', leadQty: 'Тираж', leadManager: 'Менеджер', newChat: 'Новый чат', close: 'Закрыть', httpsRequired: 'Для микрофона нужен защищённый адрес (https)', voiceConnError: 'Ошибка голосового соединения', speed: 'Скорость', ttsFailed: 'Не удалось озвучить ответ', aiNotice: 'Вы общаетесь с AI-помощником', stopped: '(ответ остановлен)', connectionLost: 'Связь прервалась — ответ получен не полностью. Отправьте вопрос ещё раз.', errorGeneric: 'Не удалось получить ответ. Попробуйте ещё раз.', micDenied: 'Нет доступа к микрофону. Разрешите его в настройках браузера', voiceFailed: 'Не удалось включить голос. Попробуйте ещё раз', opening: 'Открываю страницу…' },
+    az: { leadTitle: 'FLAZER müraciəti', leadPhone: 'Tel.', leadProduct: 'Məhsul', leadSize: 'Ölçülər', leadQty: 'Tiraj', leadManager: 'Menecer', newChat: 'Yeni söhbət', close: 'Bağla', httpsRequired: 'Mikrofon üçün təhlükəsiz ünvan (https) lazımdır', voiceConnError: 'Səsli bağlantı xətası', speed: 'Sürət', ttsFailed: 'Cavabı səsləndirmək mümkün olmadı', aiNotice: 'Siz AI köməkçi ilə danışırsınız', stopped: '(cavab dayandırıldı)', connectionLost: 'Əlaqə kəsildi — cavab tam alınmadı. Sualı yenidən göndərin.', errorGeneric: 'Cavab almaq mümkün olmadı. Yenidən cəhd edin.', micDenied: 'Mikrofona giriş yoxdur. Brauzer ayarlarında icazə verin', voiceFailed: 'Səsi açmaq mümkün olmadı. Yenidən cəhd edin', opening: 'Səhifə açılır…' },
+    en: { leadTitle: 'FLAZER request', leadPhone: 'Phone', leadProduct: 'Product', leadSize: 'Size', leadQty: 'Quantity', leadManager: 'Manager', newChat: 'New chat', close: 'Close', httpsRequired: 'The microphone needs a secure (https) address', voiceConnError: 'Voice connection error', speed: 'Speed', ttsFailed: 'Could not read the answer aloud', aiNotice: 'You are chatting with an AI assistant', stopped: '(answer stopped)', connectionLost: 'Connection lost — the answer is incomplete. Please send your question again.', errorGeneric: 'Could not get an answer. Please try again.', micDenied: 'No access to the microphone. Allow it in your browser settings', voiceFailed: 'Could not start voice. Please try again', opening: 'Opening the page…' },
+    tr: { leadTitle: 'FLAZER talebi', leadPhone: 'Tel.', leadProduct: 'Ürün', leadSize: 'Ölçüler', leadQty: 'Adet', leadManager: 'Yönetici', newChat: 'Yeni sohbet', close: 'Kapat', httpsRequired: 'Mikrofon için güvenli (https) adres gerekir', voiceConnError: 'Sesli bağlantı hatası', speed: 'Hız', ttsFailed: 'Yanıt seslendirilemedi', aiNotice: 'Bir AI asistanıyla konuşuyorsunuz', stopped: '(yanıt durduruldu)', connectionLost: 'Bağlantı kesildi — yanıt tamamlanmadı. Lütfen sorunuzu tekrar gönderin.', errorGeneric: 'Yanıt alınamadı. Lütfen tekrar deneyin.', micDenied: 'Mikrofona erişim yok. Tarayıcı ayarlarından izin verin', voiceFailed: 'Ses başlatılamadı. Lütfen tekrar deneyin', opening: 'Sayfa açılıyor…' },
   };
 
   // «Открыть раздел»: только http(s)-страницы этого же сайта (www. не учитывается).
@@ -71,8 +71,10 @@
       autoOn: 'Голос: ВКЛ',
       autoOff: 'Голос: ВЫКЛ',
       welcomeTitle: 'Здравствуйте! Добро пожаловать в FLAZER!',
-      welcomeText: 'Говорите голосом или пишите текстом — подберу упаковку и оформлю заявку.',
-      placeholder: 'Задайте вопрос или нажмите на микрофон…',
+      welcomeText: 'Напишите вопрос — подберу упаковку и оформлю заявку.',
+      placeholder: 'Задайте вопрос…',
+      welcomeTextVoice: 'Говорите голосом или пишите текстом — подберу упаковку и оформлю заявку.',
+      placeholderVoice: 'Задайте вопрос или нажмите на микрофон…',
       chips: [
         { label: 'Коробки для яблок / экспорта', q: 'Нужны коробки для яблок на экспорт' },
         { label: 'Тираж от 20 000 и образец', q: 'Какой минимальный тираж и можно ли получить образец?' },
@@ -96,8 +98,10 @@
       autoOn: 'Səs: AÇIQ',
       autoOff: 'Səs: BAĞLI',
       welcomeTitle: 'Salam! FLAZER-ə xoş gəlmisiniz!',
-      welcomeText: 'Səslə danışın və ya yazın — uyğun qablaşdırma seçib müraciət kartı yaradım.',
-      placeholder: 'Sualınızı yazın və ya mikrofona basın…',
+      welcomeText: 'Sualınızı yazın — uyğun qablaşdırma seçib müraciət kartı yaradım.',
+      placeholder: 'Sualınızı yazın…',
+      welcomeTextVoice: 'Səslə danışın və ya yazın — uyğun qablaşdırma seçib müraciət kartı yaradım.',
+      placeholderVoice: 'Sualınızı yazın və ya mikrofona basın…',
       chips: [
         { label: 'İxrac meyvə qutuları', q: 'İxrac üçün alma qutuları lazımdır' },
         { label: 'Minimum tiraj və nümunə', q: 'Minimum tiraj nə qədərdir və pulsuz nümunə varmı?' },
@@ -121,8 +125,10 @@
       autoOn: 'Voice: ON',
       autoOff: 'Voice: OFF',
       welcomeTitle: 'Hello! Welcome to FLAZER!',
-      welcomeText: 'Talk by voice or type below — I will help choose packaging and create your quote card.',
-      placeholder: 'Type your question or tap the mic…',
+      welcomeText: 'Type your question — I will help choose packaging and create your quote card.',
+      placeholder: 'Type your question…',
+      welcomeTextVoice: 'Talk by voice or type below — I will help choose packaging and create your quote card.',
+      placeholderVoice: 'Type your question or tap the mic…',
       chips: [
         { label: 'Export fruit boxes', q: 'We need corrugated boxes for exporting apples' },
         { label: 'MOQ & free sample', q: 'What is the minimum order quantity and can we get a sample?' },
@@ -146,8 +152,10 @@
       autoOn: 'Ses: AÇIK',
       autoOff: 'Ses: KAPALI',
       welcomeTitle: "Merhaba! FLAZER'e hoş geldiniz!",
-      welcomeText: 'Sesli konuşun veya yazın — en uygun oluklu ambalajı seçip teklif kartı açalım.',
-      placeholder: 'Sorunuzu yazın veya mikrofona basın…',
+      welcomeText: 'Sorunuzu yazın — en uygun oluklu ambalajı seçip teklif kartı açalım.',
+      placeholder: 'Sorunuzu yazın…',
+      welcomeTextVoice: 'Sesli konuşun veya yazın — en uygun oluklu ambalajı seçip teklif kartı açalım.',
+      placeholderVoice: 'Sorunuzu yazın veya mikrofona basın…',
       chips: [
         { label: 'İhracat meyve kutuları', q: 'İhracat için elma kutuları arıyoruz' },
         { label: 'Minimum adet ve numune', q: 'Minimum sipariş adedi nedir, ücretsiz numune var mı?' },
@@ -276,7 +284,9 @@
 
     var uiLang = detectLang();
     var isOpen = false;
-    var autoSpeak = true;
+    var voiceOn = false; // включает только сервер: ?action=config → features.voice
+    var voiceChecked = false;
+    var autoSpeak = false;
     var busy = false;
     var activeAbort = null;
     var toastTimer = null;
@@ -350,7 +360,7 @@
     host.id = 'flazer-ai-widget-host';
     var shadow = host.attachShadow({ mode: 'open' });
 
-    var ICON_CHAT = '<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg>';
+    var ICON_CHAT = '<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>';
     var ICON_CLOSE = '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>';
     var ICON_SEND = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="m22 2-7 20-4-9-9-4Z"/></svg>';
     var ICON_MIC = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg>';
@@ -404,6 +414,9 @@
       '.v-btn.active { background: #dc2626; border-color: #dc2626; color: #fff; }',
       '.v-btn.sec { background: #fff; color: var(--ink); border: 1px solid var(--border); }',
       '.v-btn.hidden { display: none; }',
+      // Голос — этап 2: без разрешения сервера его элементов не видно.
+      '.panel:not(.voice-on) #speedSel, .panel:not(.voice-on) #autoBtn, .panel:not(.voice-on) .orb-badge, .panel:not(.voice-on) .orb-eq, .panel:not(.voice-on) .v-row, .panel:not(.voice-on) #micBtn { display: none !important; }',
+      '.panel:not(.voice-on) .orb { cursor: default; pointer-events: none; }',
       '.chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 5px; }',
       '.chip { font: 600 11.5px/1.2 inherit; padding: 5px 9px; border-radius: 999px; background: var(--alt); border: 1px solid var(--border); color: var(--ink); cursor: pointer; }',
       '.chip:hover { background: var(--accent); border-color: var(--accent); }',
@@ -456,7 +469,7 @@
       '  </div>',
       '  <div class="body" id="body">',
       '    <div class="hero">',
-      '      <div class="orb" id="orb" role="button" tabindex="0"><img src="' + escapeHtml(logoUrl) + '" alt="FLAZER"></div>',
+      '      <div class="orb" id="orb"><img src="' + escapeHtml(logoUrl) + '" alt="FLAZER"></div>',
       '      <div class="orb-badge"><span class="dot" id="orbDot"></span><span id="orbTxt"></span></div>',
       '      <div class="orb-eq" id="orbEq"></div>',
       '      <div class="hero-h" id="heroH"></div>',
@@ -564,8 +577,8 @@
     function applyCopy() {
       var t = c();
       heroH.textContent = t.welcomeTitle;
-      heroP.textContent = t.welcomeText;
-      inp.placeholder = t.placeholder;
+      heroP.textContent = voiceOn ? t.welcomeTextVoice : t.welcomeText;
+      inp.placeholder = voiceOn ? t.placeholderVoice : t.placeholder;
       bargeBtn.textContent = t.bargeIn;
       var sub = shadow.getElementById('hdrSub');
       if (sub) sub.textContent = x().aiNotice;
@@ -673,17 +686,22 @@
 
       if (meta.leadCard && meta.leadCard.leadId) {
         var lc = meta.leadCard;
+        var spec = lc.specification || {};
+        var leadRow = function (items) {
+          var shown = items.filter(function (i) { return i[1]; }).map(function (i) {
+            return escapeHtml(i[0]) + ': <strong>' + escapeHtml(String(i[1])) + '</strong>';
+          });
+          return shown.length ? '<div>' + shown.join(' · ') + '</div>' : '';
+        };
         var card = document.createElement('div');
         card.className = 'lead';
         card.innerHTML =
           '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;"><strong>' + escapeHtml(x().leadTitle) + '</strong><span class="lead-id">' +
           escapeHtml(lc.leadId) +
           '</span></div>' +
-          '<div>' +
-          escapeHtml((lc.contact && lc.contact.phone) || '') +
-          ' ' +
-          escapeHtml((lc.contact && lc.contact.email) || '') +
-          '</div>' +
+          leadRow([[x().leadPhone, lc.contact && lc.contact.phone], ['E-mail', lc.contact && lc.contact.email]]) +
+          leadRow([[x().leadProduct, spec.product || spec.construction]]) +
+          leadRow([[x().leadSize, spec.dimensions], [x().leadQty, spec.quantity ? Number(spec.quantity).toLocaleString('ru-RU') : '']]) +
           '<div style="color:#5c6570;">' + escapeHtml(x().leadManager) + ': ' +
           escapeHtml((lc.managerContacts && lc.managerContacts.phone) || '') +
           ' · ' +
@@ -707,7 +725,7 @@
         wrap.appendChild(sWrap);
       }
 
-      if (role === 'assistant') {
+      if (role === 'assistant' && voiceOn) {
         var acts = document.createElement('div');
         acts.className = 'acts';
         if (meta.emotion && EMOTION_LABELS[meta.emotion]) {
@@ -775,6 +793,7 @@
     }
 
     async function startLiveVoice() {
+      if (!voiceOn) return;
       if (voiceActive) { stopLiveVoice(); return; }
       if (window.isSecureContext === false) {
         showToast(x().httpsRequired);
@@ -1079,7 +1098,7 @@
         }
       }
 
-      if (autoSpeak && finalText && !aborted) {
+      if (voiceOn && autoSpeak && finalText && !aborted) {
         speakViaTts(meta.ttsText || finalText, meta.emotion || 'warm', meta.detectedLang || uiLang, Boolean(meta.ttsText), meta.ttsToken);
       }
     }
@@ -1102,6 +1121,7 @@
     }
 
     async function togglePttMic() {
+      if (!voiceOn) return;
       if (pttRecording && pttRec) {
         stopPtt(false);
         return;
@@ -1155,12 +1175,40 @@
       }
     }
 
+    function renderSavedMessages() {
+      chatEl.innerHTML = '';
+      savedMessages.forEach(function (m) {
+        if (m && m.content) appendMessage(m.role === 'user' ? 'user' : 'assistant', m.content, m.role === 'user' ? {} : m);
+      });
+    }
+
+    /** Голос включается флагом сервера; проверяем один раз, при первом открытии. Без ответа — текстовый чат. */
+    async function enableVoiceIfAllowed() {
+      if (voiceChecked) return;
+      voiceChecked = true;
+      try {
+        var res = await fetch(apiUrl + '?action=config');
+        var remote = res.ok ? await res.json() : null;
+        if (!remote || !remote.features || !remote.features.voice) return;
+      } catch (e) {
+        return;
+      }
+      voiceOn = true;
+      autoSpeak = true;
+      panel.classList.add('voice-on');
+      orb.setAttribute('role', 'button');
+      orb.setAttribute('tabindex', '0');
+      applyCopy();
+      if (!busy) renderSavedMessages();
+    }
+
     function setOpen(next) {
       isOpen = Boolean(next);
       panel.classList.toggle('open', isOpen);
       fab.classList.toggle('open', isOpen);
       fab.setAttribute('aria-expanded', String(isOpen));
       fabIco.innerHTML = isOpen ? ICON_CLOSE : ICON_CHAT;
+      if (isOpen) enableVoiceIfAllowed();
       if (!isOpen && voiceActive) stopLiveVoice();
       if (!isOpen && (pttRecording || pttStream)) stopPtt(true); // закрытие панели гасит микрофон
     }
@@ -1212,9 +1260,7 @@
     });
 
     // Restore prior session messages
-    savedMessages.forEach(function (m) {
-      if (m && m.content) appendMessage(m.role === 'user' ? 'user' : 'assistant', m.content, m.role === 'user' ? {} : m);
-    });
+    renderSavedMessages();
     applyCopy();
 
     // После перехода по просьбе посетителя открываем виджет снова с тем же диалогом.
