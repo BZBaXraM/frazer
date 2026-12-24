@@ -115,7 +115,7 @@
         updateLayout();
         if (!window.FLAZER_AI_DISABLED && !window.__flazerAiWidgetLoaded && !document.querySelector('script[src*="ai-widget.js"]')) {
             var aiScript = document.createElement('script');
-            aiScript.src = '/assets/apps/js/ai-widget.js?v=20261224-lead-card';
+            aiScript.src = '/assets/apps/js/ai-widget.js?v=20261224-lead-name';
             aiScript.defer = true;
             document.body.appendChild(aiScript);
         }
